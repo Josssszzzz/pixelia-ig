@@ -1,0 +1,22 @@
+/* Dirección: Ficha técnica + plano en píxeles. Caso Buondì (web que vende) */
+body { background: var(--ink-2); }
+.canvas { background: var(--ink-2); }
+.grid-bg { position: absolute; inset: 0; background-image: linear-gradient(var(--line) 1px, transparent 1px), linear-gradient(90deg, var(--line) 1px, transparent 1px); background-size: 54px 54px; opacity: .55; }
+.top { position: absolute; top: 64px; left: 84px; right: 84px; display: flex; justify-content: space-between;
+  font: 500 20px/1 var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--paper-60); }
+.top b { color: var(--blue-glow); font-weight: 500; }
+.foot { position: absolute; bottom: 60px; left: 84px; right: 84px; display: flex; justify-content: space-between; align-items: center;
+  font: 500 19px/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--paper-35); }
+.foot img { height: 30px; opacity: .9; }
+.h-xl { font: 700 118px/.98 var(--display); letter-spacing: -0.032em; word-spacing: .05em; }
+.h-lg { font: 700 80px/1.03 var(--display); letter-spacing: -0.028em; word-spacing: .05em; }
+.serif { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spacing: -0.01em; color: var(--blue-glow); }
+.lead { font: 400 34px/1.42 var(--body); letter-spacing: -0.01em; color: var(--paper-60); }
+.lead b { color: var(--paper); font-weight: 600; }
+.lbl { font: 500 20px/1 var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--paper-35); }
+.rule { height: 1px; background: rgba(255,255,255,.16); }
+/* plano de mesas */
+.plan { display: grid; gap: 14px; }
+.t { border: 2px solid rgba(240,238,246,.28); border-radius: 6px; position: relative; }
+.t.busy { background: rgba(240,238,246,.1); border-color: transparent; }
+.t.pick { background: var(--blue); border-color: var(--blue-glow); box-shadow: 0 0 0 8px rgba(72,72,232,.18); }
