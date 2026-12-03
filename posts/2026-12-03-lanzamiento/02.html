@@ -1,0 +1,32 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../assets/brand.css"><link rel="stylesheet" href="kit.css">
+<style>
+  .canvas { background: var(--blue); }
+  .grid { position: absolute; inset: 0; background-image:
+    linear-gradient(rgba(255,255,255,.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.07) 1px, transparent 1px);
+    background-size: 54px 54px; background-position: -1px -1px; }
+  .top, .foot { color: rgba(255,255,255,.7); }
+  .title { position: absolute; top: 190px; left: 84px; right: 84px; }
+  .title .serif { color: var(--ink); }
+  .panel { position: absolute; left: 84px; right: 84px; bottom: 170px; background: var(--ink); border-radius: 28px; padding: 18px 40px; box-shadow: 0 40px 80px rgba(6,6,15,.35); }
+  .row { display: flex; justify-content: space-between; align-items: center; padding: 30px 0; border-bottom: 1px solid var(--line); font: 500 30px/1 var(--mono); }
+  .row:last-child { border-bottom: 0; }
+  .row .st { display: flex; align-items: center; gap: 14px; font-size: 24px; letter-spacing: .1em; text-transform: uppercase; }
+  .on { color: #7CF0B0; } .on i { width: 12px; height: 12px; border-radius: 50%; background: #3FD98A; box-shadow: 0 0 0 7px rgba(63,217,138,.15); }
+  .off { color: var(--paper-35); } .off i { width: 12px; height: 12px; border-radius: 50%; border: 2px solid var(--paper-35); }
+</style></head><body><div class="canvas">
+  <div class="grid"></div>
+  <div class="top"><span>Estado · temporada vacacional</span><span>02 / 05</span></div>
+  <div class="title">
+    <div class="h-lg">En vacaciones la oficina se apaga.</div>
+    <div class="h-lg" style="margin-top:28px">Tu sitio, tu correo y tus servidores <span class="serif">no.</span></div>
+  </div>
+  <div class="panel">
+    <div class="row"><span>Sitio web</span><span class="st on"><i></i>en línea</span></div>
+    <div class="row"><span>Correo</span><span class="st on"><i></i>en línea</span></div>
+    <div class="row"><span>Servidor / NAS</span><span class="st on"><i></i>en línea</span></div>
+    <div class="row"><span>Quién lo vigila</span><span class="st off"><i></i>de vacaciones</span></div>
+  </div>
+  <div class="foot"><img src="../../assets/wordmark-white.png" alt=""><span>pixelia.mx</span></div>
+</div></body></html>
