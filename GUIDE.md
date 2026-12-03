@@ -56,7 +56,7 @@ Esta guía la sigue cada ejecución automática. Léela completa antes de diseñ
   - Local (3–4): #Tepatitlán #TepaJalisco #LosAltosDeJalisco #Arandas #SanJuanDeLosLagos #Jalostotitlán #Yahualica #Zapotlanejo #Jalisco #Guadalajara
   - Servicio (3–5, según el tema): #Ciberseguridad #SeguridadInformática #Pentesting #CiberseguridadPyME #DesarrolloWeb #PaginasWeb #DiseñoWeb #AppsMoviles #Branding #DiseñoDeMarca #MarketingDigital #Cloud #DevOps #TransformaciónDigital
   - Audiencia (2–3): #PyMEsMexico #NegociosLocales #Emprendedores #EmpresasMexicanas #Empresarios
-- **Menciones**: en posts de casos reales etiqueta al cliente con `user_tags` y menciónalo en el caption, solo si confirmas su cuenta exacta de Instagram con WebSearch en esa ejecución (si no la confirmas, no etiquetes). No etiquetes a empresas que no son clientes, no uses `collaborators` (requiere acuerdo del cliente) y no menciones clientes de ciberseguridad.
+- **Menciones**: en posts de casos reales etiqueta al cliente con `user_tags` (en la lámina principal, x/y donde no tape texto) y menciónalo en el caption. Cuentas confirmadas por José: Tequila Mapelo @tequilamapelo · Buondì @cafe.buondi · Asociación Angus Mexicana @angusdemexico · Crialtos @crialtos. Crialtos se presenta **solo** como caso web/plataforma; jamás menciones trabajo de seguridad con ningún cliente. No etiquetes a empresas que no son clientes y no uses `collaborators` (requiere acuerdo del cliente).
 - Máximo 2200 caracteres.
 
 ## Música
