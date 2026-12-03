@@ -4,9 +4,13 @@ Esta guía la sigue cada ejecución automática. Léela completa antes de diseñ
 
 ## La marca
 - **Pixelia**: agencia de soluciones digitales en Tepatitlán de Morelos, Jalisco. Equipo pequeño, pocos clientes a la vez, trato directo.
-- Servicios: desarrollo web, apps (iOS/Android), cloud y DevOps, branding, marketing digital, consultoría tecnológica y **ciberseguridad como servicio** (auditorías y pruebas de penetración autorizadas, hardening de servidores y sitios, monitoreo de seguridad con SIEM/EDR, respaldos y respuesta a incidentes).
+- Servicios: desarrollo web, apps (iOS/Android), cloud y DevOps, branding, marketing digital, consultoría tecnológica y **ciberseguridad como servicio** (auditorías y pruebas de penetración autorizadas, hardening de servidores y sitios, monitoreo de seguridad 24/7 con SIEM/EDR, respaldos y respuesta a incidentes 24/7).
 - Bio: "Resultados, no promesas". Tono: directo, seguro, cercano, frases cortas, de tú. Nada de relleno ni emojis en cadena.
-- Nunca prometas disponibilidad 24/7, tiempos de respuesta, garantías ni "protección total"; José definirá esos alcances.
+- Alcance confirmado por José (úsalo tal cual):
+  - **Monitoreo 24/7** (SIEM/EDR).
+  - **Respuesta a incidentes 24/7**.
+  - **La auditoría incluye**: análisis de vulnerabilidades, explotación (pruebas de penetración autorizadas), reporte de hallazgos y de remediación, y una charla con el equipo de desarrollo para explicar los hallazgos, complementada por el reporte.
+- No prometas tiempos de respuesta concretos (minutos/horas), garantías ni "protección total / 100% seguro".
 - Contacto: WhatsApp +52 (378) 786-3839 · pixelia.mx · link en bio.
 
 ## Identidad visual (obligatoria)
