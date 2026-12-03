@@ -29,4 +29,4 @@ Windsor.ai no tiene permiso de mensajería de Instagram, así que los DMs se aut
 > Creamos identidades que se recuerdan: logo, colores, tipografía y aplicaciones. ¿Es una marca nueva o quieres renovar la que ya tienes?
 
 - **CLOUD**
-> Migramos, montamos y cuidamos infraestructura en la nube y servidores, con monitoreo 24/7. ¿Qué tienes hoy (servidor local, hosting, Azure, AWS…) y qué te está dando problemas?
+> Migramos, montamos y cuidamos infraestructura en la nube y servidores, y podemos sumar monitoreo de seguridad 24/7. ¿Qué tienes hoy (servidor local, hosting, Azure, AWS…) y qué te está dando problemas?
