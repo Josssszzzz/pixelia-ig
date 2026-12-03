@@ -50,7 +50,13 @@ Esta guía la sigue cada ejecución automática. Léela completa antes de diseñ
 ## Caption
 - 1ª línea = gancho (lo que se ve antes de "más"). Luego 3–6 líneas cortas de valor. CTA. 
 - Firma: "Pixelia · Tepatitlán, Jalisco".
-- 5–8 hashtags al final mezclando locales y de nicho: #Tepatitlán #LosAltosDeJalisco #Jalisco #PyMEsMexico #Ciberseguridad #DesarrolloWeb #MarketingDigital … (elige los que apliquen).
+- **Tono vendedor**: habla de lo que el cliente gana o se ahorra, no de la tecnología. Verbos de acción, beneficio concreto, objeción resuelta, cierre con invitación directa ("Escríbenos hoy", "Agenda tu diagnóstico", "Mándanos DM con la palabra…"). Usa palabras clave de DM distintas por tema (AUDITORÍA, WEB, APP, MARCA, CLOUD) para medir qué post vende. Las reglas de honestidad de arriba siguen mandando.
+- **Hashtags (10–15, en un bloque al final, sin repetir el mismo set dos posts seguidos)**:
+  - Marca (siempre): #Pixelia #PixeliaMX
+  - Local (3–4): #Tepatitlán #TepaJalisco #LosAltosDeJalisco #Arandas #SanJuanDeLosLagos #Jalostotitlán #Yahualica #Zapotlanejo #Jalisco #Guadalajara
+  - Servicio (3–5, según el tema): #Ciberseguridad #SeguridadInformática #Pentesting #CiberseguridadPyME #DesarrolloWeb #PaginasWeb #DiseñoWeb #AppsMoviles #Branding #DiseñoDeMarca #MarketingDigital #Cloud #DevOps #TransformaciónDigital
+  - Audiencia (2–3): #PyMEsMexico #NegociosLocales #Emprendedores #EmpresasMexicanas #Empresarios
+- **Menciones**: en posts de casos reales etiqueta al cliente con `user_tags` y menciónalo en el caption, solo si confirmas su cuenta exacta de Instagram con WebSearch en esa ejecución (si no la confirmas, no etiquetes). No etiquetes a empresas que no son clientes, no uses `collaborators` (requiere acuerdo del cliente) y no menciones clientes de ciberseguridad.
 - Máximo 2200 caracteres.
 
 ## Música
