@@ -1,0 +1,18 @@
+/* Dirección: Editorial (papel) + Swiss. Post fijado "Quiénes somos" */
+.canvas { padding: 84px; }
+.paper { background: var(--paper); color: var(--ink); }
+.ink { background: var(--ink); }
+.blue-bg { background: var(--blue); }
+.top { position: absolute; top: 64px; left: 84px; right: 84px; display: flex; justify-content: space-between;
+  font: 500 20px/1 var(--mono); letter-spacing: .14em; text-transform: uppercase; opacity: .62; }
+.foot { position: absolute; bottom: 60px; left: 84px; right: 84px; display: flex; justify-content: space-between; align-items: center;
+  font: 500 19px/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; opacity: .55; }
+.foot img { height: 30px; }
+.h-xl { font: 700 128px/.95 var(--display); letter-spacing: -0.03em; word-spacing: .06em; }
+.h-lg { font: 700 86px/1.02 var(--display); letter-spacing: -0.028em; word-spacing: .06em; }
+.serif { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spacing: -0.01em; }
+.paper .serif { color: var(--blue); }
+.ink .serif { color: var(--blue-glow); }
+.blue-bg .serif { color: var(--ink); }
+.lead { font: 400 36px/1.4 var(--body); letter-spacing: -0.01em; }
+.hair { height: 1px; background: currentColor; opacity: .14; }
