@@ -31,7 +31,7 @@ José pidió explícitamente que el feed se vea menos "IA". Los primeros posts c
 - Varía la estructura: no siempre gancho → problema → lista → CTA. También: una sola imagen potente; antes/después; una pregunta y la respuesta; un detalle ampliado de un sitio real; una frase de José.
 
 ## Material real (úsalo en al menos la mitad de los posts)
-- `assets/work/render-{buondi,mapelo,angus,crialtos}.jpg`: capturas completas (1200 px de ancho, página entera) de los sitios reales. Úsalas en casos y en posts de web: recortes ampliados de secciones, la página completa como tira, en marco de navegador sencillo (`posts/cola/01-caso-mapelo` es la referencia de estilo). El trabajo del cliente debe ser el protagonista; Pixelia firma discreto.
+- `assets/work/render-{buondi,mapelo,angus,crialtos}.jpg`: capturas completas (1200 px de ancho, página entera) de los sitios reales. Úsalas en casos y en posts de web: recortes ampliados de secciones, la página completa como tira, en marco de navegador sencillo (el caso Mapelo es la referencia de estilo; búscalo en `log.json`). El trabajo del cliente debe ser el protagonista; Pixelia firma discreto.
 - `assets/fotos/`: fotos reales de José, su lugar de trabajo, Tepa y visitas a clientes (las irá subiendo). Si hay fotos, prefiérelas como fondo o protagonista. Nunca uses fotos de personas que no sean José sin que él lo indique en el nombre del archivo.
 - No inventes capturas de sitios ni "maquetas" de clientes que no existen.
 
@@ -48,7 +48,7 @@ José pidió explícitamente que el feed se vea menos "IA". Los primeros posts c
 7. **Swiss**: bloques sólidos de azul, retícula estricta, números gigantes.
 8. **Antes / después**: pieza dividida en dos.
 9. **Pixel**: motivo de cuadrícula de píxeles, letras o formas construidas con celdas.
-10. **Caso real**: captura del sitio del cliente como protagonista, papel, marco de navegador sencillo, texto mínimo (ver `posts/cola/01-caso-mapelo`).
+10. **Caso real**: captura del sitio del cliente como protagonista, papel, marco de navegador sencillo, texto mínimo (referencia: el caso Mapelo; búscalo en `log.json` por "Mapelo").
 11. **Foto**: foto real de `assets/fotos/` a sangre con un titular corto encima o debajo.
 
 ## Pilares y mezcla semanal (14 posts)
