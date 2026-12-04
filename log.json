@@ -50,5 +50,29 @@
     "hashtags": "#Pixelia #PixeliaMX #Tepatitlán #TepaJalisco #SanJuanDeLosLagos #Jalostotitlán #Zapotlanejo #Ciberseguridad #CiberseguridadPyME #SeguridadInformática #PyMEsMexico #Empresarios #EmpresasMexicanas",
     "media_id": "18114766457239467",
     "permalink": "https://www.instagram.com/p/DggjczRCM8C/"
+  },
+  {
+    "fecha": "2026-12-04",
+    "franja": "am",
+    "carpeta": "posts/2026-12-04-am",
+    "pilar": "web que vende / caso real",
+    "tema": "Caso Tequila Mapelo: marca nueva que se ve premium desde el primer día (publicado desde posts/cola/01-caso-mapelo)",
+    "direccion_arte": "caso real (azul → papel con capturas de mapelo.mx en marco de navegador → ficha → cierre tinta)",
+    "formato": "carrusel 6",
+    "gancho": "Una marca nueva de tequila. Cero historia en internet.",
+    "estructura": "PAS",
+    "tecnicas": [
+      "gancho de contraste",
+      "agitación (si el sitio se ve barato, la botella también)",
+      "prueba social real con etiqueta",
+      "especificidad",
+      "urgencia legítima (planeación de enero, pocos proyectos a la vez)",
+      "CTA de un paso por DM"
+    ],
+    "palabra_dm": "WEB",
+    "hashtags": "#Pixelia #PixeliaMX #TequilaMapelo #Tepatitlán #LosAltosDeJalisco #Arandas #Jalisco #DiseñoWeb #DesarrolloWeb #PaginasWeb #Branding #Tequila #NegociosLocales #PyMEsMexico",
+    "nota": "Se quitó de la lámina 5 la fila 'Tecnología: Next.js · Framer Motion · Tailwind · Vercel' y el año 2025: mapelo.mx no sirve Next.js ni Vercel (HTML estático tras Cloudflare + Shopify) y la guía solo permite 'lanzamiento digital con SEO técnico'.",
+    "media_id": "18125912608817920",
+    "permalink": "https://www.instagram.com/p/DgiDjlPDmUM/"
   }
 ]
