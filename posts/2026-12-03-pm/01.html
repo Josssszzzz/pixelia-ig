@@ -1,0 +1,73 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../assets/brand.css">
+<style>
+/* Dirección: Alerta / anatomía anotada. Phishing de temporada (paquetería) */
+.canvas { background: var(--ink); }
+.glow { position: absolute; inset: 0; background:
+  radial-gradient(800px 620px at 92% 0%, rgba(37,37,204,.30), transparent 62%),
+  radial-gradient(620px 520px at -8% 100%, rgba(37,37,204,.16), transparent 60%); }
+.mark { position: absolute; right: -300px; bottom: -330px; width: 720px; opacity: .045; }
+.top { position: absolute; top: 64px; left: 84px; right: 84px; display: flex; justify-content: space-between;
+  font: 500 20px/1 var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--paper-60); }
+.dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: var(--signal); margin-right: 12px;
+  box-shadow: 0 0 0 6px rgba(255,77,61,.15); transform: translateY(-1px); }
+h1 { position: absolute; top: 132px; left: 84px; right: 84px; font: 700 86px/1 var(--display); letter-spacing: -0.03em; word-spacing: .06em; }
+.serif { font-family: var(--serif); font-style: italic; font-weight: 400; color: var(--blue-glow); letter-spacing: -0.01em; }
+
+.mail { position: absolute; top: 352px; left: 84px; right: 84px; background: var(--ink-3); border: 1px solid rgba(255,255,255,.12);
+  box-shadow: 0 40px 80px rgba(0,0,0,.45); }
+.bar { height: 44px; border-bottom: 1px solid var(--line); display: flex; align-items: center; padding: 0 22px; gap: 9px; }
+.bar i { width: 11px; height: 11px; border-radius: 50%; background: rgba(255,255,255,.14); }
+.bar span { margin-left: auto; font: 500 16px/1 var(--mono); letter-spacing: .12em; color: var(--paper-35); text-transform: uppercase; }
+.row { position: relative; padding: 16px 30px 16px 92px; border-bottom: 1px solid var(--line); font: 400 23px/1.35 var(--body); color: var(--paper-60); }
+.row b { color: var(--paper); font-weight: 600; }
+.k { font: 500 16px/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--paper-35); display: block; margin-bottom: 7px; }
+.n { position: absolute; left: 28px; top: 50%; transform: translateY(-50%); width: 40px; height: 40px; border-radius: 50%;
+  background: var(--blue); color: var(--paper); font: 600 18px/40px var(--mono); text-align: center; }
+.sus { color: var(--paper); text-decoration: underline 2px wavy rgba(255,77,61,.75); text-underline-offset: 6px; }
+.body { position: relative; padding: 22px 30px 24px 92px; font: 400 23px/1.45 var(--body); color: var(--paper-60); }
+.btnrow { display: flex; align-items: center; gap: 18px; margin-top: 18px; }
+.btn { background: var(--paper); color: var(--ink); font: 600 21px/1 var(--body); padding: 15px 24px; }
+.url { font: 400 17px/1 var(--mono); color: var(--signal); border: 1px dashed rgba(255,77,61,.55); padding: 10px 12px; }
+.att { display: inline-flex; align-items: center; gap: 12px; margin-top: 18px; border: 1px solid rgba(255,255,255,.14); padding: 11px 16px;
+  font: 400 19px/1 var(--mono); color: var(--paper); }
+.att em { font-style: normal; color: var(--paper-35); }
+
+.legend { position: absolute; top: 884px; left: 84px; right: 84px; display: grid; grid-template-columns: 1fr 1fr; column-gap: 44px; row-gap: 30px; }
+.li { display: grid; grid-template-columns: 44px 1fr; font: 400 23px/1.32 var(--body); color: var(--paper-60); }
+.li span { font: 500 19px/1.6 var(--mono); color: var(--blue-glow); }
+.li b { color: var(--paper); font-weight: 600; }
+.foot { position: absolute; bottom: 60px; left: 84px; right: 84px; display: flex; justify-content: space-between; align-items: center;
+  font: 500 19px/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--paper-35); }
+.foot img { height: 30px; opacity: .9; }
+.rule { position: absolute; left: 84px; right: 84px; top: 1206px; height: 1px; background: var(--line); }
+</style></head><body><div class="canvas">
+  <div class="glow"></div>
+  <img class="mark" src="../../assets/mark-white.svg" alt="">
+  <div class="top"><span><span class="dot"></span>Alerta · Bandeja de entrada</span><span>Temporada de envíos</span></div>
+  <h1>Llega cada diciembre.<br>No le des <span class="serif">clic.</span></h1>
+
+  <div class="mail">
+    <div class="bar"><i></i><i></i><i></i><span>Correo · ejemplo ficticio</span></div>
+    <div class="row"><div class="n">1</div><span class="k">De</span><b>Centro de Envíos</b> &lt;avisos@<span class="sus">centro-envios.entrega-mx.top</span>&gt;</div>
+    <div class="row"><div class="n">2</div><span class="k">Asunto</span><b><span class="sus">URGENTE:</span> tu paquete será devuelto hoy</b></div>
+    <div class="body"><div class="n" style="top:42px;transform:none">3</div>
+      <span class="sus">Estimado cliente:</span> no pudimos entregar tu envío. Confirma tu dirección y paga el reenvío antes de que termine el día.
+      <div class="btnrow"><div class="btn">Confirmar entrega</div><div class="url">↳ bit-rastreo.click/pago</div></div>
+      <div class="att">▤ Guia_de_envio.zip <em>· adjunto</em></div>
+      <div class="n" style="top:auto;bottom:96px;transform:none">4</div>
+      <div class="n" style="top:auto;bottom:24px;transform:none">5</div>
+    </div>
+  </div>
+
+  <div class="legend">
+    <div class="li"><span>01</span><div><b>El remitente.</b> El nombre suena bien; el dominio, no.</div></div>
+    <div class="li"><span>02</span><div><b>La prisa.</b> “Urgente”, “hoy”, “último aviso”.</div></div>
+    <div class="li"><span>03</span><div><b>El saludo.</b> No sabe ni cómo te llamas.</div></div>
+    <div class="li"><span>04</span><div><b>El enlace.</b> El botón dice una cosa; la dirección, otra.</div></div>
+    <div class="li"><span>05</span><div><b>El adjunto.</b> Un .zip o una “factura” que no pediste.</div></div>
+    <div class="li"><span>→</span><div><b>¿Duda?</b> Entra tú directo al sitio oficial, nunca desde el correo.</div></div>
+  </div>
+  <div class="rule"></div>
+  <div class="foot"><img src="../../assets/wordmark-white.png" alt=""><span>Guárdalo · pásalo a tu equipo</span></div>
+</div></body></html>
