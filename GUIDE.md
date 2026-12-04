@@ -18,7 +18,25 @@ Esta guía la sigue cada ejecución automática. Léela completa antes de diseñ
 - Tipografías (ya en `assets/brand.css`): Outfit (títulos), Geist (texto), Geist Mono (datos, etiquetas, terminal), Instrument Serif itálica (contraste editorial, una o dos palabras máximo).
 - Logo: `assets/mark-white.png` / `mark-blue.png` (huella en espiral), `assets/wordmark-*.png`, `assets/logo-full-*.png`. Cada pieza lleva firma discreta (wordmark o huella pequeña). La huella puede usarse gigante y recortada como textura.
 - Formato: 1080×1350 (4:5). Historias 1080×1920.
-- Prohibido el look genérico: nada de fotos de stock, íconos de librería en tarjetas, gradientes morados random, manos con candado, robots, "🚀 ¡Impulsa tu negocio!". Debe verse hecho por un diseñador senior: retícula clara, jerarquía fuerte, tipografía grande, mucho aire, un solo punto focal, detalles finos (líneas de 1px, numeración, etiquetas mono).
+- Prohibido el look genérico: nada de fotos de stock, íconos de librería en tarjetas, gradientes morados random, manos con candado, robots, "🚀 ¡Impulsa tu negocio!". Debe verse hecho por un diseñador senior: retícula clara, jerarquía fuerte, tipografía grande, mucho aire, un solo punto focal.
+
+## Que NO parezca hecho por IA (manda sobre todo lo anterior)
+José pidió explícitamente que el feed se vea menos "IA". Los primeros posts cayeron en una fórmula repetida; evita estos tics:
+- Nada de contadores "01 / 05" en las láminas, ni barra superior con etiqueta en mono MAYÚSCULAS en cada lámina. Etiquetas, si hacen falta, en Geist normal y minúsculas/oración.
+- Instrument Serif itálica: máximo en 1 de cada 4 posts, nunca como "palabra de acento" automática al final del titular.
+- Nada de resplandores radiales, retículas de fondo decorativas ni tarjetas de UI inventadas (paneles de estado, calendarios falsos, consolas) salvo que el post trate exactamente de eso, y máximo 1 de cada 4 posts.
+- No todos oscuros: alterna fondo papel `#F0EEF6`, azul `#2525CC` y tinta; al menos la mitad de los posts de la semana en papel o azul.
+- Menos texto: titular de 4–9 palabras, una idea por lámina. Si una lámina necesita más de 25 palabras de cuerpo, divídela o pásalo al caption.
+- Titulares que suenen a persona de Tepa, no a copy de agencia: concretos, con detalle local o del oficio ("La reservación de las 9 de la noche ya no pasa por WhatsApp"), sin paralelismos de manual ("No es X, es Y"), sin triadas forzadas.
+- Varía la estructura: no siempre gancho → problema → lista → CTA. También: una sola imagen potente; antes/después; una pregunta y la respuesta; un detalle ampliado de un sitio real; una frase de José.
+
+## Material real (úsalo en al menos la mitad de los posts)
+- `assets/work/render-{buondi,mapelo,angus,crialtos}.jpg`: capturas completas (1200 px de ancho, página entera) de los sitios reales. Úsalas en casos y en posts de web: recortes ampliados de secciones, la página completa como tira, en marco de navegador sencillo (`posts/cola/01-caso-mapelo` es la referencia de estilo). El trabajo del cliente debe ser el protagonista; Pixelia firma discreto.
+- `assets/fotos/`: fotos reales de José, su lugar de trabajo, Tepa y visitas a clientes (las irá subiendo). Si hay fotos, prefiérelas como fondo o protagonista. Nunca uses fotos de personas que no sean José sin que él lo indique en el nombre del archivo.
+- No inventes capturas de sitios ni "maquetas" de clientes que no existen.
+
+## Cola de posts aprobados
+- Si existe alguna carpeta en `posts/cola/` con JPG ya renderizados, publica **esa** (la de nombre menor) en lugar de crear una nueva; usa su `caption.txt` si existe y su `tags.json` para `user_tags` si existe. Después muévela a `posts/AAAA-MM-DD-am|pm/` y regístrala en `log.json`.
 
 ## Direcciones de arte (rota; no repitas la misma dos posts seguidos; puedes inventar nuevas dentro de la identidad y anotarlas en `log.json`)
 1. **Terminal**: consola oscura, Geist Mono, líneas de log, cursor azul. Ideal ciberseguridad.
@@ -30,6 +48,8 @@ Esta guía la sigue cada ejecución automática. Léela completa antes de diseñ
 7. **Swiss**: bloques sólidos de azul, retícula estricta, números gigantes.
 8. **Antes / después**: pieza dividida en dos.
 9. **Pixel**: motivo de cuadrícula de píxeles, letras o formas construidas con celdas.
+10. **Caso real**: captura del sitio del cliente como protagonista, papel, marco de navegador sencillo, texto mínimo (ver `posts/cola/01-caso-mapelo`).
+11. **Foto**: foto real de `assets/fotos/` a sangre con un titular corto encima o debajo.
 
 ## Pilares y mezcla semanal (14 posts)
 - 5 Ciberseguridad como servicio (riesgos reales de PyMEs: ransomware, contraseñas, respaldos que no se prueban, sitios WordPress desactualizados, phishing, accesos de exempleados, Wi-Fi del negocio, facturación y datos de clientes).
