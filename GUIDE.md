@@ -30,6 +30,21 @@ José pidió explícitamente que el feed se vea menos "IA". Los primeros posts c
 - Titulares que suenen a persona de Tepa, no a copy de agencia: concretos, con detalle local o del oficio ("La reservación de las 9 de la noche ya no pasa por WhatsApp"), sin paralelismos de manual ("No es X, es Y"), sin triadas forzadas.
 - Varía la estructura: no siempre gancho → problema → lista → CTA. También: una sola imagen potente; antes/después; una pregunta y la respuesta; un detalle ampliado de un sitio real; una frase de José.
 
+## Color del feed (regla dura)
+- Fondos, bloques y tipografía SIEMPRE en la paleta Pixelia: azul `#2525CC`, papel `#F0EEF6`, tinta `#06060F`. Nunca uses los colores de un cliente como fondo de lámina (ej. el café de Mapelo): los colores del cliente solo aparecen dentro de sus capturas o su logo. Logos de cliente en blanco van sobre azul o tinta.
+
+## Técnicas de marketing (obligatorias en cada post)
+Cada post debe aplicar una estructura de persuasión clara y al menos 3 técnicas de esta lista; anota cuáles en `log.json` (campo `tecnicas`).
+- **Estructura**: PAS (problema → agitación → solución), AIDA (atención → interés → deseo → acción) o antes/después/puente. Una lámina por paso.
+- **Gancho** en la lámina 1 y en la 1ª línea del caption: pregunta incómoda, contraste ("Una marca nueva. Cero historia en internet."), error común, "si tienes X, esto es para ti", tensión sin resolver que obligue a deslizar.
+- **Agitación**: el costo concreto de no actuar ("Si el sitio se ve barato, la botella también").
+- **Prueba social real**: casos y clientes reales con etiqueta; nunca inventados.
+- **Especificidad**: detalles concretos y verificables en lugar de adjetivos ("la botella sobre el agave", no "diseño increíble").
+- **Urgencia legítima**: temporada real (enero = planeación del año, cierre fiscal, vacaciones, Buen Fin) y "tomamos pocos proyectos a la vez" (cierto). Nada de "solo hoy" ni cupos inventados.
+- **Reducción de fricción**: CTA de un paso con palabra clave por DM ("Mándanos WEB por DM y te contamos cómo lo haríamos con la tuya").
+- **Guardable/compartible**: checklists y errores comunes que la gente guarde o mande a su socio.
+- La referencia de cómo se aplica es el caso Mapelo (busca en `log.json`).
+
 ## Material real (úsalo en al menos la mitad de los posts)
 - `assets/work/render-{buondi,mapelo,angus,crialtos}.jpg`: capturas completas (1200 px de ancho, página entera) de los sitios reales. Úsalas en casos y en posts de web: recortes ampliados de secciones, la página completa como tira, en marco de navegador sencillo (el caso Mapelo es la referencia de estilo; búscalo en `log.json`). El trabajo del cliente debe ser el protagonista; Pixelia firma discreto.
 - `assets/fotos/`: fotos reales de José, su lugar de trabajo, Tepa y visitas a clientes (las irá subiendo). Si hay fotos, prefiérelas como fondo o protagonista. Nunca uses fotos de personas que no sean José sin que él lo indique en el nombre del archivo.

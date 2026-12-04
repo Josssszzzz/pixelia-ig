@@ -1,14 +1,22 @@
 <!DOCTYPE html><html><head><meta charset="utf-8">
 <link rel="stylesheet" href="../../../assets/brand.css"><link rel="stylesheet" href="kit.css">
 <style>
-  .a { left: 60px; right: 60px; top: 60px; height: 560px; }
-  .a img { margin-top: -1060px; }
-  .b { left: 60px; right: 60px; top: 660px; height: 470px; }
-  .b img { margin-top: -1800px; }
-  .cap { position: absolute; left: 84px; right: 84px; top: 1160px; font: 400 26px/1.4 var(--body); color: rgba(6,6,15,.62); }
-  .cap b { color: var(--ink); font-weight: 600; }
+  .page { position: absolute; left: 84px; top: 84px; width: 420px; border-radius: 8px; overflow: hidden; box-shadow: 0 30px 60px -30px rgba(6,6,15,.45); }
+  .page img { display: block; width: 100%; }
+  .side { position: absolute; left: 570px; right: 84px; top: 84px; bottom: 84px; display: flex; flex-direction: column; justify-content: space-between; }
+  .h { font-size: 60px; }
+  ol { list-style: none; }
+  li { padding: 22px 0; border-top: 1px solid rgba(6,6,15,.14); font: 500 28px/1.3 var(--body); }
+  li span { display: block; margin-top: 6px; font-weight: 400; font-size: 23px; color: rgba(6,6,15,.58); }
 </style></head><body><div class="canvas">
-  <div class="shot a"><img src="../../../assets/work/render-mapelo.jpg" alt=""></div>
-  <div class="shot b"><img src="../../../assets/work/render-mapelo.jpg" alt=""></div>
-  <div class="cap"><b>La historia detrás de la marca</b>, desde 1530, y el proceso del agave a la botella, contados con calma y tipografía de marca.</div>
+  <div class="page"><img src="../../../assets/work/render-mapelo.jpg" alt=""></div>
+  <div class="side">
+    <div class="h">Y la historia que ninguna etiqueta alcanza a contar.</div>
+    <ol>
+      <li>Portada<span>La botella sobre el agave. Nada más.</span></li>
+      <li>Historia<span>De 1530 a 2025, en una línea de tiempo.</span></li>
+      <li>Proceso<span>Del agave a la botella, en cuatro pasos.</span></li>
+      <li>Huerta Bombela<span>El origen, en Arandas.</span></li>
+    </ol>
+  </div>
 </div></body></html>
