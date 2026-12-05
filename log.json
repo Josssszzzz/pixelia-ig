@@ -74,5 +74,28 @@
     "nota": "Se quitó de la lámina 5 la fila 'Tecnología: Next.js · Framer Motion · Tailwind · Vercel' y el año 2025: mapelo.mx no sirve Next.js ni Vercel (HTML estático tras Cloudflare + Shopify) y la guía solo permite 'lanzamiento digital con SEO técnico'.",
     "media_id": "18125912608817920",
     "permalink": "https://www.instagram.com/p/DgiDjlPDmUM/"
+  },
+  {
+    "fecha": "2026-12-04",
+    "franja": "pm",
+    "carpeta": "posts/2026-12-04-pm",
+    "pilar": "ciberseguridad (educativo guardable)",
+    "tema": "Accesos de exempleados: lo que devolvió vs. lo que se quedó + checklist de salida",
+    "direccion_arte": "dividida (lo que devolvió tachado en papel / lo que se quedó en azul) + checklist con casillas en papel; sin glow, sin contadores, sin serif",
+    "formato": "carrusel 5",
+    "gancho": "Entregó las llaves. Las contraseñas, no.",
+    "estructura": "PAS",
+    "tecnicas": [
+      "gancho de contraste",
+      "agitación (celular perdido, salida en malos términos)",
+      "especificidad (Wi-Fi, punto de venta, correo, admin de web y redes)",
+      "guardable (checklist)",
+      "urgencia legítima (apoyo de diciembre que se va en enero; pocos clientes a la vez)",
+      "CTA de un paso por DM"
+    ],
+    "palabra_dm": "AUDITORÍA",
+    "hashtags": "#Pixelia #PixeliaMX #Tepatitlán #TepaJalisco #Yahualica #LosAltosDeJalisco #Ciberseguridad #CiberseguridadPyME #SeguridadInformática #NegociosLocales #Emprendedores #PyMEsMexico",
+    "media_id": "18364306984222083",
+    "permalink": "https://www.instagram.com/p/DgjIZ1oiKUY/"
   }
 ]
