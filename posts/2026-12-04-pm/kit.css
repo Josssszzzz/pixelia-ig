@@ -1,0 +1,11 @@
+/* Accesos de exempleados. Dirección: dividida (lo que devolvió / lo que se quedó) + checklist en papel. Sin contadores, sin mono en mayúsculas. */
+body, .canvas { background: var(--paper); color: var(--ink); }
+.h { font: 700 84px/1.0 var(--display); letter-spacing: -0.03em; word-spacing: .05em; }
+.p { font: 400 32px/1.42 var(--body); color: rgba(6,6,15,.66); text-wrap: pretty; }
+.lab { font: 500 26px/1 var(--body); color: rgba(6,6,15,.5); }
+.sig { position: absolute; bottom: 58px; left: 84px; right: 84px; display: flex; justify-content: space-between; align-items: center; font: 500 22px/1 var(--body); color: rgba(6,6,15,.5); }
+.sig img { height: 28px; }
+.list { list-style: none; }
+.check li { display: grid; grid-template-columns: 52px 1fr; column-gap: 30px; align-items: start; padding: 38px 0; border-top: 2px solid rgba(6,6,15,.12); font: 500 46px/1.2 var(--display); text-wrap: balance; letter-spacing: -0.01em; }
+.check li:last-child { border-bottom: 2px solid rgba(6,6,15,.12); }
+.check li::before { content: ""; width: 44px; height: 44px; border: 3px solid var(--ink); margin-top: 4px; }
