@@ -1,0 +1,31 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../assets/brand.css">
+<style>
+  html, body { background: var(--paper); color: var(--ink); }
+  .list { position: absolute; left: 84px; right: 84px; top: 96px; }
+  .row { display: flex; align-items: center; gap: 26px; height: 92px; padding: 0 28px; border-bottom: 2px solid rgba(6,6,15,.1); font: 500 44px/1 var(--display); letter-spacing: -0.02em; color: rgba(6,6,15,.42); }
+  .row::before { content: ''; flex: none; width: 46px; height: 34px; border-radius: 4px; background: rgba(37,37,204,.28); clip-path: polygon(0 0, 40% 0, 50% 18%, 100% 18%, 100% 100%, 0 100%); }
+  .row.sel { background: var(--blue); color: var(--paper); border-bottom-color: transparent; border-radius: 10px; }
+  .row.sel::before { background: rgba(240,238,246,.75); }
+  .foot { position: absolute; left: 84px; right: 84px; bottom: 88px; }
+  .h { width: 860px; font: 700 80px/1.02 var(--display); letter-spacing: -0.035em; }
+  .row2 { margin-top: 40px; display: flex; justify-content: space-between; align-items: flex-end; }
+  .body { width: 620px; font: 400 30px/1.4 var(--body); color: rgba(6,6,15,.6); }
+  .sig { height: 34px; margin-bottom: 8px; }
+</style></head><body><div class="canvas">
+  <div class="list">
+    <div class="row">RESPALDO</div>
+    <div class="row">RESPALDO 2</div>
+    <div class="row">respaldo bueno</div>
+    <div class="row">respaldo final</div>
+    <div class="row">respaldo final ahora sí</div>
+    <div class="row sel">copia de respaldo final (2)</div>
+  </div>
+  <div class="foot">
+    <div class="h">¿Y cuándo fue la última vez que abriste uno?</div>
+    <div class="row2">
+      <p class="body">Si vive en la misma compu, o en una USB que nunca desconectas, se va con ella.</p>
+      <img class="sig" src="../../assets/wordmark-blue.png" alt="">
+    </div>
+  </div>
+</div></body></html>
