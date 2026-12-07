@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../../assets/brand.css">
+<style>
+  .canvas { background: var(--ink); }
+  .sign { position: absolute; top: 104px; right: 84px; height: 30px; }
+  h1 {
+    position: absolute; left: 84px; top: 88px; width: 760px;
+    font-family: var(--display); font-weight: 700; font-size: 92px;
+    line-height: 0.98; letter-spacing: -0.035em; color: var(--paper);
+  }
+  .lead {
+    position: absolute; left: 84px; top: 410px; width: 640px;
+    font-size: 30px; line-height: 1.4; color: var(--paper-60);
+  }
+  .sheet {
+    position: absolute; left: 110px; top: 580px; width: 880px; height: 900px;
+    background: var(--paper); color: var(--ink);
+    padding: 52px 60px; transform: rotate(-2deg); transform-origin: top left;
+    box-shadow: 0 24px 40px rgba(0,0,0,.35);
+  }
+  .sheet header {
+    display: flex; justify-content: space-between; align-items: baseline;
+    font-size: 24px; color: rgba(6,6,15,.55);
+    padding-bottom: 22px; border-bottom: 2px solid var(--ink);
+  }
+  .sheet header b { font-weight: 600; color: var(--ink); }
+  .row { padding-top: 30px; }
+  .row label { display: block; font-size: 23px; color: rgba(6,6,15,.55); }
+  .row .a {
+    height: 82px; border-bottom: 2px solid rgba(6,6,15,.18);
+    font-family: var(--serif); font-style: italic; font-size: 56px;
+    line-height: 82px; color: var(--blue); padding-left: 6px;
+  }
+</style>
+</head>
+<body>
+<div class="canvas">
+  <img class="sign" src="../../assets/wordmark-white.png" alt="">
+  <h1>¿A nombre de quién está tu dominio?</h1>
+  <p class="lead">Si vence y nadie lo renueva, se cae la página.<br>Y el correo también.</p>
+
+  <div class="sheet">
+    <header><b>Datos de tu página web</b><span>llénalo sin preguntarle a nadie</span></header>
+    <div class="row"><label>El dominio está a nombre de</label><div class="a">¿el diseñador de antes?</div></div>
+    <div class="row"><label>Vence el</label><div class="a"></div></div>
+    <div class="row"><label>Usuario y contraseña</label><div class="a">los tiene mi sobrino</div></div>
+    <div class="row"><label>Correo de recuperación</label><div class="a"></div></div>
+  </div>
+</div>
+</body>
+</html>
