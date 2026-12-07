@@ -1,0 +1,5 @@
+.paper { background: var(--paper); color: var(--ink); }
+.blue  { background: var(--blue);  color: var(--paper); }
+.h { font: 700 92px/0.98 var(--display); letter-spacing: -0.035em; }
+.p { font: 400 36px/1.4 var(--body); letter-spacing: -0.01em; }
+.sig { position: absolute; left: 84px; bottom: 76px; height: 34px; }
