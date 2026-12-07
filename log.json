@@ -188,5 +188,29 @@
     "hashtags": "#Pixelia #PixeliaMX #Tepatitlán #TepaJalisco #Zapotlanejo #LosAltosDeJalisco #Cloud #DevOps #PaginasWeb #DesarrolloWeb #TransformaciónDigital #PyMEsMexico #NegociosLocales #Emprendedores",
     "media_id": "18125435363516911",
     "permalink": "https://www.instagram.com/p/DgoR5PUCOjd/"
+  },
+  {
+    "fecha": "2026-12-07",
+    "franja": "am",
+    "carpeta": "posts/2026-12-07-am",
+    "pilar": "apps (con caso real)",
+    "tema": "¿App o web? Las mesas en vivo y la reservación de Buondì funcionan desde el navegador del celular; cuándo sí conviene una app (cliente que vuelve cada semana, avisos, sin señal, cámara/ubicación)",
+    "direccion_arte": "celular real (nueva): captura móvil real de buondi.com.mx tomada en esta ejecución (plano de mesas en vivo) en un marco de teléfono sencillo sobre papel, sangrando abajo; lámina 2 azul con pregunta y lista con filetes; lámina 3 papel tipo tarjeta de decisión 'App.' / 'Web.' en Outfit gigante (Web en azul); sin serif, sin glow, sin contadores, sin etiquetas mono",
+    "formato": "carrusel 3",
+    "gancho": "Ves qué mesa está libre sin bajar ninguna app.",
+    "estructura": "pregunta y respuesta (AIDA: caso real → cuándo sí conviene una app → decisión + CTA)",
+    "tecnicas": [
+      "gancho de contraste/curiosidad",
+      "prueba social real con etiqueta",
+      "especificidad (plano del salón, día/hora/comensales desde el navegador)",
+      "guardable (criterio app vs. web)",
+      "urgencia legítima (planeación de enero; pocos proyectos a la vez)",
+      "CTA de un paso por DM"
+    ],
+    "palabra_dm": "APP",
+    "hashtags": "#Pixelia #PixeliaMX #Tepatitlán #TepaJalisco #Jalostotitlán #LosAltosDeJalisco #AppsMoviles #DesarrolloWeb #PaginasWeb #TransformaciónDigital #Restaurantes #NegociosLocales #Emprendedores #EmpresasMexicanas",
+    "nota": "Captura móvil tomada el 2026-12-07 ~9:44 con Playwright (iPhone 13) de www.buondi.com.mx; se quitó la hora de la nota porque Buondì cierra los lunes y el plano mostraba mesas ocupadas.",
+    "media_id": "18437705896150834",
+    "permalink": "https://www.instagram.com/p/DgpyNAzDEbx/"
   }
 ]
