@@ -212,5 +212,28 @@
     "nota": "Captura móvil tomada el 2026-12-07 ~9:44 con Playwright (iPhone 13) de www.buondi.com.mx; se quitó la hora de la nota porque Buondì cierra los lunes y el plano mostraba mesas ocupadas.",
     "media_id": "18437705896150834",
     "permalink": "https://www.instagram.com/p/DgpyNAzDEbx/"
+  },
+  {
+    "fecha": "2026-12-07",
+    "franja": "pm",
+    "carpeta": "posts/2026-12-07-pm",
+    "pilar": "ciberseguridad",
+    "tema": "Wi-Fi del negocio: clientes, caja, cámaras y compu de facturación en la misma red; separar red de invitados, cambiar clave de fábrica del módem, actualizar módem y cámaras, cambiar clave cuando alguien se va",
+    "direccion_arte": "línea de red Swiss (nueva): una línea gruesa con bajadas como motivo de las 3 láminas; L1 azul con una sola bajada 'mesa 4' en punto rojo y titular abajo; L2 papel con la red completa (mesa 4, mesa 7, caja, cámaras, compu donde facturas); L3 tinta con la línea cortada en dos (clientes gris / negocio azul) + CTA; sin serif, sin glow, sin contadores, sin etiquetas mono, sin UI inventada",
+    "formato": "carrusel 3",
+    "gancho": "Tus clientes y tu caja usan el mismo Wi-Fi.",
+    "estructura": "PAS (gancho de tensión → todo cuelga del mismo módem → la línea cortada + CTA)",
+    "tecnicas": [
+      "gancho de contraste con detalle local (la mesa 4)",
+      "agitación (un paso de la caja y las facturas; diciembre con el local lleno)",
+      "especificidad (clave en el pizarrón, etiqueta del módem, red de invitados)",
+      "guardable (4 puntos en caption)",
+      "urgencia legítima (diciembre; pocos clientes a la vez)",
+      "CTA de un paso por DM"
+    ],
+    "palabra_dm": "WIFI",
+    "hashtags": "#Pixelia #PixeliaMX #Tepatitlán #TepaJalisco #Arandas #SanJuanDeLosLagos #Ciberseguridad #CiberseguridadPyME #SeguridadInformática #NegociosLocales #PyMEsMexico #Empresarios",
+    "media_id": "17935921827425567",
+    "permalink": "https://www.instagram.com/p/Dgq2ux2ly4m/"
   }
 ]
