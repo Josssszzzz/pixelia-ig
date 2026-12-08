@@ -1,0 +1,14 @@
+.paper { background: var(--paper); color: var(--ink); }
+.blue  { background: var(--blue);  color: var(--paper); }
+.ink   { background: var(--ink);   color: var(--paper); }
+.h { font: 700 96px/0.98 var(--display); letter-spacing: -0.035em; }
+.p { font: 400 38px/1.4 var(--body); letter-spacing: -0.01em; }
+.sig { position: absolute; right: 84px; bottom: 76px; height: 34px; }
+/* la red: una línea gruesa con bajadas */
+.net { position: absolute; height: 8px; background: currentColor; }
+.drop { position: absolute; width: 4px; height: 96px; background: currentColor; }
+.node { position: absolute; width: 26px; height: 26px; border-radius: 50%; background: currentColor; transform: translate(-11px, 0); }
+.node.hollow { background: transparent; border: 4px solid currentColor; }
+.node.hot { background: var(--signal); border-color: var(--signal); }
+.lbl { position: absolute; width: 200px; transform: translateX(-98px); text-align: center; font: 500 30px/1.2 var(--body); }
+.cap { position: absolute; font: 400 30px/1.2 var(--body); opacity: .62; }
