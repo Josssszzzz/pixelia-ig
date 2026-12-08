@@ -1,0 +1,8 @@
+.paper { background: var(--paper); color: var(--ink); }
+.blue  { background: var(--blue);  color: var(--paper); }
+.ink   { background: var(--ink);   color: var(--paper); }
+.h { position: absolute; left: 84px; right: 84px; font: 700 100px/0.98 var(--display); letter-spacing: -0.035em; }
+.p { font: 400 36px/1.4 var(--body); letter-spacing: -0.01em; }
+.sig { position: absolute; height: 34px; }
+/* el pliegue: línea punteada donde termina la primera pantalla */
+.fold { position: absolute; left: 84px; right: 0; border-top: 3px dashed currentColor; }
