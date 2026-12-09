@@ -257,5 +257,29 @@
     "media_id": "18119010998146242",
     "permalink": "https://www.instagram.com/p/DgsW_3OAgce/",
     "error": null
+  },
+  {
+    "fecha": "2026-12-08",
+    "franja": "pm",
+    "carpeta": "posts/2026-12-08-pm",
+    "pilar": "marca/proceso",
+    "tema": "Por qué trabajamos con pocos clientes a la vez: si tu página se cae un sábado, ¿a quién le escribes?; lo que hacemos queda a tu nombre (dominio, código, accesos); 3 preguntas para hacerle a quien te hizo la página",
+    "direccion_arte": "palabra gigante (nueva): fondo tinta, 'Tu página se cae un' en Outfit gris arriba y 'sábado.' en Outfit 800 enorme como único punto focal; filete fino; pregunta en azul claro; cuerpo corto; firma wordmark blanco y 'Tepatitlán, Jalisco'; sin serif, sin glow, sin contadores, sin etiquetas mono, sin UI inventada",
+    "formato": "imagen única",
+    "gancho": "Tu página se cae un sábado. ¿A quién le escribes?",
+    "estructura": "PAS (pregunta incómoda → el que la hizo ya no contesta y el cliente se va con el de al lado → pocos clientes a la vez + todo a tu nombre)",
+    "tecnicas": [
+      "gancho de pregunta incómoda",
+      "agitación (se va con el de al lado mientras buscas)",
+      "especificidad (dominio, código y accesos a tu nombre)",
+      "guardable (3 preguntas en caption)",
+      "urgencia legítima (diciembre antes de planear enero; pocos clientes a la vez)",
+      "CTA de un paso por DM"
+    ],
+    "palabra_dm": "SÁBADO",
+    "hashtags": "#Pixelia #PixeliaMX #Tepatitlán #TepaJalisco #Yahualica #LosAltosDeJalisco #DesarrolloWeb #PaginasWeb #TransformaciónDigital #DevOps #NegociosLocales #Empresarios #EmpresasMexicanas",
+    "media_id": "17924169861460942",
+    "permalink": "https://www.instagram.com/p/Dgtbe9tiqaU/",
+    "error": null
   }
 ]
