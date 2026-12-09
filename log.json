@@ -281,5 +281,29 @@
     "media_id": "17924169861460942",
     "permalink": "https://www.instagram.com/p/Dgtbe9tiqaU/",
     "error": null
+  },
+  {
+    "fecha": "2026-12-09",
+    "franja": "am",
+    "carpeta": "posts/2026-12-09-am",
+    "pilar": "ciberseguridad (educativo guardable)",
+    "tema": "Contraseñas adivinables y reutilizadas: 'Tepa2026' (lugar + año, viene en tu perfil) y la misma en correo, página, banco y punto de venta; en enero no le cambies el 6 por un 7; gestor de contraseñas, verificación en dos pasos, cambiarlas cuando alguien se va",
+    "direccion_arte": "la contraseña como objeto tipográfico (nueva): L1 papel con 'Tepa2026' en Outfit 800 gigante y corchetes azules anotando cada parte; L2 azul con la misma contraseña repetida en 4 renglones con filetes y etiqueta (correo, página web, banco, punto de venta); L3 tinta con el 6 tachado en rojo y un 7 a mano en Instrument Serif itálica azul + CTA; sin glow, sin contadores, sin etiquetas mono, sin UI inventada",
+    "formato": "carrusel 3",
+    "gancho": "¿Tu contraseña se parece a esta?",
+    "estructura": "PAS (anatomía de la contraseña → la misma en todo, entran sin hackear → corrección de enero + pasos + CTA)",
+    "tecnicas": [
+      "gancho de pregunta incómoda",
+      "especificidad con detalle local (Tepa2026, cambiar el 6 por un 7)",
+      "agitación (si se filtra en un lado, abren todo)",
+      "guardable (4 pasos en caption)",
+      "urgencia legítima (cambio de año; pocos clientes a la vez)",
+      "CTA de un paso por DM"
+    ],
+    "palabra_dm": "CLAVES",
+    "hashtags": "#Pixelia #PixeliaMX #Tepatitlán #TepaJalisco #Arandas #Jalostotitlán #Zapotlanejo #Ciberseguridad #SeguridadInformática #CiberseguridadPyME #PyMEsMexico #EmpresasMexicanas #Emprendedores",
+    "media_id": "18080034836727480",
+    "permalink": "https://www.instagram.com/p/Dgu7p46CEg6/",
+    "error": null
   }
 ]
