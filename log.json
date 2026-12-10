@@ -325,5 +325,29 @@
     "media_id": "18135988675767798",
     "permalink": "https://www.instagram.com/p/DgwALpJiNCy/",
     "error": null
+  },
+  {
+    "fecha": "2026-12-10",
+    "franja": "am",
+    "carpeta": "posts/2026-12-10-am",
+    "pilar": "ciberseguridad",
+    "tema": "Vacaciones de fin de año: el negocio cierra el 24 pero módem, compu de facturación, correo y página siguen prendidos; si alguien entra el 26 te enteras hasta enero; 4 pasos antes de cerrar + monitoreo y respuesta a incidentes 24/7",
+    "direccion_arte": "fila de días (nueva): fondo papel, retícula de 5×2 con los días 24 dic–2 ene en Outfit 800; 24–25 gris tenue, 26 en bloque azul con punto rojo y nota '3 a. m. entra alguien', 27–1 en azul tenue (alguien adentro), 2 en tinta 'abres y te enteras'; titular abajo, CTA azul y wordmark azul; sin serif, sin glow, sin contadores, sin etiquetas mono, sin UI inventada",
+    "formato": "imagen única",
+    "gancho": "Tú cierras el 24. Tu computadora, no.",
+    "estructura": "PAS (fila de días: entra alguien el 26 → una semana sin que nadie lo vea → pasos en caption + monitoreo 24/7)",
+    "tecnicas": [
+      "gancho de contraste con fecha concreta",
+      "agitación (una semana con alguien adentro de facturas, correo y clientes)",
+      "especificidad (26 a las 3 a. m., compu donde facturas)",
+      "guardable (4 pasos antes de cerrar en caption)",
+      "urgencia legítima (vacaciones de diciembre; pocos clientes a la vez)",
+      "CTA de un paso por DM"
+    ],
+    "palabra_dm": "VACACIONES",
+    "hashtags": "#Pixelia #PixeliaMX #Tepatitlán #LosAltosDeJalisco #SanJuanDeLosLagos #Yahualica #Guadalajara #Ciberseguridad #CiberseguridadPyME #SeguridadInformática #TransformaciónDigital #NegociosLocales #Empresarios",
+    "media_id": "17959190229297879",
+    "permalink": "https://www.instagram.com/p/DgxgcEDjr5L/",
+    "error": null
   }
 ]
