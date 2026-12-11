@@ -1,1 +1,12 @@
-[]
+[
+  {
+    "fecha": "2026-12-11",
+    "canal": "instagram_dm",
+    "usuario": "Dora Romero",
+    "mensaje": "¿Qué tipo de negocios pueden beneficiarse?",
+    "post": "Caso Buondì · Nadie contesta a las 11 p.m. Tu web, sí.",
+    "servicio": "web",
+    "urgencia": "media: pregunta exploratoria tras ver el caso Buondì, aún sin giro de negocio",
+    "estado": "respuesta redactada; José la envía manualmente (Windsor sin permiso de DM)"
+  }
+]
