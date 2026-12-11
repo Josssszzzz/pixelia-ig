@@ -94,11 +94,18 @@ Cada post debe aplicar una estructura de persuasión clara y al menos 3 técnica
 - **Menciones**: en posts de casos reales etiqueta al cliente con `user_tags` (en la lámina principal, x/y donde no tape texto) y menciónalo en el caption. Cuentas confirmadas por José: Tequila Mapelo @tequilamapelo · Buondì @cafe.buondi · Asociación Angus Mexicana @angusdemexico · Crialtos @crialtos. Crialtos se presenta **solo** como caso web/plataforma; jamás menciones trabajo de seguridad con ningún cliente. No etiquetes a empresas que no son clientes y no uses `collaborators` (requiere acuerdo del cliente).
 - Máximo 2200 caracteres.
 
+## Tendencias (José lo pidió: revisarlas SIEMPRE antes de publicar)
+- Antes de elegir tema en cada ejecución, busca con WebSearch las tendencias de Instagram/TikTok de esta semana (memes, formatos, plantillas) y anota en `log.json` (campo `tendencia`) cuál revisaste y si la usaste o por qué no.
+- Si hay una que encaje con la marca y siga viva (menos de ~3 semanas), adáptala con un giro de Pixelia/Tepa (referencia: meme "Hot, Cold, Pord" → "Abierto / Cerrado / Plerrado", 2026-12-11 pm). Respeta el formato original para que se reconozca: en piezas de tendencia sí puedes salirte de la paleta y las tipografías de la marca.
+- Agrega 3–5 hashtags de la tendencia al bloque de hashtags (además de marca y local).
+- Si la tendencia depende de un audio de la biblioteca de Instagram, la API no lo permite: prepara el MP4 sin ese audio en `posts/cola-video/` y avísale a José para que lo suba desde la app.
+- Las reglas de honestidad siguen mandando: nada de tendencias que obliguen a inventar clientes, resultados o testimonios.
+
 ## Música
 La API de Instagram no permite agregar audio de la biblioteca de Instagram ni música en tendencia. No se usa audio con derechos. Las publicaciones son imagen/carrusel.
 
 ## Flujo de cada ejecución
-1. `git pull`. Lee `log.json` (historial). Revisa los últimos 6 posts: no repitas tema, dirección de arte ni gancho.
+1. `git pull`. Lee `log.json` (historial). Revisa los últimos 6 posts: no repitas tema, dirección de arte ni gancho. Revisa tendencias de la semana (sección "Tendencias").
 2. Elige pilar según la mezcla semanal, tema, formato y dirección de arte.
 3. Crea `posts/AAAA-MM-DD-am|pm/` con una página HTML por lámina (`01.html`, `02.html`…), que enlace `../../assets/brand.css`. Todo autocontenido, sin recursos externos (no hay red a CDNs).
 4. `python3 render.py posts/<carpeta>` → genera los `.jpg`.
