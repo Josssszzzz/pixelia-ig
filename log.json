@@ -349,5 +349,26 @@
     "media_id": "17959190229297879",
     "permalink": "https://www.instagram.com/p/DgxgcEDjr5L/",
     "error": null
+  },
+  {
+    "fecha": "2026-12-10",
+    "franja": "pm",
+    "carpeta": "posts/2026-12-10-pm",
+    "pilar": "branding/marketing (con caso real)",
+    "tema": "Contar de dónde viene tu negocio: la línea de tiempo real de mapelo.mx (1530 fundación de Tepatitlán → 2025 nace Tequila Mapelo) y su sección del agave a la botella; preguntas para encontrar la historia propia antes de rehacer la página",
+    "direccion_arte": "detalle ampliado de historia (nueva): L1 papel con la línea de tiempo real de mapelo.mx recortada y ampliada sangrando a la derecha, fuente 'mapelo.mx / Nuestra historia' en Geist, titular Outfit con segunda parte en azul; L2 azul con la sección real 'Del agave a la botella' sangrando a la derecha; L3 tinta con línea de tiempo mínima '¿?' → 2026 y pregunta; sin serif, sin glow, sin contadores, sin etiquetas mono, sin marco de navegador, sin UI inventada",
+    "formato": "carrusel 3",
+    "gancho": "Nació en 2025. Su historia empieza en 1530.",
+    "tecnicas": [
+      "AIDA",
+      "gancho de contraste con fechas reales",
+      "prueba social real con etiqueta",
+      "especificidad con detalle local (Mapilli, fundación de Tepatitlán, Los Altos)",
+      "guardable (4 preguntas en caption)",
+      "urgencia legítima (enero; pocos proyectos a la vez)",
+      "CTA de un paso por DM (MARCA)"
+    ],
+    "media_id": "18132027475922286",
+    "permalink": "https://www.instagram.com/p/DgylLIQCJ6y/"
   }
 ]
