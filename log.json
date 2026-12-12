@@ -411,5 +411,29 @@
     ],
     "media_id": "17922655023535591",
     "permalink": "https://www.instagram.com/p/Dg0tdMxCFf_/"
+  },
+  {
+    "fecha": "2026-12-12",
+    "franja": "am",
+    "carpeta": "posts/2026-12-12-am",
+    "pilar": "ciberseguridad (educativo guardable)",
+    "tema": "Accesos de quien se va: devuelve las llaves del local pero se queda con las claves del correo, Facebook/Instagram, punto de venta, página, banco en línea y Wi-Fi; enero = se van los ayudantes de diciembre; 3 pasos (cambiar claves, quitar su usuario, revisar a qué celular llegan los códigos)",
+    "direccion_arte": "tablero de llaves (nueva): riel con ganchos y etiquetas de llavero colgando de hilos que pasan por el agujero; L1 papel con 3 etiquetas en contorno tinta (local, cortina, caja) y titular abajo con segunda línea en azul; L2 azul con 6 etiquetas papel en dos rieles (accesos digitales); L3 tinta con una sola etiqueta azul 'clave nueva' + lista con filetes y CTA; sin serif, sin glow, sin contadores, sin etiquetas mono, sin UI inventada, sin rojo",
+    "formato": "carrusel 3",
+    "gancho": "Te devolvió las llaves. Las contraseñas, no.",
+    "estructura": "antes/después/puente (llaves físicas devueltas → accesos digitales que se quedan → qué hacer el día que alguien se va)",
+    "tecnicas": [
+      "gancho de contraste",
+      "especificidad con detalle local (cortina, caja, 'aunque sea tu primo')",
+      "agitación (siguen entrando a correo, banco y punto de venta)",
+      "urgencia legítima (enero: se van los ayudantes de diciembre; pocos clientes a la vez)",
+      "guardable (3 pasos)",
+      "CTA de un paso por DM (ACCESOS)"
+    ],
+    "palabra_dm": "ACCESOS",
+    "hashtags": "#Pixelia #PixeliaMX #TepaJalisco #Arandas #Jalostotitlán #Zapotlanejo #CiberseguridadPyME #SeguridadInformática #Ciberseguridad #PyMEsMexico #Emprendedores #EmpresasMexicanas",
+    "tendencia": "Revisadas (virlo.ai memes/trends, newengen, 12 dic): Panem today/tomorrow/forever, Losing our baby faces together, Boom Clap confetti, Eye trend animation, Drill 'em down — no usada: todas dependen de audio o video y ayer ya se publicó meme de tendencia",
+    "media_id": "18120258077015254",
+    "permalink": "https://www.instagram.com/p/Dg2qKFFiAJE/"
   }
 ]
