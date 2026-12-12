@@ -1,0 +1,26 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../assets/brand.css">
+<style>
+  body { background: var(--paper); color: var(--ink); }
+  .rail { position: absolute; left: 0; right: 0; top: 150px; height: 6px; background: var(--ink); }
+  .hook { position: absolute; top: 141px; width: 24px; height: 24px; margin-left: -12px; border-radius: 50%; background: var(--ink); }
+  .str { position: absolute; z-index: 2; top: 160px; width: 3px; margin-left: -1.5px; background: var(--ink); }
+  .tag { position: absolute; width: 236px; height: 400px; margin-left: -118px; border: 4px solid var(--ink); border-radius: 26px; background: var(--paper); transform-origin: 50% 30px; }
+  .tag::before { content: ''; position: absolute; left: 50%; top: 18px; width: 28px; height: 28px; margin-left: -14px; border-radius: 50%; border: 4px solid var(--ink); }
+  .tag span { position: absolute; left: 0; right: 0; bottom: 40px; text-align: center; font: 600 54px/1 var(--display); letter-spacing: -0.03em; }
+  h1 { position: absolute; left: 80px; right: 80px; top: 850px; font: 700 104px/0.96 var(--display); letter-spacing: -0.045em; }
+  h1 b { display: block; font-weight: 700; color: var(--blue); margin-top: 18px; }
+  .p { position: absolute; left: 80px; bottom: 84px; font: 400 30px/1.3 var(--body); color: rgba(6,6,15,.6); }
+  .sig { position: absolute; right: 80px; bottom: 84px; height: 34px; }
+</style></head><body><div class="canvas">
+  <div class="rail"></div>
+  <div class="hook" style="left:260px"></div><div class="str" style="left:260px;height:66px"></div>
+  <div class="tag" style="left:260px;top:186px;transform:rotate(3deg)"><span>local</span></div>
+  <div class="hook" style="left:540px"></div><div class="str" style="left:540px;height:118px"></div>
+  <div class="tag" style="left:540px;top:238px;transform:rotate(-2deg)"><span>cortina</span></div>
+  <div class="hook" style="left:820px"></div><div class="str" style="left:820px;height:84px"></div>
+  <div class="tag" style="left:820px;top:204px;transform:rotate(1.5deg)"><span>caja</span></div>
+  <h1>Te devolvió las llaves.<b>Las contraseñas, no.</b></h1>
+  <p class="p">El último día de quien se va.</p>
+  <img class="sig" src="../../assets/wordmark-blue.png" alt="">
+</div></body></html>
