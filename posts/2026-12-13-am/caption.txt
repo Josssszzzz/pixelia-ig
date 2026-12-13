@@ -1,0 +1,20 @@
+Buscas tu negocio en Google y debajo de tu nombre salen páginas en japonés vendiendo bolsas "de marca".
+
+Tú abres tu página y se ve igual que siempre. Por eso nadie se da cuenta: esas páginas solo se las enseñan al buscador. Quien te buscaba para pedir informes ve spam con tu nombre y mejor le escribe al de al lado.
+
+Casi siempre entran por lo mismo: una página en WordPress que te entregaron y nadie volvió a actualizar.
+
+Guarda esto y revísalo cada mes:
+→ Actualiza WordPress, el tema y los plugins.
+→ Borra los plugins que ya no usas.
+→ Búscate en Google con site:tunegocio.mx y revisa que todo lo que salga lo hayas hecho tú.
+
+Si te sale algo raro, no borres a lo loco: primero un respaldo, luego se limpia y se cierra la puerta por donde entraron. Eso hacemos: revisamos tu página, la dejamos al día y la vigilamos.
+
+Escríbenos JAPONÉS por DM y revisamos cómo está la tuya. Trabajamos con pocos clientes a la vez.
+
+Fuente: "Corrige el hackeo de palabras clave en japonés", Google para desarrolladores (web.dev).
+
+Pixelia · Tepatitlán, Jalisco
+
+#Pixelia #PixeliaMX #Tepatitlán #LosAltosDeJalisco #SanJuanDeLosLagos #Yahualica #Ciberseguridad #CiberseguridadPyME #WordPress #DesarrolloWeb #PaginasWeb #NegociosLocales #Empresarios
