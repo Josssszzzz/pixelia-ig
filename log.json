@@ -491,5 +491,32 @@
     "user_tags": null,
     "media_id": "17983638678139288",
     "permalink": "https://www.instagram.com/p/Dg5O6q3jFuV/"
+  },
+  {
+    "fecha": "2026-12-13",
+    "franja": "pm",
+    "carpeta": "posts/2026-12-13-pm",
+    "pilar": "cloud/infraestructura",
+    "tema": "La compu del sistema (facturas, inventario, clientes, punto de venta) vive en un solo equipo debajo del mostrador, junto al garrafón; agua, apagón, disco que no prende o robo y no hay de dónde recuperar; 3 pasos: copia automática fuera del local en la nube, probar que se puede recuperar, pasar el sistema a la nube si lo permite",
+    "direccion_arte": "croquis del local (nueva): fondo azul, titular Outfit 700 papel arriba; plano visto desde arriba en SVG con muros gruesos papel, anaqueles, refri, mostrador con caja y puerta con abatimiento punteado, etiquetas Geist minúsculas; único bloque sólido = la compu junto al círculo del garrafón, con línea guía a 'la compu del sistema'; cuerpo corto, CTA y wordmark blanco; sin serif, sin glow, sin contadores, sin etiquetas mono, sin UI inventada, sin retícula, sin rojo",
+    "formato": "imagen única",
+    "gancho": "Todo tu negocio vive junto al garrafón.",
+    "estructura": "PAS (problema en la imagen → agitación y solución en el caption → CTA)",
+    "tecnicas": [
+      "PAS",
+      "gancho de curiosidad con detalle local (el garrafón, el mostrador)",
+      "especificidad (multicontacto, disco que un lunes ya no prende)",
+      "agitación (agua, apagón, robo: no hay de dónde sacar nada)",
+      "guardable (3 pasos)",
+      "urgencia legítima (facturación de enero; pocos clientes a la vez)",
+      "CTA de un paso por DM (CLOUD)"
+    ],
+    "palabra_dm": "CLOUD",
+    "hashtags": "#Pixelia #PixeliaMX #Tepatitlán #Arandas #Jalostotitlán #Jalisco #Cloud #DevOps #TransformaciónDigital #CiberseguridadPyME #PyMEsMexico #NegociosLocales #Empresarios",
+    "tendencia": "Revisada búsqueda 'trending Instagram memes this week' (socialbee, buzzincontent: recaps tipo Spotify Wrapped, 13 dic) — no usada: el recap tipo Wrapped pediría cifras del año que no tenemos verificadas y el meme de tendencia fue el 11 pm",
+    "material_real": "no (assets/fotos/ vacío; tema de infraestructura sin caso de cliente aplicable)",
+    "media_id": "17947527981389455",
+    "permalink": "https://www.instagram.com/p/Dg6TZ1zCBUB/",
+    "error": null
   }
 ]
