@@ -518,5 +518,37 @@
     "media_id": "17947527981389455",
     "permalink": "https://www.instagram.com/p/Dg6TZ1zCBUB/",
     "error": null
+  },
+  {
+    "fecha": "2026-12-14",
+    "franja": "am",
+    "carpeta": "posts/2026-12-14-am",
+    "pilar": "apps / sistemas a la medida (con caso real)",
+    "tema": "El archivo de inventario con seis versiones (inventario_final_bueno_ahora_sí (2) NO MOVER.xlsx) y el único que sabe cuál es el bueno; cuando falta se cobra con precio viejo, se vende lo que no hay y el reporte se arma a mano; caso Crialtos: registro del hato, lotes y reportes de hojas de cálculo a una plataforma a su medida; prueba de 3 preguntas",
+    "direccion_arte": "nombres de archivo en escalera (nueva): L1 papel con seis nombres de archivo en Geist que crecen hasta que el último (azul) se sale del borde, titular Outfit 700 enorme '¿Cuál es el bueno?' abajo; L2 tinta solo tipográfica con titular grande arriba y cuerpo abajo; L3 azul con recorte real de las razas de la página de Crialtos sangrando a la derecha + CTA; orden papel → tinta → azul (rompe la secuencia papel/azul/tinta); sin serif, sin glow, sin contadores, sin etiquetas mono, sin UI inventada, sin segunda línea en azul del titular",
+    "formato": "carrusel 3",
+    "gancho": "¿Cuál es el bueno?",
+    "estructura": "antes/después/puente (seis copias del archivo → el que sabe no vino → caso Crialtos + prueba + CTA)",
+    "tecnicas": [
+      "gancho de error común con humor reconocible (nombres de archivo)",
+      "agitación (precio viejo, vender lo que no hay, reporte a mano)",
+      "prueba social real con etiqueta (@crialtos)",
+      "especificidad con detalle local (en medio Tepa, el hato y los lotes)",
+      "guardable (prueba de 3 preguntas)",
+      "urgencia legítima (enero; pocos clientes a la vez)",
+      "CTA de un paso por DM (APP)"
+    ],
+    "palabra_dm": "APP",
+    "hashtags": "#Pixelia #PixeliaMX #Tepatitlán #TepaJalisco #Arandas #LosAltosDeJalisco #AppsMoviles #DesarrolloWeb #TransformaciónDigital #Ganadería #PyMEsMexico #NegociosLocales #Empresarios",
+    "tendencia": "Revisada búsqueda 'trending Instagram memes this week December 2026' (socialbee, mean.ceo, buzzincontent, 14 dic) — no usada: mismas fuentes y formatos que ayer (recaps tipo Wrapped, What I Bring to the Table), ninguna nueva que encaje sin inventar cifras; el meme de tendencia fue el 11 pm",
+    "material_real": "sí (assets/work/render-crialtos.jpg, recorte de razas; assets/fotos/ sigue vacío)",
+    "user_tags": {
+      "03": [
+        "crialtos"
+      ]
+    },
+    "media_id": "18130549138922423",
+    "permalink": "https://www.instagram.com/p/Dg7zro2jUQY/",
+    "error": null
   }
 ]
