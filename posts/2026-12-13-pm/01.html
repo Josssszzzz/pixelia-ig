@@ -1,0 +1,49 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../assets/brand.css">
+<style>
+  body { background: var(--blue); color: var(--paper); }
+  h1 { position: absolute; left: 80px; right: 80px; top: 92px; font: 700 92px/0.98 var(--display); letter-spacing: -0.045em; }
+  .plan { position: absolute; left: 80px; top: 372px; width: 920px; height: 640px; }
+  .plan text { font-family: var(--body); fill: rgba(240,238,246,.62); font-size: 21px; }
+  .p { position: absolute; left: 80px; right: 120px; top: 1066px; font: 400 31px/1.32 var(--body); color: rgba(240,238,246,.78); }
+  .cta { position: absolute; left: 80px; bottom: 84px; font: 600 30px/1 var(--body); }
+  .sig { position: absolute; right: 80px; bottom: 82px; height: 34px; }
+</style></head><body><div class="canvas">
+  <h1>Todo tu negocio vive junto al garrafón.</h1>
+  <svg class="plan" viewBox="0 0 920 640" xmlns="http://www.w3.org/2000/svg">
+    <g fill="none" stroke="rgba(240,238,246,.6)" stroke-width="2">
+      <!-- anaqueles y refri -->
+      <rect x="0" y="96" width="60" height="330"/>
+      <rect x="150" y="0" width="380" height="60"/>
+      <rect x="760" y="0" width="160" height="112"/>
+      <!-- mostrador y caja -->
+      <rect x="400" y="304" width="420" height="72"/>
+      <rect x="716" y="316" width="78" height="48"/>
+      <!-- puerta -->
+      <path d="M380 600 V460" />
+      <path d="M380 460 A140 140 0 0 1 520 600" stroke-dasharray="6 7" stroke="rgba(240,238,246,.4)"/>
+    </g>
+    <!-- muros -->
+    <polyline points="380,600 0,600 0,0 920,0 920,600 520,600" fill="none" stroke="#F0EEF6" stroke-width="7" stroke-linejoin="miter"/>
+    <!-- garrafón -->
+    <circle cx="716" cy="250" r="34" fill="none" stroke="#F0EEF6" stroke-width="3"/>
+    <circle cx="716" cy="250" r="11" fill="none" stroke="#F0EEF6" stroke-width="3"/>
+    <!-- la compu -->
+    <rect x="596" y="226" width="70" height="50" fill="#F0EEF6"/>
+    <path d="M596 251 H340 V452" fill="none" stroke="#F0EEF6" stroke-width="2.5"/>
+    <circle cx="340" cy="452" r="5" fill="#F0EEF6"/>
+    <text x="352" y="496" text-anchor="end" style="fill:#F0EEF6;font-size:29px;font-weight:600">la compu del sistema</text>
+    <text x="352" y="530" text-anchor="end">facturas, inventario, clientes</text>
+    <!-- etiquetas -->
+    <text x="340" y="37" text-anchor="middle">anaquel</text>
+    <text x="840" y="63" text-anchor="middle">refri</text>
+    <text x="760" y="257">garrafón</text>
+    <text x="560" y="347" text-anchor="middle">mostrador</text>
+    <text x="755" y="347" text-anchor="middle" style="font-size:19px">caja</text>
+    <text x="36" y="261" text-anchor="middle" transform="rotate(-90 36 261)">anaquel</text>
+    <text x="450" y="636" text-anchor="middle">entrada</text>
+  </svg>
+  <p class="p">Facturas, inventario y clientes en una sola compu. Si se moja, se descompone o se la llevan, ¿de dónde lo recuperas?</p>
+  <p class="cta">Escríbenos CLOUD por DM.</p>
+  <img class="sig" src="../../assets/wordmark-white.png" alt="">
+</div></body></html>
