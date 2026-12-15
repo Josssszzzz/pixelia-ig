@@ -1,0 +1,22 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../assets/brand.css">
+<style>
+  body { background: var(--paper); color: var(--ink); }
+  h1 { position: absolute; left: 80px; right: 80px; top: 96px; font: 700 104px/0.96 var(--display); letter-spacing: -0.045em; }
+  .row { position: absolute; left: 80px; right: 80px; border-top: 2px solid var(--ink); padding-top: 26px; }
+  .r1 { top: 400px; } .r2 { top: 640px; }
+  .lab { font: 400 28px/1.2 var(--body); color: rgba(6,6,15,.55); }
+  .mail { margin-top: 22px; font: 500 60px/1 var(--body); letter-spacing: -0.01em; white-space: nowrap; }
+  .mail u { text-decoration: none; color: var(--blue); border-bottom: 5px solid var(--blue); }
+  .gap { display: inline-block; width: 0; position: relative; }
+  .gap::after { content: ""; position: absolute; left: -2px; top: 10px; width: 4px; height: 24px; background: var(--signal); }
+  .gap::before { content: "aquí falta una e"; position: absolute; left: -12px; top: 46px; white-space: nowrap; font: 400 26px/1 var(--body); color: var(--signal); }
+  .p { position: absolute; left: 80px; width: 820px; top: 960px; font: 400 38px/1.3 var(--body); }
+  .sig { position: absolute; right: 80px; bottom: 84px; height: 34px; }
+</style></head><body><div class="canvas">
+  <h1>Mírala letra por letra.</h1>
+  <div class="row r1"><p class="lab">El de siempre</p><p class="mail">pagos@tuprov<u>ee</u>dor.com.mx</p></div>
+  <div class="row r2"><p class="lab">El que te pide el cambio</p><p class="mail">pagos@tuprov<span class="gap"></span>edor.com.mx</p></div>
+  <p class="p">Y a veces ni eso: llega desde la cuenta real, porque ya se la robaron.</p>
+  <img class="sig" src="../../assets/wordmark-blue.png" alt="">
+</div></body></html>
