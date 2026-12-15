@@ -550,5 +550,28 @@
     "media_id": "18130549138922423",
     "permalink": "https://www.instagram.com/p/Dg7zro2jUQY/",
     "error": null
+  },
+  {
+    "fecha": "2026-12-14",
+    "franja": "pm",
+    "carpeta": "posts/2026-12-14-pm",
+    "pilar": "ciberseguridad",
+    "tema": "Fraude de cambio de cuenta en pagos a proveedores (BEC): en diciembre llega 'Cambiamos de cuenta, deposita a esta' desde una dirección con una letra de menos o desde el correo real robado del proveedor; si depositas, le sigues debiendo; 3 pasos: llamar al número que ya tenías, ningún cambio de cuenta solo por correo o WhatsApp, verificación en dos pasos en el correo",
+    "direccion_arte": "la frase como cita (nueva): L1 azul con el mensaje del estafador entre comillas en Outfit 700 enorme con comilla colgada, contexto arriba en Geist tenue y atribución '— Tu proveedor. O alguien que escribe igualito.'; L2 papel con dos direcciones de correo en Geist grande separadas por filetes, las 'ee' subrayadas en azul en la buena y una marca roja mínima 'aquí falta una e' en la falsa; L3 tinta con 'Antes de depositar, llama.' y 3 pasos con filetes + CTA azul claro; sin serif, sin glow, sin contadores, sin etiquetas mono, sin UI inventada",
+    "formato": "carrusel 3",
+    "gancho": "“Cambiamos de cuenta. Deposita a esta.”",
+    "tecnicas": [
+      "PAS",
+      "gancho de tensión (cita del estafador sin resolver)",
+      "agitación (el dinero no llega y le sigues debiendo)",
+      "especificidad (una letra de menos en la dirección, 'saludos cordiales', cuenta real robada)",
+      "guardable/compartible (pásaselo a quien hace los pagos)",
+      "urgencia legítima (diciembre, pagos de cierre de año; pocos clientes a la vez)",
+      "CTA de un paso por DM (CORREO)"
+    ],
+    "tendencia": "Revisada búsqueda 'trending Instagram memes formats this week December 2026' (socialbee, mean.ceo, buzzincontent, 14 dic) — no usada: mismas fuentes y formatos que ayer (recaps tipo Wrapped, What I Bring to the Table), nada nuevo que encaje sin inventar cifras",
+    "media_id": "18102436466109320",
+    "permalink": "https://www.instagram.com/p/Dg84RpaCLRy/",
+    "error": null
   }
 ]
