@@ -1,0 +1,22 @@
+El técnico se conecta desde su casa. ¿Quién más?
+
+Pasa mucho en Tepa: el técnico que instaló el sistema dejó un programa de acceso remoto para "echarte la mano sin venir". El número y la clave quedaron escritos en el monitor de la caja. Y nadie los volvió a cambiar.
+
+Ese mismo acceso sirve para cualquiera que tenga los dos datos: un exempleado, alguien que le tomó foto al mostrador o quien los adivine. Entra un domingo en la noche, cifra facturas, inventario y respaldos que estén en la misma compu, y el lunes te pide rescate.
+
+No es un caso raro: el reporte anual de amenazas de Sophos 2025 sobre pequeños negocios documenta atacantes que entran con programas legítimos de acceso remoto y contraseñas débiles.
+
+Revísalo esta semana, antes de cerrar por vacaciones:
+1. Borra del monitor (y de la libreta junto a la caja) cualquier clave escrita.
+2. Desinstala el acceso remoto que nadie usa. Si lo necesitas, que el técnico entre solo cuando tú le pasas un código nuevo cada vez.
+3. Ten un respaldo fuera de esa compu, que no se pueda borrar desde ella.
+
+Guárdalo o mándaselo a quien atiende la caja.
+
+¿Quieres saber quién puede entrar hoy a tus compus? Escríbenos REMOTO por DM. Revisamos accesos y te ayudamos a cerrarlos; y si quieres, lo vigilamos 24/7. Trabajamos con pocos clientes a la vez.
+
+Fuente: Sophos, "Cybercrime on Main Street 2025" (sophos.com).
+
+Pixelia · Tepatitlán, Jalisco
+
+#Pixelia #PixeliaMX #Tepatitlán #TepaJalisco #LosAltosDeJalisco #Zapotlanejo #Ciberseguridad #CiberseguridadPyME #SeguridadInformática #Ransomware #NegociosLocales #EmpresasMexicanas #Empresarios
