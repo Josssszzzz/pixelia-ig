@@ -1,6 +1,6 @@
 El técnico se conecta desde su casa. ¿Quién más?
 
-Pasa mucho en Tepa: el técnico que instaló el sistema dejó un programa de acceso remoto para "echarte la mano sin venir". El número y la clave quedaron escritos en el monitor de la caja. Y nadie los volvió a cambiar.
+Piensa en la caja de un negocio cualquiera en Tepa: el técnico que instaló el sistema dejó un programa de acceso remoto para "echarte la mano sin venir". El número y la clave quedaron escritos en el monitor de la caja. Y nadie los volvió a cambiar.
 
 Ese mismo acceso sirve para cualquiera que tenga los dos datos: un exempleado, alguien que le tomó foto al mostrador o quien los adivine. Entra un domingo en la noche, cifra facturas, inventario y respaldos que estén en la misma compu, y el lunes te pide rescate.
 

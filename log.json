@@ -619,5 +619,29 @@
     "tendencia": "Revisada búsqueda 'Instagram trending meme format this week December 15 2026' (socialbee, mean.ceo, buzzincontent recaps 2026) — no usada: mismas fuentes y formatos que ayer (recaps tipo Wrapped, What I Bring to the Table), nada nuevo que encaje sin inventar cifras",
     "media_id": "17969377347230359",
     "permalink": "https://www.instagram.com/p/Dg_dKmdiDRv/"
+  },
+  {
+    "fecha": "2026-12-16",
+    "franja": "am",
+    "carpeta": "posts/2026-12-16-am",
+    "pilar": "ciberseguridad",
+    "tema": "Ransomware por acceso remoto olvidado: el técnico dejó instalado un programa de acceso remoto y el número y la clave quedaron escritos en el monitor de la caja; cualquiera con esos dos datos entra un domingo, cifra facturas, inventario y respaldos en la misma compu y pide rescate; 3 pasos (borrar claves escritas, desinstalar el acceso que nadie usa o código nuevo cada vez, respaldo fuera de esa compu); fuente Sophos Cybercrime on Main Street 2025 (sin cifras)",
+    "direccion_arte": "dato escrito como objeto tipográfico (nueva): fondo papel, el número del acceso remoto '481 729 306' en Outfit 800 gigante apilado en tres renglones a la izquierda, columna derecha con nota en Geist tenue y 'clave caja2019' en Outfit azul con subrayado rojo mínimo; titular Outfit 700 abajo, cuerpo corto, CTA azul y wordmark azul; sin serif, sin glow, sin contadores, sin etiquetas mono, sin UI inventada, sin marcas reales",
+    "formato": "imagen única",
+    "gancho": "El técnico se conecta desde su casa. ¿Quién más?",
+    "tecnicas": [
+      "PAS",
+      "gancho de tensión sin resolver (pregunta)",
+      "especificidad con detalle local (plumón en el monitor de la caja, caja2019)",
+      "agitación (domingo en la noche, rescate el lunes)",
+      "guardable/compartible (3 pasos, mándaselo a quien atiende la caja)",
+      "urgencia legítima (antes de cerrar por vacaciones; pocos clientes a la vez)",
+      "fuente citada (Sophos 2025)",
+      "CTA de un paso por DM (REMOTO)"
+    ],
+    "tendencia": "Revisada búsqueda 'Instagram trending meme format this week December 16 2026' (socialbee trending-instagram-memes-this-week: última sección del 10 sep 2026; mean.ceo y buzzincontent recaps 2026) — no usada: nada fresco (menos de 3 semanas) que encaje sin inventar cifras",
+    "material_real": false,
+    "media_id": "18346318366278654",
+    "permalink": "https://www.instagram.com/p/DhA9JNKALfO/"
   }
 ]
