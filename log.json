@@ -674,5 +674,33 @@
     "media_id": "18120694006835250",
     "permalink": "https://www.instagram.com/p/DhCBzvPCFgM/",
     "error": null
+  },
+  {
+    "fecha": "2026-12-17",
+    "franja": "am",
+    "carpeta": "posts/2026-12-17-am",
+    "pilar": "ciberseguridad (educativo guardable)",
+    "tema": "El Wi-Fi del negocio: la clave pegada junto a la caja es la misma red donde están punto de venta, compu de facturación, cámaras e impresora; en diciembre la piden familia, posadas y repartidores; 3 pasos (red de invitados y pegar solo esa, cambiar la clave de administración del módem, caja/cámaras/facturación solo en la red del negocio)",
+    "direccion_arte": "letrero del Wi-Fi (nueva): objeto impreso pegado con cinta como hilo del carrusel; L1 azul con letrero 'Wi-Fi / Red MOSTRADOR / Clave tepa2024' grande y girado + titular Outfit 700 abajo; L2 papel con lista de lo que está en la misma red en Outfit 700 enorme con filetes, último renglón en azul; L3 tinta con el letrero ahora 'CLIENTES' y recuadro punteado vacío 'la del negocio no se pega en la pared'; L4 papel con 3 pasos con filetes y CTA azul; orden azul → papel → tinta → papel; sin serif, sin glow, sin contadores, sin etiquetas mono, sin UI inventada, sin rojo, sin marcas reales",
+    "formato": "carrusel 4",
+    "gancho": "Tu caja y tus clientes usan el mismo Wi-Fi.",
+    "estructura": "antes/después/puente (una red para todos → qué más está en esa red → dos redes → 3 pasos + CTA)",
+    "tecnicas": [
+      "antes/después/puente",
+      "gancho de contraste con detalle local (la clave pegada junto a la caja)",
+      "agitación (quien pide la clave queda en el mismo pasillo que caja, facturas y cámaras)",
+      "especificidad (clave de fábrica en la etiqueta del módem, red de invitados)",
+      "urgencia legítima (posadas de diciembre; pocos clientes a la vez)",
+      "guardable/compartible (3 pasos, mándaselo a quien se encarga del módem)",
+      "CTA de un paso por DM (WIFI)"
+    ],
+    "palabra_dm": "WIFI",
+    "hashtags": "#Pixelia #PixeliaMX #Tepatitlán #Arandas #Jalostotitlán #SanJuanDeLosLagos #Ciberseguridad #CiberseguridadPyME #SeguridadInformática #WiFi #NegociosLocales #PyMEsMexico #Emprendedores",
+    "tendencia": "Revisada búsqueda 'Instagram TikTok meme trend this week December 2026' (socialbee trending-instagram-memes-this-week, buzzincontent recaps 2026, newengen, dashsocial, 17 dic) — no usada: mismas fuentes que ayer, nada fresco (menos de 3 semanas) que encaje sin inventar cifras",
+    "material_real": "no (assets/fotos/ sigue vacío; tema de ciberseguridad sin caso con nombre por confidencialidad)",
+    "user_tags": null,
+    "media_id": "18152190163562682",
+    "permalink": "https://www.instagram.com/p/DhDiCA2jW9G/",
+    "error": null
   }
 ]
