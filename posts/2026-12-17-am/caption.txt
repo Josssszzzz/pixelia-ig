@@ -1,0 +1,18 @@
+Tu caja y tus clientes usan el mismo Wi-Fi.
+
+En diciembre todo mundo pide la clave: la familia que viene de fuera, los de la posada, el repartidor. Y la clave está pegada junto a la caja.
+
+En muchos negocios esa es la misma red donde están el punto de venta, la compu donde facturas, las cámaras y la impresora. Quien se conecta queda en el mismo pasillo que todo eso: puede ver qué está conectado e intentar entrar a lo que sigue con la contraseña de fábrica.
+
+Revísalo esta semana:
+1. Activa la red de invitados de tu módem (muchos ya la traen) y pega en la pared solo esa clave.
+2. Cambia la contraseña para administrar el módem. La de la etiqueta la lee cualquiera que lo voltee.
+3. Deja la caja, las cámaras y la compu de facturar solo en la red del negocio, con una clave que no se presta.
+
+Guárdalo o mándaselo a quien se encarga del módem.
+
+¿Tu módem no trae red de invitados o no sabes qué tienes conectado? Escríbenos WIFI por DM y lo revisamos contigo. Trabajamos con pocos clientes a la vez.
+
+Pixelia · Tepatitlán, Jalisco
+
+#Pixelia #PixeliaMX #Tepatitlán #Arandas #Jalostotitlán #SanJuanDeLosLagos #Ciberseguridad #CiberseguridadPyME #SeguridadInformática #WiFi #NegociosLocales #PyMEsMexico #Emprendedores
