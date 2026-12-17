@@ -643,5 +643,36 @@
     "material_real": false,
     "media_id": "18346318366278654",
     "permalink": "https://www.instagram.com/p/DhA9JNKALfO/"
+  },
+  {
+    "fecha": "2026-12-16",
+    "franja": "pm",
+    "carpeta": "posts/2026-12-16-pm",
+    "pilar": "web que vende / caso real",
+    "tema": "Apartar mesa sin WhatsApp: en diciembre (posadas, cenas con familia que viene de fuera) en la página de Buondì ves qué mesas están libres y apartas la tuya sin esperar a que alguien conteste; aplica a cualquier negocio de apartados (restaurante, salón, barbería, consultorio, cancha)",
+    "direccion_arte": "detalle ampliado del sitio real con trazo a mano (nueva): mitad superior a sangre con el hero real de buondi.com.mx ampliado (recorte 900 px → 1080) y una elipse dibujada a mano en papel alrededor del botón 'Reservar mesa'; mitad inferior azul con fuente 'buondi.com.mx · Tepatitlán' en Geist tenue, titular Outfit 700, cuerpo corto, CTA en dos renglones y wordmark blanco; sin marco de navegador, sin serif propio, sin glow, sin contadores, sin etiquetas mono, sin UI inventada, sin segunda línea en azul",
+    "formato": "imagen única",
+    "gancho": "La mesa del viernes ya no se aparta por WhatsApp.",
+    "estructura": "antes/después/puente en una imagen (apartar por mensaje → la página real de Buondì → ¿a ti te apartan por mensaje? + CTA)",
+    "tecnicas": [
+      "antes/después/puente",
+      "gancho de contraste con detalle local (la mesa del viernes, la posada)",
+      "prueba social real (@cafe.buondi etiquetado)",
+      "especificidad (botón real 'Reservar mesa', mesas libres en ese momento)",
+      "urgencia legítima (diciembre de posadas; enero para cambiarlo; pocos clientes a la vez)",
+      "CTA de un paso por DM (RESERVA)"
+    ],
+    "palabra_dm": "RESERVA",
+    "hashtags": "#Pixelia #PixeliaMX #Tepatitlán #TepaJalisco #LosAltosDeJalisco #Zapotlanejo #DesarrolloWeb #PaginasWeb #DiseñoWeb #Restaurantes #NegociosLocales #Emprendedores #PyMEsMexico",
+    "tendencia": "Revisada búsqueda 'Instagram trending meme format this week December 16 2026' (socialbee trending-instagram-memes-this-week, mean.ceo Instagram Trends dic 2026, buzzincontent recaps 2026) — no usada: mismas fuentes que esta mañana, nada fresco (menos de 3 semanas) que encaje sin inventar cifras",
+    "material_real": "sí (assets/work/render-buondi.jpg, hero ampliado; assets/fotos/ sigue vacío)",
+    "user_tags": {
+      "01": [
+        "cafe.buondi"
+      ]
+    },
+    "media_id": "18120694006835250",
+    "permalink": "https://www.instagram.com/p/DhCBzvPCFgM/",
+    "error": null
   }
 ]
