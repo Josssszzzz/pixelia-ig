@@ -792,5 +792,33 @@
     "media_id": "18133052074862273",
     "permalink": "https://www.instagram.com/p/DhHMOuCCLAZ/",
     "error": null
+  },
+  {
+    "fecha": "2026-12-19",
+    "franja": "am",
+    "carpeta": "posts/2026-12-19-am",
+    "pilar": "ciberseguridad",
+    "tema": "La estafa de los seis dígitos: llaman 'de la paquetería' por un supuesto envío navideño y piden 'confirmar' el código que llegó por SMS, que en realidad es el de WhatsApp; registran el número del negocio en su celular y escriben a clientes y grupos con tu nombre y foto pidiendo depósitos urgentes; 3 pasos (colgar y no dictar códigos, verificación en dos pasos en Ajustes → Cuenta con PIN y correo, si ya pasó avisar por otro medio y volver a registrar el número); fuente Infobae 18 dic 2026 (sin cifras)",
+    "direccion_arte": "Pixel (dirección 9, primera vez en el feed): L1 azul con la frase del estafador en Geist arriba y el código '583 027' construido con celdas cuadradas papel 5×7 en dos renglones, cinco celdas sueltas que se escapan con opacidad decreciente hacia el borde derecho; titular Outfit 700 abajo. L2 papel con dos figuras de persona en celdas de píxel: la tuya en tinta y la copia en azul todavía armándose, con celdas en camino entre ambas; etiquetas Geist minúsculas 'tu celular' / 'el de ellos' y cuerpo corto. L3 tinta con titular arriba y 3 pasos con viñeta de celda azul claro (sin filetes) en dos renglones (acción en Outfit 500 / detalle en gris) + CTA. Orden azul → papel → tinta; sin serif, sin glow, sin contadores, sin etiquetas mono, sin UI inventada ni marcas imitadas (WhatsApp solo en texto), sin rojo",
+    "formato": "carrusel 3",
+    "gancho": "Con esos seis números se llevan tu WhatsApp.",
+    "estructura": "PAS: problema (la llamada y el código) → agitación (con tu foto le piden dinero a tus clientes) → solución (3 pasos + CTA)",
+    "tecnicas": [
+      "PAS",
+      "gancho de tensión con la frase real del estafador",
+      "agitación (piden depósitos a tus clientes con tu nombre y foto; quedas mal tú)",
+      "especificidad (Ajustes → Cuenta, PIN y correo de recuperación, volver a registrar el número)",
+      "urgencia legítima de temporada (envíos navideños, antes del 24; pocos clientes a la vez)",
+      "guardable/compartible (mándaselo a quien contesta el WhatsApp del negocio)",
+      "fuente citada (Infobae 18 dic 2026)",
+      "CTA de un paso por DM (CÓDIGO)"
+    ],
+    "palabra_dm": "CÓDIGO",
+    "hashtags": "#Pixelia #PixeliaMX #Tepatitlán #TepaJalisco #LosAltosDeJalisco #Zapotlanejo #Ciberseguridad #CiberseguridadPyME #SeguridadInformática #WhatsAppBusiness #PyMEsMexico #NegociosLocales #Empresarios",
+    "tendencia": "Revisadas búsqueda 'Instagram TikTok meme trend this week December 19 2026' y virlo.ai/trends (19 dic): Doomsday movie interview meme (fresca, ~9 dic), Eye trend acting challenge, Jamaican barber hand over face, Unicorn toothpaste glow — no usada: todas dependen de audio/lip-sync en video y la API solo publica imagen/carrusel",
+    "material_real": "no (pieza de ciberseguridad tipográfica; assets/fotos/ sigue vacío)",
+    "media_id": "17922631149497585",
+    "permalink": "https://www.instagram.com/p/DhIrtL8jsiS/",
+    "error": null
   }
 ]
