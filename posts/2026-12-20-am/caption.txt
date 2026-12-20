@@ -1,0 +1,15 @@
+Arandas vendió la última. Tepa ya se la había apartado a un cliente.
+
+Pasa cuando cada sucursal tiene su propia compu con su propio inventario.
+Alguien los cuadra en la noche, a mano o por WhatsApp, y mientras tanto una vende lo que la otra ya no tiene.
+En diciembre se vende más, así que se descuadra más rápido. Y alguien tiene que llamarle al cliente para decirle que siempre no.
+
+En la nube hay una sola copia. Inventario, ventas y apartados en un solo lugar: lo ve la sucursal de Tepa, la de Arandas y tú desde el celular, aunque estés de vacaciones.
+
+Así funciona la página de @cafe.buondi: corre en la nube (Azure) y, cuando alguien aparta una mesa, deja de verse libre en todos los celulares al momento. Entra a buondi.com.mx y búscale a "Mesas en vivo".
+
+Si tienes más de una sucursal (o un almacén aparte), mándanos CLOUD por DM y te decimos cómo lo haríamos con tu sistema. Tomamos pocos proyectos a la vez.
+
+Pixelia · Tepatitlán, Jalisco
+
+#Pixelia #PixeliaMX #Tepatitlán #Arandas #LosAltosDeJalisco #Jalisco #Cloud #TransformaciónDigital #DevOps #DesarrolloWeb #NegociosLocales #PyMEsMexico #Empresarios
