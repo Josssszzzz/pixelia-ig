@@ -1,0 +1,14 @@
+.pad { position:absolute; left:84px; right:84px; }
+.wm { position:absolute; right:84px; bottom:80px; height:32px; }
+/* entrada de diccionario */
+.meta { top:92px; font:400 31px/1.4 var(--body); }
+.meta b { font-weight:600; }
+.term { top:150px; font:800 210px/1 var(--display); letter-spacing:-0.05em; }
+.def { top:450px; right:150px; font:500 50px/1.24 var(--display); letter-spacing:-0.015em; text-wrap:pretty; }
+.ask { top:900px; right:150px; padding-top:34px; border-top:2px solid currentColor; }
+.ask small { display:block; font:400 30px/1.3 var(--body); margin-bottom:12px; }
+.ask div { font:700 62px/1.08 var(--display); letter-spacing:-0.03em; text-wrap:balance; }
+/* uñeros */
+.tabs { position:absolute; right:0; top:0; width:58px; height:1350px; }
+.tabs span { position:absolute; right:0; width:58px; height:150px; display:flex; align-items:center; justify-content:center; font:700 34px var(--display); border-radius:14px 0 0 14px; }
+.tabs span:nth-child(1){ top:260px } .tabs span:nth-child(2){ top:430px } .tabs span:nth-child(3){ top:600px } .tabs span:nth-child(4){ top:770px }
