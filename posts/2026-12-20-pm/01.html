@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../assets/brand.css">
+<style>
+  body { background: var(--blue); }
+  .canvas { background: var(--blue); }
+  .ticket {
+    position: absolute; left: 366px; top: -40px; width: 652px;
+    background: #FBFAF7; color: var(--ink);
+    padding: 112px 46px 76px;
+    font-family: var(--mono); font-size: 25.5px; line-height: 1.62;
+    box-shadow: 0 18px 40px rgba(6,6,15,.28);
+    clip-path: polygon(0 0,100% 0,100% calc(100% - 14px),
+      97.5% 100%,95% calc(100% - 14px),92.5% 100%,90% calc(100% - 14px),87.5% 100%,85% calc(100% - 14px),82.5% 100%,80% calc(100% - 14px),77.5% 100%,75% calc(100% - 14px),72.5% 100%,70% calc(100% - 14px),67.5% 100%,65% calc(100% - 14px),62.5% 100%,60% calc(100% - 14px),57.5% 100%,55% calc(100% - 14px),52.5% 100%,50% calc(100% - 14px),47.5% 100%,45% calc(100% - 14px),42.5% 100%,40% calc(100% - 14px),37.5% 100%,35% calc(100% - 14px),32.5% 100%,30% calc(100% - 14px),27.5% 100%,25% calc(100% - 14px),22.5% 100%,20% calc(100% - 14px),17.5% 100%,15% calc(100% - 14px),12.5% 100%,10% calc(100% - 14px),7.5% 100%,5% calc(100% - 14px),2.5% 100%,0 calc(100% - 14px));
+  }
+  .t-head { text-align: center; color: #55556a; margin-bottom: 30px; font-size: 23px; }
+  .t-title { text-align: center; font-weight: 600; font-size: 30px; margin-bottom: 6px; color: var(--ink); }
+  .cut { border-top: 2px dashed #9a9aae; margin: 28px 0; }
+  .row { display: flex; align-items: baseline; gap: 10px; }
+  .row span:first-child { white-space: nowrap; }
+  .row .dots { flex: 1; border-bottom: 2px dotted #b4b4c4; transform: translateY(-6px); }
+  .row span:last-child { white-space: nowrap; }
+  .open { color: var(--blue); font-weight: 600; }
+  .total { font-size: 34px; font-weight: 700; margin-top: 6px; }
+  .total span:last-child { color: var(--blue); }
+  .foot { text-align: center; color: #55556a; margin-top: 26px; font-size: 21px; }
+
+  .copy { position: absolute; left: 76px; right: 76px; bottom: 92px; }
+  h1 { font-family: var(--display); font-weight: 700; font-size: 86px; line-height: .98; letter-spacing: -0.035em; color: var(--paper); max-width: 860px; }
+  .body { font-family: var(--body); font-size: 31px; line-height: 1.35; color: var(--paper); opacity: .82; margin-top: 30px; max-width: 700px; }
+  .cta { font-family: var(--display); font-weight: 600; font-size: 31px; color: var(--paper); margin-top: 30px; }
+  .cta u { text-decoration-thickness: 3px; text-underline-offset: 6px; }
+  .mark { position: absolute; right: 76px; bottom: 98px; height: 30px; }
+  .side { position: absolute; left: 76px; top: 108px; width: 250px; font-family: var(--body); font-size: 26px; line-height: 1.35; color: var(--paper); opacity: .7; }
+</style></head>
+<body><div class="canvas">
+  <div class="side">Sábado,<br>posada de<br>la cuadra.<br>Te fuiste<br>a las 12.</div>
+
+  <div class="ticket">
+    <div class="t-title">Lo que venía en tu celular</div>
+    <div class="t-head">encontrado en la mesa 4 · 11:48 p.m.</div>
+    <div class="row"><span>Bloqueo de pantalla</span><i class="dots"></i><span>ninguno</span></div>
+    <div class="cut"></div>
+    <div class="row"><span>WhatsApp del negocio</span><i class="dots"></i><span class="open">abierto</span></div>
+    <div class="row"><span>Correo</span><i class="dots"></i><span class="open">abierto</span></div>
+    <div class="row"><span>Facebook de la tienda</span><i class="dots"></i><span class="open">abierto</span></div>
+    <div class="row"><span>Clave del banco</span><i class="dots"></i><span>en Notas</span></div>
+    <div class="row"><span>INE de clientes</span><i class="dots"></i><span>en la galería</span></div>
+    <div class="cut"></div>
+    <div class="row total"><span>Total</span><i class="dots"></i><span>tu negocio</span></div>
+  </div>
+
+  <div class="copy">
+    <h1>Se te quedó el celular en la posada.</h1>
+    <p class="body">Sin bloqueo, quien lo levante entra a todo como si fueras tú. Ponle uno hoy, no el 2 de enero.</p>
+    <p class="cta">Escríbenos <u>AUDITORÍA</u> por DM.</p>
+  </div>
+  <img class="mark" src="../../assets/wordmark-white.png" alt="">
+</div></body></html>
