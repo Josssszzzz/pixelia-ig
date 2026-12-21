@@ -866,5 +866,29 @@
   "media_id": "17984533200134793",
   "permalink": "https://www.instagram.com/p/DhLQdnIjKhc/",
   "error": null
+ },
+ {
+  "fecha": "2026-12-20",
+  "franja": "pm",
+  "carpeta": "posts/2026-12-20-pm",
+  "pilar": "ciberseguridad",
+  "tema": "El celular del negocio olvidado en la mesa de la posada sin bloqueo de pantalla: adentro van WhatsApp del negocio, correo (que recupera todas las demás claves), Facebook de la tienda, la clave del banco en Notas y fotos de INE de clientes para facturar; quien lo levante entra como si fueras tú; 3 pasos antes del 24 y el 31 (PIN de 6 números que no sea cumpleaños ni 123456, ubicar/borrar a distancia y probar que sabes entrar, verificación en dos pasos en correo/WhatsApp/Facebook y sacar claves e INE de la galería y Notas)",
+  "direccion_arte": "ticket de lo que se llevó (nueva): fondo azul; ticket de papel #FBFAF7 en Geist Mono que baja sangrando desde el borde superior a la derecha con borde inferior dentado, sombra suave, sin girar; 'Lo que venía en tu celular / encontrado en la mesa 4 · 11:48 p.m.', renglones con puntos guía (Bloqueo de pantalla … ninguno; WhatsApp/Correo/Facebook … abierto en azul; Clave del banco … en Notas; INE de clientes … en la galería) y 'Total … tu negocio' en azul; columna izquierda con contexto en Geist tenue ('Sábado, posada de la cuadra. Te fuiste a las 12.'); titular Outfit 700 papel abajo, cuerpo corto, CTA con AUDITORÍA subrayado y wordmark blanco; sin serif, sin glow, sin contadores, sin etiquetas mono de barra, sin UI inventada, sin rojo, sin marcas imitadas",
+  "formato": "imagen única",
+  "gancho": "Se te quedó el celular en la posada.",
+  "tecnicas": [
+   "PAS (ticket = problema, total 'tu negocio' = agitación, 3 pasos en caption = solución)",
+   "gancho de escena local (posada de la cuadra, mesa 4, 11:48 p.m.)",
+   "agitación (total: tu negocio; entra como si fuera tú)",
+   "especificidad (clave del banco en Notas, INE de clientes en la galería, PIN que no sea 123456)",
+   "urgencia legítima (fiestas del 24 y el 31; 'hoy, no el 2 de enero'; pocos clientes a la vez)",
+   "guardable/compartible ('Mándaselo a quien trae el celular del negocio')",
+   "CTA de un paso por DM (AUDITORÍA)"
+  ],
+  "tendencia": "Revisadas búsquedas 'tendencias Instagram memes semana diciembre 2026' (aztecajalisco 'No puede ser, ya es diciembre', kontentino social media bites semana 51, socialbee trending memes this week) y 'trending Instagram carousel meme format December 2026' — no usada: el meme de 'ya es diciembre' tiene casi 3 semanas y lo demás son listados genéricos sin un formato fresco que encaje sin audio ni cifras inventadas",
+  "fondo": "azul",
+  "media_id": "18001790793052581",
+  "permalink": "https://www.instagram.com/p/DhMU_7ziEbf/",
+  "error": null
  }
 ]
