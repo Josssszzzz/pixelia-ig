@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../assets/brand.css">
+<style>
+  body, .canvas { background: var(--paper); color: var(--ink); }
+  .ctx { position: absolute; left: 80px; top: 92px; font-family: var(--body); font-size: 27px; line-height: 1.35; color: #6b6b80; }
+  .list { position: absolute; left: 80px; right: 80px; top: 250px; }
+  .lbl { font-family: var(--body); font-size: 26px; color: #6b6b80; margin-bottom: 18px; }
+  .it { font-family: var(--display); font-weight: 600; font-size: 70px; line-height: 1; letter-spacing: -0.025em; padding: 26px 0 30px; border-top: 2px solid rgba(6,6,15,.14); color: #8a8a9c; }
+  .it:last-child { border-bottom: 2px solid rgba(6,6,15,.14); }
+  .it s { text-decoration: none; position: relative; }
+  .it s::after { content: ""; position: absolute; left: -10px; right: -14px; top: 54%; height: 7px; background: var(--blue); border-radius: 4px; transform: rotate(-1.4deg); }
+  .it:nth-child(3) s::after { transform: rotate(.9deg); }
+  .copy { position: absolute; left: 80px; right: 80px; bottom: 96px; }
+  h1 { font-family: var(--display); font-weight: 700; font-size: 104px; line-height: .96; letter-spacing: -0.04em; }
+  h1 span { color: var(--blue); }
+  .mark { position: absolute; right: 80px; top: 96px; height: 28px; }
+</style></head>
+<body><div class="canvas">
+  <p class="ctx">7 de enero. Último día del que<br>entró a ayudarte en la temporada.</p>
+  <img class="mark" src="../../assets/wordmark-blue.png" alt="">
+  <div class="list">
+    <p class="lbl">Te entregó:</p>
+    <p class="it"><s>Las llaves del local</s></p>
+    <p class="it"><s>El mandil</s></p>
+    <p class="it"><s>La copia de la bodega</s></p>
+  </div>
+  <div class="copy">
+    <h1>Te devolvió<br>las llaves.<br><span>¿Y las claves?</span></h1>
+  </div>
+</div></body></html>
