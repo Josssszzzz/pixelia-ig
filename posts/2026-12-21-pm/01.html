@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../assets/brand.css">
+<style>
+  body, .canvas { background: var(--paper); color: var(--ink); }
+  .ctx { position: absolute; left: 80px; top: 92px; font-family: var(--body); font-size: 27px; line-height: 1.35; color: #6b6b80; }
+
+  .chain { position: absolute; left: 80px; right: 80px; top: 196px; }
+  .line { display: grid; grid-template-columns: 250px 1fr; align-items: baseline; padding: 30px 0 32px; border-top: 2px solid rgba(6,6,15,.14); }
+  .line:last-child { border-bottom: 2px solid rgba(6,6,15,.14); }
+  .who { font-family: var(--body); font-size: 24px; line-height: 1.3; color: #6b6b80; }
+  .who b { display: block; font-weight: 500; color: var(--ink); }
+  .said { font-family: var(--display); font-weight: 600; font-size: 54px; line-height: 1.05; letter-spacing: -0.02em; }
+  .said.q { text-indent: -0.4em; }
+  .line.last .said { color: var(--blue); font-weight: 700; }
+  .line.last .who b { color: var(--blue); }
+
+  .copy { position: absolute; left: 80px; right: 80px; bottom: 96px; }
+  h1 { font-family: var(--display); font-weight: 700; font-size: 84px; line-height: .98; letter-spacing: -0.035em; max-width: 900px; }
+  .body { font-family: var(--body); font-size: 31px; line-height: 1.36; color: #3a3a4c; margin-top: 28px; max-width: 760px; }
+  .cta { font-family: var(--display); font-weight: 600; font-size: 31px; margin-top: 28px; }
+  .cta u { text-decoration-color: var(--blue); text-decoration-thickness: 3px; text-underline-offset: 6px; }
+  .mark { position: absolute; right: 80px; bottom: 102px; height: 30px; }
+</style></head>
+<body><div class="canvas">
+  <p class="ctx">Temporada de roscas en una panadería de Tepa.</p>
+
+  <div class="chain">
+    <div class="line"><p class="who"><b>Doña Lupe</b>por WhatsApp</p><p class="said q">“Dos roscas grandes<br>para las 6.”</p></div>
+    <div class="line"><p class="who"><b>Mary</b>en el mostrador</p><p class="said q">“Dos grandes, a las 6.”</p></div>
+    <div class="line"><p class="who"><b>Lalo</b>al pasarlo al horno</p><p class="said q">“Dos… ¿a las 8?”</p></div>
+    <div class="line last"><p class="who"><b>Lo que salió</b>del horno, a las 8</p><p class="said">Una mediana.</p></div>
+  </div>
+
+  <div class="copy">
+    <h1>El pedido jugó al teléfono descompuesto.</h1>
+    <p class="body">Con una app sencilla se apunta una sola vez y lo ven igualito el mostrador, la cocina y el reparto.</p>
+    <p class="cta">Escríbenos <u>APP</u> por DM.</p>
+  </div>
+  <img class="mark" src="../../assets/wordmark-blue.png" alt="">
+</div></body></html>
