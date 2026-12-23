@@ -988,5 +988,58 @@
     "media_id": "17963127357320823",
     "permalink": "https://www.instagram.com/p/DhQZ9rWiPb3/",
     "error": null
+  },
+  {
+    "fecha": "2026-12-22",
+    "franja": "pm",
+    "carpeta": "posts/2026-12-22-pm",
+    "pilar": "marca/proceso (con casos reales)",
+    "tema": "Lo que no te vamos a prometer: en enero la gente cotiza su página y oye 'primer lugar en Google en una semana', 'cien por ciento segura', 'lista en una semana'; en vez de eso: página bien armada por dentro que Google entienda, respaldos que sí se prueban y alguien vigilando, primero entender qué necesitas y luego fechas; como prueba, las cuatro páginas reales completas (Buondì, Mapelo, Angus, Crialtos); si te prometen todo antes de preguntarte nada, desconfía",
+    "direccion_arte": "la promesa citada (nueva): L1 azul, contexto Geist tenue, titular Outfit 700 78px 'Esto no te lo vamos a prometer:' con filete papel corto, y la promesa entre comillas colgadas en Outfit 800 132px abajo como único punto focal (comilla de apertura en #7878FF fuera del margen); L2 tinta con 'En vez de promesas, esto:' y tres renglones en retícula de dos columnas con filetes: la promesa en Geist tenue entre comillas / lo que sí hacemos en Outfit 600 con la segunda mitad en #7878FF; L3 papel con titular Outfit 700 92px (segunda línea azul), las cuatro capturas reales de página completa como tiras verticales lado a lado con marco fino y nombre del cliente en Geist debajo, CTA con PROYECTO subrayado y wordmark azul; sin serif, sin glow, sin contadores, sin etiquetas mono, sin UI inventada, sin objetos de papel, sin tachados, sin rojo",
+    "formato": "carrusel 3",
+    "fondo": "azul → tinta → papel",
+    "gancho": "Esto no te lo vamos a prometer: “Primer lugar en Google en una semana.”",
+    "estructura": "antes/después/puente: la promesa que oyes → lo que sí hacemos en su lugar → la prueba (páginas reales en línea) + CTA",
+    "tecnicas": [
+      "antes/después/puente",
+      "gancho de contraste con tensión (promesa citada que se niega)",
+      "prueba social real (4 clientes etiquetados en L3)",
+      "especificidad (tres promesas concretas y su alternativa)",
+      "urgencia legítima (cotizaciones de enero; pocos clientes a la vez)",
+      "compartible (mándaselo a quien está cotizando)",
+      "reducción de fricción (PROYECTO por DM)"
+    ],
+    "palabra_dm": "PROYECTO",
+    "hashtags": "#Pixelia #PixeliaMX #Tepatitlán #LosAltosDeJalisco #Zapotlanejo #Jalisco #DesarrolloWeb #PaginasWeb #DiseñoWeb #MarketingDigital #Emprendedores #NegociosLocales #PyMEsMexico",
+    "tendencia": "Revisadas búsquedas 'tendencia meme Instagram TikTok esta semana diciembre 2026' (aztecajalisco 'ya es diciembre', CNN/KEYT '23 memes de 2026' 19 dic, que.es trends TikTok dic 1, '2026 es el nuevo 2016') e 'Instagram trend meme format this week December 22 2026' (socialbee, buzzincontent recap 2026) — no usada: '2026 es el nuevo 2016' es de enero; el resto son recaps del año o memes de más de 3 semanas",
+    "material_real": "sí (assets/work/render-{buondi,mapelo,angus,crialtos}.jpg completas en L3; assets/fotos/ sigue vacío)",
+    "user_tags": {
+      "03": [
+        {
+          "username": "cafe.buondi",
+          "x": 0.17,
+          "y": 0.55
+        },
+        {
+          "username": "tequilamapelo",
+          "x": 0.39,
+          "y": 0.55
+        },
+        {
+          "username": "angusdemexico",
+          "x": 0.61,
+          "y": 0.55
+        },
+        {
+          "username": "crialtos",
+          "x": 0.83,
+          "y": 0.55
+        }
+      ]
+    },
+    "caption": "“Primer lugar en Google en una semana.” Eso no te lo vamos a prometer.\n\nEn enero mucha gente cotiza su página y oye cosas bonitas: primer lugar en Google, cien por ciento segura, lista en una semana. Suena bien hasta que pagas y no llega.\n\nLo que sí hacemos:\n→ Una página bien armada por dentro, para que Google entienda de qué es tu negocio.\n→ Respaldos que sí se prueban y alguien pendiente de que todo siga en pie.\n→ Primero entendemos qué necesitas. Las fechas vienen después, no antes.\n\nY en vez de promesas, te enseñamos lo que ya está en línea: @cafe.buondi, @tequilamapelo, @angusdemexico y @crialtos. Ábrelas desde tu celular y juzga tú.\n\nSi alguien te promete todo antes de preguntarte nada, desconfía. Mándaselo a quien está cotizando la página de tu negocio.\n\n¿Vas a arrancar en enero? Escríbenos PROYECTO por DM y te decimos con honestidad qué sí se puede. Trabajamos con pocos clientes a la vez, así que mejor platicarlo desde ahora.\n\nPixelia · Tepatitlán, Jalisco\n\n#Pixelia #PixeliaMX #Tepatitlán #LosAltosDeJalisco #Zapotlanejo #Jalisco #DesarrolloWeb #PaginasWeb #DiseñoWeb #MarketingDigital #Emprendedores #NegociosLocales #PyMEsMexico\n",
+    "media_id": "17912567850655925",
+    "permalink": "https://www.instagram.com/p/DhRev7oCEWf/",
+    "error": null
   }
 ]
