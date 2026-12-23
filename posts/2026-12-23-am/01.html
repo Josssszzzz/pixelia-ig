@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../assets/brand.css">
+<style>
+  body, .canvas { background: var(--ink); color: var(--paper); }
+  /* esquinas de visor */
+  .c { position: absolute; width: 56px; height: 56px; border-color: rgba(240,238,246,.45); border-style: solid; border-width: 0; }
+  .tl { left: 56px; top: 56px; border-left-width: 3px; border-top-width: 3px; }
+  .tr { right: 56px; top: 56px; border-right-width: 3px; border-top-width: 3px; }
+  .bl { left: 56px; bottom: 56px; border-left-width: 3px; border-bottom-width: 3px; }
+  .br { right: 56px; bottom: 56px; border-right-width: 3px; border-bottom-width: 3px; }
+  /* texto en pantalla de la cámara */
+  .osd { position: absolute; top: 96px; font-family: var(--mono); font-size: 28px; letter-spacing: .02em; color: rgba(240,238,246,.7); }
+  .osd.l { left: 104px; }
+  .osd.r { right: 104px; display: flex; align-items: center; gap: 14px; }
+  .dot { width: 14px; height: 14px; border-radius: 50%; background: var(--signal); }
+  h1 { position: absolute; left: 104px; right: 40px; top: 560px; font-family: var(--display); font-weight: 700; font-size: 112px; line-height: .96; letter-spacing: -0.045em; }
+  .body { position: absolute; left: 104px; width: 820px; top: 960px; font-family: var(--body); font-size: 34px; line-height: 1.36; color: rgba(240,238,246,.72); }
+  .foot { position: absolute; left: 104px; right: 104px; bottom: 104px; display: flex; justify-content: space-between; align-items: flex-end; }
+  .cta { font-family: var(--display); font-weight: 600; font-size: 34px; }
+  .cta b { font-weight: 600; color: var(--blue-glow); }
+  .mark { height: 30px; }
+</style></head>
+<body><div class="canvas">
+  <i class="c tl"></i><i class="c tr"></i><i class="c bl"></i><i class="c br"></i>
+  <p class="osd l">CAM 2 · MOSTRADOR</p>
+  <p class="osd r"><span class="dot"></span>24-12-2026 03:12:47</p>
+
+  <h1>Tus cámaras<br>siguen con la clave<br>del instalador.</h1>
+  <p class="body">La clave de fábrica viene en el manual.<br>Y el manual está en internet.</p>
+
+  <div class="foot">
+    <p class="cta">Escríbenos <b>CÁMARAS</b> por DM.</p>
+    <img class="mark" src="../../assets/wordmark-white.png" alt="">
+  </div>
+</div></body></html>

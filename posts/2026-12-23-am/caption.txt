@@ -1,0 +1,20 @@
+Tus cámaras siguen con la clave del instalador. ¿Ya lo revisaste?
+
+En estas fechas todos vemos el local desde el celular: en la posada, de viaje, en Nochebuena.
+
+El problema es cuando el grabador de las cámaras quedó abierto a internet con el usuario y la clave de fábrica. Esas claves vienen en el manual, y el manual está en internet. Así cualquiera puede ver tu mostrador, tu caja y quién entra y sale.
+
+Antes de cerrar por las fiestas:
+→ Cambia el usuario y la clave de fábrica del grabador, no solo la de la app.
+→ Actualiza el grabador y las cámaras.
+→ Si nadie usa la vista remota, apágala. Si sí la usan, que no quede abierta directo en el módem.
+
+Guárdalo y mándaselo a quien te instaló las cámaras.
+
+Fuentes: SANS Internet Storm Center (abril 2026) y Bitsight vía Xataka Android (2025).
+
+¿No sabes cómo quedaron las tuyas? Escríbenos CÁMARAS por DM y lo revisamos contigo. Trabajamos con pocos clientes a la vez, así que mejor antes de que cierres.
+
+Pixelia · Tepatitlán, Jalisco
+
+#Pixelia #PixeliaMX #Tepatitlán #SanJuanDeLosLagos #Yahualica #LosAltosDeJalisco #Ciberseguridad #SeguridadInformática #CiberseguridadPyME #NegociosLocales #Empresarios #Emprendedores
