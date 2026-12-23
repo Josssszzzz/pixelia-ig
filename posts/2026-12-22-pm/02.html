@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../assets/brand.css">
+<style>
+  body, .canvas { background: var(--ink); color: var(--paper); }
+  .mark { position: absolute; right: 80px; top: 96px; height: 28px; }
+  h2 { position: absolute; left: 80px; top: 88px; font-family: var(--display); font-weight: 700; font-size: 64px; line-height: 1.02; letter-spacing: -0.03em; }
+  .rows { position: absolute; left: 80px; right: 80px; top: 300px; }
+  .row { display: grid; grid-template-columns: 330px 1fr; gap: 40px; padding: 40px 0 44px; border-top: 2px solid rgba(240,238,246,.16); }
+  .row:last-child { border-bottom: 2px solid rgba(240,238,246,.16); }
+  .no { font-family: var(--body); font-size: 30px; line-height: 1.3; color: var(--paper-60); }
+  .si { font-family: var(--display); font-weight: 600; font-size: 50px; line-height: 1.06; letter-spacing: -0.02em; }
+  .si b { font-weight: 600; color: var(--blue-glow); }
+  .foot { position: absolute; left: 80px; right: 80px; bottom: 96px; font-family: var(--body); font-size: 30px; line-height: 1.4; color: var(--paper-60); }
+</style></head>
+<body><div class="canvas">
+  <h2>En vez de<br>promesas, esto:</h2>
+  <img class="mark" src="../../assets/wordmark-white.png" alt="">
+  <div class="rows">
+    <div class="row"><p class="no">“Primer lugar en Google en una semana.”</p><p class="si">Una página bien armada por dentro, <b>que Google sí entienda.</b></p></div>
+    <div class="row"><p class="no">“Queda cien por ciento segura.”</p><p class="si">Respaldos que sí se prueban <b>y alguien vigilando.</b></p></div>
+    <div class="row"><p class="no">“Te la entregamos en una semana.”</p><p class="si">Primero entender qué necesitas. <b>Luego, fechas.</b></p></div>
+  </div>
+  <p class="foot">Si alguien te lo promete todo antes de preguntarte nada, desconfía.</p>
+</div></body></html>
