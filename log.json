@@ -1099,5 +1099,29 @@
     "media_id": "18101485796255887",
     "permalink": "https://www.instagram.com/p/DhUDl0TCP6r/",
     "error": null
+  },
+  {
+    "fecha": "2026-12-24",
+    "franja": "am",
+    "carpeta": "posts/2026-12-24-am",
+    "pilar": "ciberseguridad",
+    "tema": "La compu del negocio en vacaciones: en Nochebuena la tienda cierra y la laptop del negocio queda en la casa; los primos bajan un juego 'gratis' o un mod que trae un programa que roba las contraseñas guardadas (correo, banco, Facebook de la tienda); 3 pasos (usuario propio sin permiso de instalar, cerrar sesión en banco y correo y no guardar claves, si ya bajaron algo cambiar claves desde otro equipo empezando por el correo); fuentes Malwarebytes jun 2026 y Kaspersky Stealka (sin cifras)",
+    "direccion_arte": "objetos en píxeles (variante de Pixel, sin dígitos ni celdas que escapan): L1 papel con contexto Geist tenue y wordmark azul arriba, titular Outfit 700 100px con 'es de los primos.' en azul, control de videojuego genérico construido con celdas tinta (cruceta y botones azules, select/start huecos) en el tercio inferior; L2 azul con 'El juego era gratis.' Outfit 700 116px arriba, regalo con moño de celdas papel (listón como hueco) al centro y cuerpo Geist 'Venía con regalo:…'; L3 tinta con 'Antes de prestarla esta noche:' y 3 pasos Outfit 600 con nota Geist y viñeta cuadrada #7878FF, CTA COMPU; orden papel → azul → tinta; sin serif, sin glow, sin contadores, sin etiquetas mono, sin UI inventada, sin filetes, sin rojo, sin marcas reales",
+    "formato": "carrusel 3",
+    "gancho": "Estas vacaciones, la compu del negocio es de los primos.",
+    "tendencia": "Revisada búsqueda 'tendencia meme Instagram TikTok Navidad 24 diciembre 2026' (vistazo 'Bienvenido diciembre' 1 dic, aztecajalisco 'ya es diciembre', nmas '¿Y eso qué tiene que ver con la Navidad?', hoy.com.py '¿Y la novia?' momentos incómodos, CNN/KEYT 23 memes de 2026) — no usada: memes de inicio de mes o que regresan cada año, y recaps; nada fresco que encaje sin audio ni inventar",
+    "tecnicas": [
+      "PAS (una lámina por paso)",
+      "gancho de escena local de temporada (Nochebuena, los primos)",
+      "agitación (te enteras en enero; correo, banco y Facebook de la tienda)",
+      "especificidad (usuario sin permiso de instalar, cambiar claves desde otro equipo empezando por el correo)",
+      "urgencia legítima (esta noche; pocos clientes a la vez)",
+      "guardable/compartible (mándaselo a quien presta la compu)",
+      "fuente citada",
+      "reducción de fricción (COMPU por DM)"
+    ],
+    "media_id": "18113986316343410",
+    "permalink": "https://www.instagram.com/p/DhVjp4ZiKGj/",
+    "error": null
   }
 ]
