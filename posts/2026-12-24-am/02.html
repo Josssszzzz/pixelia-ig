@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../assets/brand.css"><link rel="stylesheet" href="_f.css">
+<style>
+body { background:var(--blue); }
+.hl { top:96px; font-size:116px; color:var(--paper); }
+.gift { left:254px; top:330px; }
+.bd { top:1000px; color:var(--paper); font-size:38px; line-height:1.36; max-width:860px; }
+.bd b { font-weight:600; }
+</style></head><body><div class="canvas">
+<div class="pad h hl">El juego era gratis.</div>
+<div class="px gift" id="g"></div>
+<div class="pad b bd"><b>Venía con regalo:</b> un programa que copia las contraseñas guardadas en esa compu. Correo, banco, el Facebook de la tienda.</div>
+<img class="wm" src="../../assets/wordmark-white.png" alt="Pixelia">
+</div>
+<script src="_px.js"></script>
+<script>
+grid(document.getElementById('g'), [
+ "..###...###..",
+ ".#...#.#...#.",
+ ".#....#....#.",
+ "..####.####..",
+ "#####...#####",
+ "#####...#####",
+ ".............",
+ ".####...####.",
+ ".####...####.",
+ ".####...####.",
+ ".####...####.",
+ ".####...####.",
+ ".####...####.",
+], 44, 5, {'#':'#F0EEF6'});
+</script>
+</body></html>

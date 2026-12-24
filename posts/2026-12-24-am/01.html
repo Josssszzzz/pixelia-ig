@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../assets/brand.css"><link rel="stylesheet" href="_f.css">
+<style>
+body { background:var(--paper); color:var(--ink); }
+.ctx { top:92px; font:400 34px/1.38 var(--body); color:rgba(6,6,15,.55); }
+.hl { top:200px; font-size:100px; }
+.hl span { color:var(--blue); }
+.pad-x { left:108px; top:770px; }
+.wm { top:100px; bottom:auto; }
+</style></head><body><div class="canvas">
+<div class="pad ctx">24 de diciembre. La tienda cerrada,<br>la familia en la casa.</div>
+<div class="pad h hl">Estas vacaciones,<br>la compu del negocio<br><span>es de los primos.</span></div>
+<div class="px pad-x" id="g"></div>
+<img class="wm" src="../../assets/wordmark-blue.png" alt="Pixelia">
+</div>
+<script src="_px.js"></script>
+<script>
+grid(document.getElementById('g'), [
+ "..####################..",
+ ".######################.",
+ "########################",
+ "####b##############b####",
+ "###bbb###########b###b##",
+ "####b#####pp#pp####b####",
+ "########################",
+ "#########......#########",
+ "########........########",
+ ".######..........######.",
+ "..####............####..",
+], 36, 4, {'#':'#06060F','b':'#2525CC','p':'#F0EEF6'});
+</script>
+</body></html>

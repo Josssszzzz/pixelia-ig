@@ -1,0 +1,6 @@
+.pad { position:absolute; left:84px; right:84px; }
+.h { font-family:var(--display); font-weight:700; letter-spacing:-0.035em; line-height:1.02; }
+.b { font:400 34px/1.38 var(--body); }
+.wm { position:absolute; right:84px; bottom:86px; height:34px; }
+.px { position:absolute; }
+.px i { position:absolute; display:block; }
