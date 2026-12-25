@@ -57,3 +57,4 @@ Si cambia una línea, volver a correr `audio` y luego `todo`.
 ## Límite y cola
 - El plan actual de Windsor permite **1 subida al día** (se reinicia a medianoche del Pacífico, 1 a 2 am de México). Nunca intentar dos.
 - Si `historial.json` tiene una entrada con `estado: "en cola"`, ese día se sube esa (usar su `url`; si ya no responde, volver a producirla con `motor.py` y `publicar.sh`) y no se crea otra. Al subirla: poner `fecha` y `video_id`, quitar `estado` y `url`.
+- **Antes de subir un episodio en cola**, consultar los títulos del canal (Windsor `get_data`, connector `youtube`, campos `video` y `video_title`, `last_7dT`). José a veces lo sube a mano: si ya está, NO subirlo otra vez; poner su `video_id` y fecha real, quitar `estado` y `url`, y crear y subir una historia nueva ese día.
