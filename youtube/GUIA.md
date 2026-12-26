@@ -58,3 +58,14 @@ Si cambia una línea, volver a correr `audio` y luego `todo`.
 - El plan actual de Windsor permite **1 subida al día** (se reinicia a medianoche del Pacífico, 1 a 2 am de México). Nunca intentar dos.
 - Si `historial.json` tiene una entrada con `estado: "en cola"`, ese día se sube esa (usar su `url`; si ya no responde, volver a producirla con `motor.py` y `publicar.sh`) y no se crea otra. Al subirla: poner `fecha` y `video_id`, quitar `estado` y `url`.
 - **Antes de subir un episodio en cola**, consultar los títulos del canal (Windsor `get_data`, connector `youtube`, campos `video` y `video_title`, `last_7dT`). José a veces lo sube a mano: si ya está, NO subirlo otra vez; poner su `video_id` y fecha real, quitar `estado` y `url`, y crear y subir una historia nueva ese día.
+
+## Video largo (horizontal) y su Short
+- Archivo `largos/LNN.py` con `formato="largo"` (1920x1080) y `ph=True`; ver L01.py. De 4 a 7 minutos (700 a 1200 palabras). Los subtítulos y encuadres se ajustan solos.
+- **Primeros 30 s: 15 a 20 cortes.** Adelanta las 4 o 5 imágenes más fuertes de la historia sin explicarlas; luego la `tarjeta` con el título del caso (diseño propio del canal, nunca copiar la marca ni la interfaz de Reddit).
+- `planos=[(marca,x,y,zoom)]` hace cortes secos. Encuadres listos en L01: `G` general, `M` medio, `P` primer plano, `D` detalle. Cambiar de plano cada 1 a 2 s en el gancho y cada 3 a 5 s después; cortar siempre a quien habla o a quien reacciona.
+- Un giro nuevo cada 45 a 60 s, una pausa para que el público opine a la mitad, y un segundo giro grande cerca del final. Terminar con dos preguntas.
+- Insertos nuevos: `tarjeta`, `onda` (grabación), `objeto`, `libreta`; `muebles`, `agua`; en largos `dx` los mueve a un lado para no tapar caras.
+- Short del largo: `episodios/epNN.py` que reutiliza escenas de `largos/LNN.py` (ver ep03.py). Se entiende solo, se guarda un giro y manda al video completo. 55 a 80 s.
+- Miniatura 1280x720 en `miniaturas/` (ver miniaturas/L01.py): dos personajes con emoción fuerte y máximo 7 palabras. Se pone con Windsor `youtube_update_video_thumbnail` después de subir.
+- El largo tarda unos 10 min en dibujarse: correrlo por partes (`todo 0 1 2 ...`) o en segundo plano y esperar a que termine.
+- Orden de la cola: de arriba hacia abajo, 1 por día mientras no cambie el plan de Windsor.

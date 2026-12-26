@@ -126,6 +126,10 @@ def objeto(c,k,x,y,t):
     elif k=="sobre":path(c,[(-62,-40),(62,-40),(62,40),(-62,40)]);fillo(c,hx("F8EBCB"),8);linea(c,[(-58,-36),(0,10),(58,-36)],6)
     elif k=="plato":oval(c,0,0,78,20);fillo(c,(1,1,1),8);oval(c,0,-14,50,26);fillo(c,hx("D9853B"),7)
     elif k=="tablet":path(c,[(-95,-66),(95,-66),(95,66),(-95,66)]);fillo(c,INK,8);c.rectangle(-84,-55,168,110);c.set_source_rgb(*hx("9FE3F2"));c.fill()
+    elif k=="telefono":c.rotate(-1.35);path(c,[(-62,-26),(-62,-52,-22,-52,-20,-24),(-8,-14,8,-14,20,-24),(22,-52,62,-52,62,-26),(56,22,-56,22,-62,-26)]);fillo(c,hx("C8402F"),8,(-8,-5))
+    elif k=="vaso":path(c,[(-26,-38),(26,-38),(19,38),(-19,38)]);fillo(c,hx("BFE8F5"),7,(-7,0))
+    elif k=="libreta":path(c,[(-48,-62),(48,-62),(48,62),(-48,62)]);fillo(c,hx("7A4B2E"),8,(-10,-6));path(c,[(-26,-36),(28,-36),(28,-8),(-26,-8)]);fillo(c,hx("FFF6DC"),5)
+    elif k=="papel":path(c,[(-52,-68),(52,-68),(52,68),(-52,68)]);fillo(c,hx("FFFDF7"),7);[linea(c,[(-34,-44+i*22),(34-(i%3)*12,-44+i*22)],5,hx("8A8397")) for i in range(5)]
     elif k=="llaves":oval(c,0,0,18,18);c.set_source_rgb(*hx("F6BE3B"));c.set_line_width(8);c.stroke();linea(c,[(8,16),(22,52)],9,hx("F6BE3B"))
     elif k=="dinero":
         for i in range(3):path(c,[(-60+i*8,-28-i*9),(60+i*8,-28-i*9),(60+i*8,28-i*9),(-60+i*8,28-i*9)]);fillo(c,hx("7DBE7A"),6)
@@ -139,6 +143,9 @@ def dibuja(c,p,e,t,boca=0,f=1,camina=0,mira=(.4,0),obj=None,sentado=False,lagr=F
     if not sentado:
         oval(c,0,4,150*an,22);c.set_source_rgba(0,0,0,.28);c.fill()
     dy=e["dy"]+(abs(math.sin(t*9))*-12 if camina else 0)
+    if sentado:
+        c.translate(0,125)
+        for q in(-1,1):tubo(c,[(q*48*an,-330),(q*66*an,-262),(q*64*an,-150)],p["pant"],56);path(c,[(q*64*an-34,-152),(q*64*an-34,-176,q*64*an+34,-176,q*64*an+34,-152),(q*64*an+38,-122),(q*64*an-38,-122)]);fillo(c,p.get("zap",hx("3A2C3E")),8)
     if not sentado:
         for q in(-1,1):
             s=math.sin(t*9+(0 if q>0 else PI)) if camina else 0
@@ -182,6 +189,6 @@ def dibuja(c,p,e,t,boca=0,f=1,camina=0,mira=(.4,0),obj=None,sentado=False,lagr=F
         s=(q*92*w,-560+res);ee,h=codo(s,(hx_,hy+j*(1 if abs(hy)<600 else .4)),q)
         curvo(c,s,ee,h,rop,46)
         if p.get("manga")=="corta":curvo(c,s,ee,h,piel,36);m=(s[0]+(ee[0]-s[0])*.6,s[1]+(ee[1]-s[1])*.6);tubo(c,[s,m],rop,50,8)
-        if obj and q==f:objeto(c,obj,h[0]+(0 if obj in("celular","taza","llaves") else -40*f),h[1]-(38 if obj=="celular" else 30),t)
+        if obj and q==f:objeto(c,obj,h[0]+(0 if obj in("celular","taza","llaves") else 14*f if obj=="telefono" else -40*f),h[1]-(38 if obj=="celular" else 30),t)
         oval(c,h[0],h[1],28,27);fillo(c,piel,8);linea(c,[(h[0]-q*8,h[1]-14),(h[0]+q*2,h[1]-4)],5,osc(piel,.5))
     c.restore()
