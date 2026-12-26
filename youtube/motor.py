@@ -86,6 +86,11 @@ def sfx(k):
         o=np.zeros(int(.9*SR))
         for i in(0,.24):x=t(.3);a=int(i*SR);o[a:a+len(x)]+=.8*np.sin(2*PI*52*x)*np.exp(-x*16)
         return o
+    if k=="ladrido":
+        o=np.zeros(int(.6*SR))
+        for i in(0,.27):x=t(.17);a=int(i*SR);o[a:a+len(x)]+=.75*(np.sign(np.sin(2*PI*(430*x-700*x*x)))*.45+.55*np.convolve(r.normal(size=len(x)),np.ones(5)/5,"same"))*np.sin(PI*x/.17)**1.5
+        return o
+    if k=="rasgar":x=t(.35);return .55*r.normal(size=len(x))*np.sin(PI*x/.35)*(.5+.5*np.sign(np.sin(2*PI*38*x)))
     if k=="vaso":x=t(.5);return .5*r.normal(size=len(x))*np.exp(-x*14)+.2*np.sin(2*PI*2300*x)*np.exp(-x*22)
     if k=="tono":x=t(1.0);return .2*np.sin(2*PI*425*x)*(x<.9)
     if k=="corte":x=t(.09);return .25*r.normal(size=len(x))*np.exp(-x*60)
@@ -272,12 +277,18 @@ def cuadro_(EP,ES,i,fr):
         zz=max(1+(z-1)*pa,W/1690);c.save();c.translate(X0,Y0);c.scale(zz,zz);c.translate(-(540+(cx-540)*(pa if not HZ else 1)),-(960+(cy-960)*pa));c.translate(-310,-190);c.scale(1/1.3,1/1.3);c.set_source_surface(s,0,0);c.paint();c.restore()
     mundo=lambda:(c.save(),c.translate(X0,Y0),c.scale(z,z),c.translate(-cx,-cy))
     mundo();ac=E.get("actores",[]);F=E.get("frente")
-    for n_,x,y in E.get("muebles",[]):c.save();c.translate(x,y);MUEBLES[n_](c);c.restore()
+    for n_,x,y,*q in E.get("muebles",[]):  # 4o valor opcional: marca en que desaparece
+        if q and t>=TT(q[0]):continue
+        c.save();c.translate(x,y);MUEBLES[n_](c);c.restore()
+    pos={}
     for A in sorted(ac,key=lambda a:a.get("capa",0)):
         cam_=sorted([(TT(m),ch) for m,quien,ch in E.get("acciones",[]) if quien==A["id"]],key=lambda q:q[0]);st,e,cam=estado(A,cam_,t);p=EP["personajes"][A["ficha"] if "ficha" in A else A["id"]];boca=0
         for l in ls:
             if l["quien"]==A["id"] and l["a"]<=t<l["b"]:boca=l["env"][min(len(l["env"])-1,int((t-l["a"])*FPS))]
+        k_=p.get("alto",1)*st["z"];pos[A["id"]]=(e["x"]+st["f"]*k_*(((42 if st["sentado"] else 94)) if p.get("perro") else e["rx"]),e["y"]+k_*(-236 if p.get("perro") else e["ry"]))
         c.save();c.translate(e["x"],e["y"]);c.scale(st["z"],st["z"]);dibuja(c,p,e,t,boca,st["f"],cam,st["mira"],st["obj"],st["sentado"],st["lagrimas"]);c.restore()
+    for a_,b_ in E.get("correa",[]):  # (persona, perro)
+        (xa,ya),(xb,yb)=pos[a_],pos[b_];h_=max(20,190-abs(xa-xb)*.45);pt=[(xa,ya),(xa+(xb-xa)*.3,ya+(yb-ya)*.4+h_,xa+(xb-xa)*.7,ya+(yb-ya)*.8+h_,xb,yb)];linea(c,pt,20);linea(c,pt,9,hx("E2502C"))
     if E.get("agua"):  # (marca,x,y) salpicadura
         u=t-TT(E["agua"][0])
         if 0<=u<.9:

@@ -70,8 +70,9 @@ def pelo_frente(c,p,f):
         for q in(-1,1):path(c,[(q*98,-760),(q*122,-740,q*118,-690,q*96,-690),(q*88,-720)]);fillo(c,col,8)
         return
     if st=="gorra":
+        c.translate(0,-24)
         path(c,[(-104,-752),(-104,-850,-50,-862,0,-862),(60,-862,106,-845,104,-752)]);fillo(c,p.get("cgorra",hx("C8402F")),9,s)
-        path(c,[(20*f-10,-762),(80*f,-790,170*f,-770,176*f,-745),(120*f,-738,60*f,-742,20*f-10,-745)]);fillo(c,osc(p.get("cgorra",hx("C8402F"))),9);return
+        path(c,[(20*f-10,-762),(80*f,-790,170*f,-770,176*f,-745),(120*f,-738,60*f,-742,20*f-10,-745)]);fillo(c,osc(p.get("cgorra",hx("C8402F"))),9);c.translate(0,24);return
     if st in("corto","rizado"):
         path(c,[(-102,-712),(-118,-790,-90,-858,-10,-858),(20,-882,60,-866,56,-850),(110,-836,116,-770,102,-712),(94,-740,88,-760,80,-776),(50,-762,10,-770,-10,-790),(-30,-766,-70,-764,-84,-770),(-90,-750,-96,-730,-102,-712)]);fillo(c,col,9,s)
     else:
@@ -131,13 +132,68 @@ def objeto(c,k,x,y,t):
     elif k=="libreta":path(c,[(-48,-62),(48,-62),(48,62),(-48,62)]);fillo(c,hx("7A4B2E"),8,(-10,-6));path(c,[(-26,-36),(28,-36),(28,-8),(-26,-8)]);fillo(c,hx("FFF6DC"),5)
     elif k=="papel":path(c,[(-52,-68),(52,-68),(52,68),(-52,68)]);fillo(c,hx("FFFDF7"),7);[linea(c,[(-34,-44+i*22),(34-(i%3)*12,-44+i*22)],5,hx("8A8397")) for i in range(5)]
     elif k=="llaves":oval(c,0,0,18,18);c.set_source_rgb(*hx("F6BE3B"));c.set_line_width(8);c.stroke();linea(c,[(8,16),(22,52)],9,hx("F6BE3B"))
+    elif k=="foto":
+        path(c,[(-62,-70),(62,-70),(62,74),(-62,74)]);fillo(c,hx("FFFDF7"),5);c.rectangle(-52,-60,104,100);c.set_source_rgb(*hx("8FC1B5"));c.fill()
+        c.translate(-8,36);c.scale(.23,.23);perro(c,dict(piel=hx("D08A4A"),cpelo=hx("8A4F2A")),dict(objetivo(dict(pose="idle",emo="feliz"))),0,sent=True)
+    elif k=="cartel":
+        path(c,[(-62,-84),(62,-84),(62,84),(-62,84)]);fillo(c,hx("FFFDF7"),5);c.rectangle(-59,-81,118,38);c.set_source_rgb(*hx("E2502C"));c.fill()
+        c.select_font_face("Archivo Black")
+        for s_,z_,y_,cc in(("SE BUSCA",21,-55,(1,1,1)),("CANELO",22,74,INK)):c.set_font_size(z_);c.new_path();c.move_to(-c.text_extents(s_)[4]/2,y_);c.set_source_rgb(*cc);c.show_text(s_)
+        c.translate(-8,48);c.scale(.2,.2);perro(c,dict(piel=hx("D08A4A"),cpelo=hx("8A4F2A")),dict(objetivo(dict(pose="idle",emo="feliz"))),0,sent=True)
     elif k=="dinero":
         for i in range(3):path(c,[(-60+i*8,-28-i*9),(60+i*8,-28-i*9),(60+i*8,28-i*9),(-60+i*8,28-i*9)]);fillo(c,hx("7DBE7A"),6)
         oval(c,16,-18,16,16);c.set_source_rgb(*hx("3F8450"));c.fill()
     c.restore()
 
+def perro(c,p,e,t,f=1,camina=0,mira=(.4,0),sent=False,lagr=False):
+    """ficha con perro=1; usa emo, sentado, lagrimas y pose dar (da la pata). flaco, mecate y collar opcionales. Origen en las patas"""
+    a,b=p["piel"],p["cpelo"];cla=mez(a,(1,1,1),.55);fl=p.get("flaco");ph=p.get("fase",0);ale=e["curva"]>.5;res=math.sin(t*(7 if ale else 2.6)+ph)*3
+    c.save();c.scale(f,1);oval(c,-10,4,130,16);c.set_source_rgba(0,0,0,.28);c.fill();g=9
+    if camina:c.translate(0,-abs(math.sin(t*g))*16)
+    w=math.sin(t*(17 if ale else 3))*(34 if ale else 8);caida=0 if e["curva"]>-.3 else 95
+    ax,ay=(-95,-55) if sent else (-122,-215)
+    linea(c,[(ax,ay),(ax-50,ay-10+caida*.3,ax-62+w*.4,ay-60+caida,ax-52+w,ay-105+caida*1.5)],38);linea(c,[(ax,ay),(ax-50,ay-10+caida*.3,ax-62+w*.4,ay-60+caida,ax-52+w,ay-105+caida*1.5)],22,b)
+    pata=lambda x,y,s,col,lz=0:(tubo(c,[(x,y),(x+s*.5,y*.5),(x+s,-20)],col,30,8),oval(c,x+s+8,-14,25,16),fillo(c,cla,8))
+    u=lambda k:math.sin(t*g*1.5+k)*46 if camina else 0
+    alza=max(0,min(1,(-296-e["ry"])/174))
+    if sent:
+        pata(62,-120,0,osc(a,.15))
+        path(c,[(-40,-6),(-118,-10,-112,-120,-60,-180),(-20,-235,20,-265,60,-262),(100,-250,96,-150,80,-110),(70,-60,40,-6,-40,-6)]);fillo(c,a,9,(-16,-8))
+        path(c,[(92,-215),(98,-150,80,-110,66,-100),(50,-130,60,-190,92,-215)]);c.set_source_rgb(*cla);c.fill()
+        oval(c,-52,-62,50,56);fillo(c,a,8,(-10,-6));oval(c,-24,-14,38,16);fillo(c,cla,8)
+        if alza>.1:tubo(c,[(56,-130),(100,-118-20*alza),(128,-90-85*alza)],a,30,8);oval(c,132,-92-88*alza,21,18);fillo(c,cla,8)
+        else:pata(38,-130,0,a)
+        hx_,hy=70,-318
+    else:
+        pata(-80,-150,u(PI),osc(a,.18));pata(82,-150,u(0),osc(a,.18));k=22 if fl else 0
+        path(c,[(-128,-190),(-130,-250,-80,-258,-30,-250),(20,-244,60,-262,100,-256),(130,-240,126,-150,90,-126),(40,-112-k*1.6,-50,-116-k*1.8,-92,-128),(-124,-140,-128,-160,-128,-190)]);fillo(c,a,9,(-8,-14))
+        path(c,[(-90,-254),(-70,-262,-20,-256,0,-248),(-6,-200,-70,-196,-90,-254)]);c.set_source_rgb(*b);c.fill()
+        if fl:[linea(c,[(q,-222),(q+12,-196,q+10,-176,q-2,-164)],6,osc(a,.4)) for q in(-12,16,44)]
+        pata(-104,-150,u(1.2),a);pata(58,-150,u(PI+1.2),a);hx_,hy=122,-322
+    # cuello, collar y cabeza
+    tubo(c,[(hx_-22,hy+92),(hx_-6,hy+40)],a,64,8);cc=p.get("collar")
+    if cc or p.get("mecate"):
+        linea(c,[(hx_-56,hy+66),(hx_-30,hy+88,hx_+4,hy+92,hx_+30,hy+78)],26);linea(c,[(hx_-56,hy+66),(hx_-30,hy+88,hx_+4,hy+92,hx_+30,hy+78)],13,cc or hx("D9B97A"))
+        if cc:oval(c,hx_-2,hy+104,12,12);fillo(c,hx("F6BE3B"),5)
+        else:linea(c,[(hx_-20,hy+88),(hx_-30,hy+130,hx_-4,hy+150,hx_-18,hy+196)],20);linea(c,[(hx_-20,hy+88),(hx_-30,hy+130,hx_-4,hy+150,hx_-18,hy+196)],9,hx("D9B97A"))
+    c.translate(hx_,hy+res);c.rotate(e["head"]*.9+(-.1 if ale else .05))
+    oval(c,0,0,82,74);fillo(c,a,9,(-14,-8));path(c,[(6,-68),(44,-66,72,-34,70,-6),(40,10,8,-10,6,-68)]);c.set_source_rgb(*mez(a,b,.55));c.fill()
+    path(c,[(28,2),(60,-10,112,-4,114,22),(114,52,70,62,34,54),(14,46,10,16,28,2)]);fillo(c,cla,8);oval(c,106,6,18,14);fillo(c,INK,2)
+    if ale:path(c,[(66,48),(64,92,98,92,94,44)]);fillo(c,hx("E8697A"),7);linea(c,[(44,44),(62,60,90,56,106,38)],8)
+    else:linea(c,[(52,46),(68,34 if e["curva"]<-.3 else 48,86,36,100,42)],8)
+    ab=e["ojo"]*(.08 if ((t+ph)%3.1)<.11 else 1)
+    for x in(4,54):
+        if ab<.2:linea(c,[(x-14,-18),(x-8,-28,x+8,-28,x+14,-18)],7)
+        else:oval(c,x,-20,15,18*min(1.15,ab));fillo(c,INK,3);oval(c,x+4+5*mira[0],-26+5*mira[1],5.5,5.5);c.set_source_rgb(1,1,1);c.fill()
+        linea(c,[(x-13,-50+e["bo"]*.7),(x+13,-50+e["bi"]*.7)] if x<30 else [(x-13,-50+e["bi"]*.7),(x+13,-50+e["bo"]*.7)],7,osc(b,.4))
+        if lagr:q=(t*1.1+x)%1;oval(c,x,4+q*50,7,10);c.set_source_rgba(*hx("6FC8F0"),1-q*.7);c.fill()
+    o=res*2+(math.sin(t*g*1.5)*14 if camina else 0)
+    path(c,[(-34,-62),(-84,-78,-112,-20-o,-98,40-o),(-88,66-o,-58,50-o,-52,20),(-46,-10,-30,-30,-34,-62)]);fillo(c,b,9,(-10,-6));c.restore()
+
 def dibuja(c,p,e,t,boca=0,f=1,camina=0,mira=(.4,0),obj=None,sentado=False,lagr=False):
     """p: ficha del personaje; e: valores ya interpolados; f: 1 mira a la derecha, -1 izquierda. Origen en los pies."""
+    if p.get("perro"):
+        k=p.get("alto",1);c.save();c.scale(k,k);perro(c,p,e,t,f,camina,mira,sentado,lagr);c.restore();return
     k=p.get("alto",1);an=p.get("ancho",1);c.save();c.scale(k,k)
     ph=p.get("fase",0);res=math.sin(t*2.3+ph)*4;piel=p["piel"];rop=p["ropa"]
     if not sentado:

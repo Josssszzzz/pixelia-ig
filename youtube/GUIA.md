@@ -28,6 +28,7 @@ Cuenta de Windsor: conector `youtube`, account `262338`.
   - `acciones=[(marca, id, {cambios})]`; cambiar `x` hace que camine.
   - `camara=[(marca, x, y, zoom), ...]`: con 2 o más personajes, zoom máximo ~1.2.
   - `insertos`: tipos celular, lista, cifra, cartel, piensa, votos, con `de` y `a`. `sacudir`, `lineas_fx`: marcas. `sonidos=[(nombre, marca)]`: barrido, pop, mensaje, golpe, puerta, latido, error.
+  - Perro: ficha con `perro=1` (`piel`, `cpelo` manchas, `collar`, `flaco`, `mecate`); usa `emo`, `sentado`, pose `dar` = da la pata; `correa=[(persona, perro)]` en la escena. `muebles=[(nombre, x, y[, marca en que desaparece])]`. Sonidos nuevos: ladrido, rasgar. Ver ep04.py.
   - **marca** = segundos, `(línea, fracción)` o `"fin"`.
 - La última escena siempre es `foco` con inserto `votos` (`a_txt`, `b_txt`, máx. 9 letras), `cola=1.9` y `sin_subs=True`.
 
