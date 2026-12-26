@@ -1176,5 +1176,39 @@
     "media_id": "18423314539083619",
     "permalink": "https://www.instagram.com/p/DhYIamPiFnm/",
     "error": null
+  },
+  {
+    "fecha": "2026-12-25",
+    "franja": "pm",
+    "carpeta": "posts/2026-12-25-pm",
+    "pilar": "web que vende / caso real",
+    "tema": "Escribe tu página con las palabras de tu cliente: en la página de la Asociación Angus Mexicana las ventajas de la raza están dichas como las dice un ganadero (bajo peso al nacer, aptitud materna, becerrada sin cuernos) y no como folleto ('excelencia', 'calidad superior'); aplica a taller, florería, mueblería; ejercicio: apuntar cinco palabras que usan tus clientes en el mostrador o WhatsApp y contar cuántas están en tu página",
+    "direccion_arte": "captura subrayada con marcatexto (nueva): fondo tinta; titular Outfit 700 100px papel en tres renglones con 'corral.' sobre una franja azul #2525CC tipo marcatexto; recorte real ampliado ~1.95× de la sección 'Eficiencia de campo' de la página de Angus (párrafo + 6 viñetas) con tres viñetas resaltadas con marcatexto lavanda ligeramente inclinado (multiply, hecho en PIL sobre la captura); fuente en Geist tenue, cuerpo Geist de 2 renglones, CTA Outfit 600 con WEB subrayado en #7878FF y wordmark blanco; sin serif propia, sin glow, sin contadores, sin etiquetas mono, sin UI inventada, sin marco de navegador, sin rojo",
+    "formato": "imagen única",
+    "gancho": "Escribe tu página como se habla en el corral.",
+    "fondo": "tinta",
+    "tecnicas": [
+      "gancho local/del oficio",
+      "especificidad (palabras reales del sitio)",
+      "prueba social real con etiqueta (@angusdemexico)",
+      "agitación (no te entienden y se van con el de al lado)",
+      "guardable (ejercicio de cinco palabras)",
+      "urgencia legítima (pocos clientes a la vez)",
+      "CTA de un paso con palabra clave WEB"
+    ],
+    "tendencia": "Revisada búsqueda 'tendencia meme Instagram TikTok Navidad 25 diciembre 2026' (vistazo 'Bienvenido diciembre' 1 dic, nmas '¿Y eso qué tiene que ver con la Navidad?', aztecajalisco 'ya es diciembre', que.es trends TikTok/Reels 1 dic, marketingdirecto top memes 2026) — no usada: mismas fuentes de días anteriores, memes de inicio de mes, recurrentes o recaps; nada fresco que encaje sin audio ni inventar",
+    "hashtags": "#Pixelia #PixeliaMX #Tepatitlán #LosAltosDeJalisco #SanJuanDeLosLagos #Jalisco #PaginasWeb #DesarrolloWeb #MarketingDigital #AngusMexicano #Ganadería #NegociosLocales #EmpresasMexicanas",
+    "user_tags": {
+      "01": [
+        {
+          "username": "angusdemexico",
+          "x": 0.82,
+          "y": 0.6
+        }
+      ]
+    },
+    "media_id": "17997779685118349",
+    "permalink": "https://www.instagram.com/p/DhZNFWKCk9B/",
+    "error": null
   }
 ]
