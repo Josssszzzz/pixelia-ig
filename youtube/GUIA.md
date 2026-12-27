@@ -32,6 +32,8 @@ Cuenta de Windsor: conector `youtube`, account `262338`.
   - **marca** = segundos, `(línea, fracción)` o `"fin"`.
 - La última escena siempre es `foco` con inserto `votos` (`a_txt`, `b_txt`, máx. 9 letras), `cola=1.9` y `sin_subs=True`.
 
+- De ep05: sets `pasteleria`, `jardin_boda`, `panteon`; frente `mostrador`; muebles `lapida`, `pastel`, `mesa_boda`; objetos `caja`, `pastel`; pose `cargar`; ficha `vestido`, `velo`, `detalle="traje"`. El `pastel` y la `lapida` dicen LAURA: cambiar el texto si se reutilizan.
+
 ## Producir
 ```
 pip install --break-system-packages -r requirements.txt

@@ -13,7 +13,7 @@ POSES={
  "enojo":(-135,-420,135,-420,.07,.05,0),"encoger":(-225,-520,225,-520,0,.1,6),"celebrar":(-200,-880,200,-880,0,-.05,-14),
  "dar":(130,-455,215,-470,.04,.03,0),"pensar":(60,-450,42,-630,0,.08,0),"cabeza":(-100,-800,100,-800,.02,.08,8),
  "cadera":(-100,-360,100,-360,0,0,0),"tocar":(-128,-296,235,-640,.05,0,0),"teclear":(60,-430,170,-430,.06,.06,0),"triste":(-105,-335,105,-335,.05,.2,16),
- "saludar":(-128,-296,195,-800,0,-.04,0),"reir":(-70,-430,75,-420,-.07,-.12,4),"corazon":(20,-500,-10,-520,.03,.1,0)}
+ "saludar":(-128,-296,195,-800,0,-.04,0),"reir":(-70,-430,75,-420,-.07,-.12,4),"corazon":(20,-500,-10,-520,.03,.1,0),"cargar":(10,-425,172,-425,.03,.06,0)}
 # ceja interior, ceja exterior, apertura de ojo, curva de boca
 EMO={"neutral":(0,0,1,.15),"feliz":(-6,-4,.95,1),"enojo":(16,-10,.8,-.7),"triste":(-16,8,.75,-.8),"sorpresa":(-20,-18,1.25,-.1),
  "miedo":(-20,2,1.2,-.6),"duda":(8,-16,.85,-.15),"risa":(-10,-6,.12,1.3),"culpa":(-14,6,.6,-.45),"presumido":(4,-14,.55,.8),"cansado":(-4,6,.45,-.25),"llanto":(-20,10,.1,-1.2)}
@@ -55,6 +55,7 @@ def codo(s,h,sg,a=140,b=135):
     # el codo va hacia afuera y abajo
     return (max((e1,e2),key=lambda e:e[0]*sg+e[1]*.35),h)
 
+def velo(c):path(c,[(-70,-850),(-170,-760,-190,-480,-215,-250),(-120,-215,120,-215,215,-250),(190,-480,170,-760,70,-850)]);fillo(c,hx("EFEAF6"),8,(-20,0))
 def pelo_atras(c,p):
     st,col=p.get("pelo","corto"),p["cpelo"]
     if st=="largo":
@@ -140,6 +141,15 @@ def objeto(c,k,x,y,t):
         c.select_font_face("Archivo Black")
         for s_,z_,y_,cc in(("SE BUSCA",21,-55,(1,1,1)),("CANELO",22,74,INK)):c.set_font_size(z_);c.new_path();c.move_to(-c.text_extents(s_)[4]/2,y_);c.set_source_rgb(*cc);c.show_text(s_)
         c.translate(-8,48);c.scale(.2,.2);perro(c,dict(piel=hx("D08A4A"),cpelo=hx("8A4F2A")),dict(objetivo(dict(pose="idle",emo="feliz"))),0,sent=True)
+    elif k=="caja":  # caja de pasteleria con liston
+        path(c,[(-92,-66),(92,-66),(92,48),(-92,48)]);fillo(c,hx("F7B6C2"),9,(-14,-10));path(c,[(-100,-92),(100,-92),(100,-58),(-100,-58)]);fillo(c,hx("F9CDD5"),8);c.rectangle(-12,-88,24,132);c.set_source_rgb(1,1,1);c.fill()
+        for q in(-1,1):path(c,[(0,-92),(q*24,-134,q*66,-126,0,-92)]);fillo(c,(1,1,1),7)
+    elif k=="pastel":  # pastelito de aniversario; el nombre es parte de la historia de ep05
+        path(c,[(-112,42),(112,42),(100,62),(-100,62)]);fillo(c,hx("F6BE3B"),7);path(c,[(-92,-46),(92,-46),(92,44),(-92,44)]);fillo(c,hx("FFF3E2"),8,(-12,-4))
+        oval(c,0,-46,92,20);fillo(c,hx("E8697A"),7);path(c,[(-92,-46),(-92,-14,-62,-14,-60,-34),(-50,-6,-24,-6,-20,-28),(-8,-12,14,-12,20,-28),(26,0,52,-4,58,-34),(64,-14,92,-14,92,-46),(70,-28,-70,-28,-92,-46)]);fillo(c,hx("E8697A"),5)
+        c.select_font_face("Archivo Black")
+        for s_,z_,y_ in(("FELIZ ANIVERSARIO",15,10),("LAURA",30,37)):c.set_font_size(z_);c.new_path();c.move_to(-c.text_extents(s_)[4]/2,y_);c.set_source_rgb(*INK);c.show_text(s_)
+        for q in(-30,0,30):linea(c,[(q,-52),(q,-84)],13);linea(c,[(q,-52),(q,-84)],6,hx("8FC1B5"));oval(c,q,-98,6,11);c.set_source_rgb(*hx("FFB02E"));c.fill()
     elif k=="dinero":
         for i in range(3):path(c,[(-60+i*8,-28-i*9),(60+i*8,-28-i*9),(60+i*8,28-i*9),(-60+i*8,28-i*9)]);fillo(c,hx("7DBE7A"),6)
         oval(c,16,-18,16,16);c.set_source_rgb(*hx("3F8450"));c.fill()
@@ -203,7 +213,7 @@ def dibuja(c,p,e,t,boca=0,f=1,camina=0,mira=(.4,0),obj=None,sentado=False,lagr=F
         c.translate(0,125)
         for q in(-1,1):tubo(c,[(q*48*an,-330),(q*66*an,-262),(q*64*an,-150)],p["pant"],56);path(c,[(q*64*an-34,-152),(q*64*an-34,-176,q*64*an+34,-176,q*64*an+34,-152),(q*64*an+38,-122),(q*64*an-38,-122)]);fillo(c,p.get("zap",hx("3A2C3E")),8)
     if not sentado:
-        for q in(-1,1):
+        for q in(() if p.get("vestido") else (-1,1)):
             s=math.sin(t*9+(0 if q>0 else PI)) if camina else 0
             fx,fy=q*46*an+s*62*f,-14-max(0,math.cos(t*9+(0 if q>0 else PI)))*26*bool(camina)
             if p.get("falda") :tubo(c,[(q*34,-250),(fx,fy-26)],piel,34)
@@ -211,9 +221,14 @@ def dibuja(c,p,e,t,boca=0,f=1,camina=0,mira=(.4,0),obj=None,sentado=False,lagr=F
             c.save();c.translate(fx,fy);c.scale(f,1);fx=fy=0;path(c,[(fx-30,fy-16),(fx-28,fy-34,fx+28,fy-34,fx+38,fy-6),(fx+48,fy+18),(fx-32,fy+18)]);fillo(c,p.get("zap",hx("3A2C3E")),8);c.restore()
     c.translate(0,-330+dy);c.rotate(e["lean"]*f);c.translate(0,330)
     pelo=lambda fn:(c.save(),c.translate(0,-630+res*.6),c.rotate(e["head"]*f),c.translate(0,630),fn(),c.restore())
+    if p.get("velo"):pelo(lambda:velo(c))
     if p.get("pelo") in("largo","cola"):pelo(lambda:pelo_atras(c,p))
     # torso
     if p.get("falda"):path(c,[(-72*an,-400),(72*an,-400),(122*an,-190),(-122*an,-190)]);fillo(c,p["pant"],9,(-24,0))
+    if p.get("vestido"):  # vestido largo hasta el piso
+        v=math.sin(t*(9 if camina else 1.6)+ph)*(16 if camina else 5)
+        path(c,[(-80*an,-400),(80*an,-400),(120*an,-250,170*an+v,-110,205*an+v,-6),(120*an,14,-120*an,14,-205*an+v,-6),(-170*an+v,-110,-120*an,-250,-80*an,-400)]);fillo(c,p["pant"],9,(-26,0))
+        for q in(-.55,0,.55):linea(c,[(q*90*an,-290),(q*150*an,-170,q*190*an+v,-90,q*230*an+v,-24)],5,osc(p["pant"],.22))
     w=an;path(c,[(-44,-612+res),(-92*w,-606+res,-112*w,-585,-112*w,-545),(-104*w,-460,-92*w,-400,-88*w,-318),(-40,-302,40,-302,88*w,-318),(92*w,-400,104*w,-460,112*w,-545),(112*w,-585,92*w,-606+res,44,-612+res)])
     fillo(c,rop,9,(-26*f,-6))
     d=p.get("detalle")
@@ -227,6 +242,10 @@ def dibuja(c,p,e,t,boca=0,f=1,camina=0,mira=(.4,0),obj=None,sentado=False,lagr=F
     elif d=="botones":
         linea(c,[(0,-600),(0,-318)],5,osc(rop,.4))
         for y in(-560,-500,-440,-380):oval(c,10,y,6,6);c.set_source_rgb(1,1,1);c.fill()
+    elif d=="traje":  # camisa, solapas, mono y flor
+        path(c,[(-34,-610),(34,-610),(0,-420)]);fillo(c,(1,1,1),6)
+        for q in(-1,1):path(c,[(q*36,-612),(q*66,-560),(q*48,-535),(q*4,-410)]);fillo(c,osc(rop,.3),6);path(c,[(0,-578),(q*34,-598),(q*34,-556)]);fillo(c,hx("B93A32"),5)
+        oval(c,62,-505,13,13);fillo(c,hx("F8EBCB"),5)
     # cabeza
     def cab():
         if p.get("pelo") not in("largo","cola"):pelo_atras(c,p)
@@ -234,6 +253,8 @@ def dibuja(c,p,e,t,boca=0,f=1,camina=0,mira=(.4,0),obj=None,sentado=False,lagr=F
         path(c,[(-96,-735),(-98,-830,-50,-842,0,-842),(50,-842,98,-830,96,-735),(98,-660,58,-612,0,-612),(-58,-612,-98,-660,-96,-735)]);fillo(c,piel,9,(-20*f,-8))
         if p.get("barba"):path(c,[(-94,-700),(-92,-640,-50,-606,0,-606),(50,-606,92,-640,94,-700),(70,-672,50,-684,12*f+34,-676),(12*f,-668,12*f,-668,12*f-34,-676),(-50,-684,-70,-672,-94,-700)]);fillo(c,p["cpelo"],8)
         cara(c,p,e,t,boca,(mira[0]*f,mira[1]),f,lagr);pelo_frente(c,p,f);cejas(c,p,e,f)
+        if p.get("velo"):
+            for i in range(7):a=PI*(1.14+.72*i/6);oval(c,math.cos(a)*92,-762+math.sin(a)*92,19,19);fillo(c,hx(("FFFDF7","E8697A","F6BE3B")[i%3]),5)
         if p.get("aretes"):
             for q in(-1,1):oval(c,q*102-6*f,-680,8,8);fillo(c,hx("F6BE3B"),4)
     c.save();path(c,[(-30,-640),(30,-640),(34,-590),(-34,-590)]);fillo(c,osc(piel,.12),8);c.restore();pelo(cab)
@@ -245,6 +266,6 @@ def dibuja(c,p,e,t,boca=0,f=1,camina=0,mira=(.4,0),obj=None,sentado=False,lagr=F
         s=(q*92*w,-560+res);ee,h=codo(s,(hx_,hy+j*(1 if abs(hy)<600 else .4)),q)
         curvo(c,s,ee,h,rop,46)
         if p.get("manga")=="corta":curvo(c,s,ee,h,piel,36);m=(s[0]+(ee[0]-s[0])*.6,s[1]+(ee[1]-s[1])*.6);tubo(c,[s,m],rop,50,8)
-        if obj and q==f:objeto(c,obj,h[0]+(0 if obj in("celular","taza","llaves") else 14*f if obj=="telefono" else -40*f),h[1]-(38 if obj=="celular" else 30),t)
+        if obj and q==f:objeto(c,obj,h[0]+(0 if obj in("celular","taza","llaves") else 14*f if obj=="telefono" else -40*f),h[1]-(38 if obj=="celular" else 58 if obj in("pastel","caja") else 30),t)
         oval(c,h[0],h[1],28,27);fillo(c,piel,8);linea(c,[(h[0]-q*8,h[1]-14),(h[0]+q*2,h[1]-4)],5,osc(piel,.5))
     c.restore()
