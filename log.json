@@ -1239,5 +1239,31 @@
     "media_id": "18031019927924280",
     "permalink": "https://www.instagram.com/p/DhatL45DKg2/",
     "error": null
+  },
+  {
+    "fecha": "2026-12-26",
+    "franja": "pm",
+    "carpeta": "posts/2026-12-26-pm",
+    "pilar": "educativo guardable (web)",
+    "tema": "El botón de WhatsApp de la página que solo manda 'Hola': no sabes qué quería ni de dónde vino; con el mensaje ya escrito ('Hola, vengo de su página y quiero cotizar:') el cliente solo completa lo que busca; checklist para probarlo hoy desde otro celular (número del negocio y no de alguien que ya se fue, mensaje escrito, que funcione desde el celular, mensaje de ausencia con horario de noche); guardar para enero",
+    "direccion_arte": "antes/después de un mensaje, solo tipográfico (nueva): L1 azul con contexto Geist tenue, 'Hola.' Outfit 800 330px gigante como único punto focal con cursor de texto #7878FF (sin burbujas ni UI de apps), titular Outfit 700 100px abajo; L2 papel con titular arriba, 'Hoy llega así: Hola.' en gris y bajo un filete 'Con el mensaje ya escrito:' en Outfit 600 58px con la parte del cliente en azul y nota Geist; L3 tinta con 4 preguntas Outfit 600 50px + nota Geist entre filetes (sin casillas ni números) y 'Guárdalo para cuando regreses en enero'; L4 azul con titular Outfit 700 124px, cuerpo Geist y CTA con BOTÓN subrayado; orden azul → papel → tinta → azul; sin serif, sin glow, sin contadores, sin etiquetas mono, sin UI inventada, sin marcas imitadas, sin rojo; sin material de clientes (4 de los 6 anteriores lo usaron)",
+    "formato": "carrusel 4",
+    "gancho": "Te escribieron desde tu página. Solo dice “Hola”.",
+    "fondo": "azul",
+    "tecnicas": [
+      "antes/después/puente",
+      "gancho de tensión sin resolver (¿qué quería?)",
+      "especificidad (mensaje prellenado concreto, camioneta 2018)",
+      "agitación (un 'Hola' suelto se enfría)",
+      "guardable/compartible (checklist, mándaselo a quien te lleva la página)",
+      "urgencia legítima (regreso en enero; pocos proyectos a la vez)",
+      "CTA de un paso con palabra clave BOTÓN por DM"
+    ],
+    "tendencia": "Revisada búsqueda 'Instagram meme trend this week late December 2026' (socialbee memes de la semana, ThePrint 'Pord/Vorp', buzzincontent recap 2026, knowyourmeme '2026 is the new 2016') — no usada: recapitulaciones de fin de año, memes ya usados (Pord, 2026-12-11) o dependientes de audio/video",
+    "hashtags": "#Pixelia #PixeliaMX #Tepatitlán #TepaJalisco #Zapotlanejo #Jalostotitlán #DesarrolloWeb #PaginasWeb #DiseñoWeb #MarketingDigital #NegociosLocales #Empresarios",
+    "fuentes": [],
+    "media_id": "18124201907594214",
+    "permalink": "https://www.instagram.com/p/Dhbx9CWiDzj/",
+    "error": null
   }
 ]
