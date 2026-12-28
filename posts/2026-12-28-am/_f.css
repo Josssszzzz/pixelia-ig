@@ -1,0 +1,9 @@
+.pad { position:absolute; left:90px; right:90px; }
+.h { font-family:var(--display); font-weight:700; letter-spacing:-0.035em; line-height:1.02; }
+.b { font:400 34px/1.4 var(--body); }
+.src { font:400 26px/1.4 var(--body); }
+.wm { position:absolute; height:34px; right:90px; bottom:90px; }
+.strips { display:flex; flex-direction:column; gap:16px; align-items:flex-start; }
+.strip { position:relative; line-height:0; }
+.strip img { display:block; }
+.strip i { position:absolute; display:block; }
