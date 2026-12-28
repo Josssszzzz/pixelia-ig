@@ -33,6 +33,8 @@ Cuenta de Windsor: conector `youtube`, account `262338`.
 - La última escena siempre es `foco` con inserto `votos` (`a_txt`, `b_txt`, máx. 9 letras), `cola=1.9` y `sin_subs=True`.
 
 - De ep05: sets `pasteleria`, `jardin_boda`, `panteon`; frente `mostrador`; muebles `lapida`, `pastel`, `mesa_boda`; objetos `caja`, `pastel`; pose `cargar`; ficha `vestido`, `velo`, `detalle="traje"`. El `pastel` y la `lapida` dicen LAURA: cambiar el texto si se reutilizan.
+- De ep06: sets `bodega`, `bodega_posada`, `estacionamiento`; muebles `moto`, `coche`, `interior`, `urna`; frente `coche` con mueble `interior` para ver a alguien dentro (actor en x=465, y=1310, z=.66, sentado); objetos `papelito` (dice PATY), `bolsa`; `detalle="navidad"`.
+- Para transcribir, pasar el audio a faster-whisper como arreglo de numpy (ffmpeg a f32le 16 kHz); abrir el mp4 directo falla con la versión actual de `av`.
 
 ## Producir
 ```

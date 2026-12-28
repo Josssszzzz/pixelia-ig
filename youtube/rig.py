@@ -150,6 +150,9 @@ def objeto(c,k,x,y,t):
         c.select_font_face("Archivo Black")
         for s_,z_,y_ in(("FELIZ ANIVERSARIO",15,10),("LAURA",30,37)):c.set_font_size(z_);c.new_path();c.move_to(-c.text_extents(s_)[4]/2,y_);c.set_source_rgb(*INK);c.show_text(s_)
         for q in(-30,0,30):linea(c,[(q,-52),(q,-84)],13);linea(c,[(q,-52),(q,-84)],6,hx("8FC1B5"));oval(c,q,-98,6,11);c.set_source_rgb(*hx("FFB02E"));c.fill()
+    elif k=="papelito":  # papel doblado de la rifa; el nombre es parte de la historia de ep06
+        path(c,[(-66,-34),(-4,-40),(66,-32),(62,36),(2,30),(-62,38)]);fillo(c,hx("FFFDF7"),6);linea(c,[(-2,-36),(0,28)],3,hx("B7B3B8"));c.select_font_face("Archivo Black");c.set_font_size(38);c.new_path();c.move_to(-c.text_extents("PATY")[4]/2,14);c.set_source_rgb(*hx("2B3A67"));c.show_text("PATY")
+    elif k=="bolsa":c.new_path();c.arc(0,-6,34,PI,2*PI);c.set_source_rgb(*INK);c.set_line_width(12);c.stroke();path(c,[(-52,-6),(52,-6),(66,82),(-66,82)]);fillo(c,hx("F6BE3B"),8,(-12,-6));oval(c,0,22,11,11);fillo(c,(1,1,1),5)
     elif k=="dinero":
         for i in range(3):path(c,[(-60+i*8,-28-i*9),(60+i*8,-28-i*9),(60+i*8,28-i*9),(-60+i*8,28-i*9)]);fillo(c,hx("7DBE7A"),6)
         oval(c,16,-18,16,16);c.set_source_rgb(*hx("3F8450"));c.fill()
@@ -242,6 +245,12 @@ def dibuja(c,p,e,t,boca=0,f=1,camina=0,mira=(.4,0),obj=None,sentado=False,lagr=F
     elif d=="botones":
         linea(c,[(0,-600),(0,-318)],5,osc(rop,.4))
         for y in(-560,-500,-440,-380):oval(c,10,y,6,6);c.set_source_rgb(1,1,1);c.fill()
+    elif d=="navidad":  # sueter de posada
+        c.save();path(c,[(-104*w,-580),(104*w,-580),(88*w,-318),(-88*w,-318)]);c.clip()
+        for y,cc in((-545,"FFFDF7"),(-365,"FFFDF7"),(-455,"F6BE3B")):linea(c,[(-120,y)]+[(-120+20*i,y+(16 if i%2 else -12)) for i in range(1,13)],9,hx(cc))
+        for y in(-500,-408):
+            for i in range(-3,4):oval(c,i*34,y,6,6);c.set_source_rgb(1,1,1);c.fill()
+        c.restore()
     elif d=="traje":  # camisa, solapas, mono y flor
         path(c,[(-34,-610),(34,-610),(0,-420)]);fillo(c,(1,1,1),6)
         for q in(-1,1):path(c,[(q*36,-612),(q*66,-560),(q*48,-535),(q*4,-410)]);fillo(c,osc(rop,.3),6);path(c,[(0,-578),(q*34,-598),(q*34,-556)]);fillo(c,hx("B93A32"),5)
