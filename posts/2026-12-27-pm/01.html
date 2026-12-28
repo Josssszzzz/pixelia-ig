@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../assets/brand.css"><link rel="stylesheet" href="_f.css">
+<style>
+body { background:var(--blue); color:var(--paper); }
+.stamp { position:absolute; left:96px; top:260px; padding:22px; border:9px solid var(--paper); border-radius:14px;
+  transform:rotate(-7deg); filter:url(#ink); color:var(--paper); text-align:center; }
+.stamp .in { border:3px solid var(--paper); border-radius:6px; padding:30px 0 26px; }
+.stamp .big { font:800 116px/1 var(--display); letter-spacing:0.03em; padding:0 44px; }
+.stamp .date { font:600 40px/1 var(--display); letter-spacing:0.22em; margin-top:22px; }
+.blk { position:absolute; left:84px; right:84px; bottom:96px; }
+.hl { font-size:124px; }
+.bd { margin-top:34px; max-width:860px; color:var(--paper); }
+.wm { right:84px; top:86px; }
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><filter id="ink" x="-5%" y="-5%" width="110%" height="110%">
+ <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="7" result="warp"/>
+ <feDisplacementMap in="SourceGraphic" in2="warp" scale="6" xChannelSelector="R" yChannelSelector="G" result="d"/>
+ <feTurbulence type="fractalNoise" baseFrequency="0.09" numOctaves="4" seed="4" result="n"/>
+ <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -6 0 0 0 4.1" result="m"/>
+ <feComposite in="d" in2="m" operator="in"/>
+</filter></svg>
+<div class="canvas">
+<img class="wm" src="../../assets/wordmark-white.png" alt="Pixelia">
+<div class="stamp"><div class="in"><div class="big">FACTURADO</div><div class="date">27 DIC 2026</div></div></div>
+<div class="blk"><div class="h hl">Ya quedó<br>la factura.</div>
+<div class="b bd">Su nombre, su RFC y su domicilio siguen en el WhatsApp de la caja.</div></div>
+</div></body></html>
