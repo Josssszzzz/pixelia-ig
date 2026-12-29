@@ -34,6 +34,7 @@ Cuenta de Windsor: conector `youtube`, account `262338`.
 
 - De ep05: sets `pasteleria`, `jardin_boda`, `panteon`; frente `mostrador`; muebles `lapida`, `pastel`, `mesa_boda`; objetos `caja`, `pastel`; pose `cargar`; ficha `vestido`, `velo`, `detalle="traje"`. El `pastel` y la `lapida` dicen LAURA: cambiar el texto si se reutilizan.
 - De ep06: sets `bodega`, `bodega_posada`, `estacionamiento`; muebles `moto`, `coche`, `interior`, `urna`; frente `coche` con mueble `interior` para ver a alguien dentro (actor en x=465, y=1310, z=.66, sentado); objetos `papelito` (dice PATY), `bolsa`; `detalle="navidad"`.
+- De ep07: sets `abarrotes`, `empeno`, `empeno_calle`, `costura`; frentes `barra`, `ventanilla` (persona detrás en x=850), `cobija` (con mueble `catre`); muebles `maquina`, `mesa_costura`, `maq_vitrina`, `maq_regalo`; objetos `sobre_tanda` y `sobre_periodico` (dicen LUPE), `boleta`, `tijeras`; ficha `mojado=1`. Con un personaje en x=330 y otro en x=850, centrar la cámara en x≈510 y zoom máximo 1.1; para acercarse a uno solo, 1.45 o más. La voz de `mujer`/`narrador` pronuncia raro "comadre cose".
 - Para transcribir, pasar el audio a faster-whisper como arreglo de numpy (ffmpeg a f32le 16 kHz); abrir el mp4 directo falla con la versión actual de `av`.
 
 ## Producir

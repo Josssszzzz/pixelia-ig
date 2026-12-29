@@ -152,6 +152,18 @@ def objeto(c,k,x,y,t):
         for q in(-30,0,30):linea(c,[(q,-52),(q,-84)],13);linea(c,[(q,-52),(q,-84)],6,hx("8FC1B5"));oval(c,q,-98,6,11);c.set_source_rgb(*hx("FFB02E"));c.fill()
     elif k=="papelito":  # papel doblado de la rifa; el nombre es parte de la historia de ep06
         path(c,[(-66,-34),(-4,-40),(66,-32),(62,36),(2,30),(-62,38)]);fillo(c,hx("FFFDF7"),6);linea(c,[(-2,-36),(0,28)],3,hx("B7B3B8"));c.select_font_face("Archivo Black");c.set_font_size(38);c.new_path();c.move_to(-c.text_extents("PATY")[4]/2,14);c.set_source_rgb(*hx("2B3A67"));c.show_text("PATY")
+    elif k in("sobre_tanda","sobre_periodico"):  # sobre de la tanda; el nombre es parte de la historia de ep07
+        if k=="sobre_periodico":
+            for i in range(3):
+                c.save();c.translate(-6+i*7,-30-i*8);c.rotate(-.05+i*.05);path(c,[(-58,-42),(58,-42),(58,30),(-58,30)]);fillo(c,hx("D9D5CC"),6);c.rectangle(-50,-34,42,24);c.set_source_rgb(*hx("8A8397"));c.fill();[linea(c,[(2,-32+q*9),(50,-32+q*9)],3,hx("6B6578")) for q in range(3)];c.restore()
+        path(c,[(-78,-38),(78,-38),(78,52),(-78,52)]);fillo(c,hx("E3B878"),7,(-8,-6))
+        if k=="sobre_tanda":linea(c,[(-74,-34),(0,2),(74,-34)],5)
+        c.select_font_face("Archivo Black");c.set_font_size(34);c.new_path();c.move_to(-c.text_extents("LUPE")[4]/2,38);c.set_source_rgb(*hx("2B3A67"));c.show_text("LUPE")
+    elif k=="boleta":  # boleta de empeno de ep07
+        path(c,[(-60,-74),(60,-74),(60,66)]+[(60-20*i,66+(10 if i%2 else 0)) for i in range(1,6)]+[(-60,66)]);fillo(c,hx("FBE3EA"),6);c.select_font_face("Archivo Black")
+        for s_,z_,y_,cc in(("BOLETA",22,-46,"1B1622"),("1 MÁQUINA",15,-20,"5A5468"),("DE COSER",15,-3,"5A5468"),("VENCE HOY",16,26,"C8402F"),("6 PM",24,51,"C8402F")):c.set_font_size(z_);c.new_path();c.move_to(-c.text_extents(s_)[4]/2,y_);c.set_source_rgb(*hx(cc));c.show_text(s_)
+    elif k=="tijeras":
+        for q in(-1,1):linea(c,[(0,0),(q*20,-66)],17);linea(c,[(0,0),(q*20,-66)],8,hx("DDE6EA"));oval(c,-q*18,30,15,20);c.set_source_rgb(*INK);c.set_line_width(17);c.stroke_preserve();c.set_source_rgb(*hx("E2502C"));c.set_line_width(8);c.stroke()
     elif k=="bolsa":c.new_path();c.arc(0,-6,34,PI,2*PI);c.set_source_rgb(*INK);c.set_line_width(12);c.stroke();path(c,[(-52,-6),(52,-6),(66,82),(-66,82)]);fillo(c,hx("F6BE3B"),8,(-12,-6));oval(c,0,22,11,11);fillo(c,(1,1,1),5)
     elif k=="dinero":
         for i in range(3):path(c,[(-60+i*8,-28-i*9),(60+i*8,-28-i*9),(60+i*8,28-i*9),(-60+i*8,28-i*9)]);fillo(c,hx("7DBE7A"),6)
@@ -267,6 +279,8 @@ def dibuja(c,p,e,t,boca=0,f=1,camina=0,mira=(.4,0),obj=None,sentado=False,lagr=F
         if p.get("aretes"):
             for q in(-1,1):oval(c,q*102-6*f,-680,8,8);fillo(c,hx("F6BE3B"),4)
     c.save();path(c,[(-30,-640),(30,-640),(34,-590),(-34,-590)]);fillo(c,osc(piel,.12),8);c.restore();pelo(cab)
+    if p.get("mojado"):  # escurre agua
+        for i in range(9):u=(t*.9+i*.37)%1;oval(c,-104+i*26,-640+(i*53)%150+u*230,6,12);c.set_source_rgba(*hx("8FD8F5"),1-u*.8);c.fill()
     # brazos
     j=math.sin(t*3+ph)*7
     M=((-1,(e["lx"],e["ly"])),(1,(e["rx"],e["ry"]))) if f>0 else ((1,(-e["lx"],e["ly"])),(-1,(-e["rx"],e["ry"])))
