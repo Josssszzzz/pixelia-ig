@@ -1371,5 +1371,27 @@
     "media_id": "18203423836391691",
     "permalink": "https://www.instagram.com/p/Dhg7isviEUy/",
     "error": null
+  },
+  {
+    "fecha": "2026-12-29",
+    "franja": "am",
+    "carpeta": "posts/2026-12-29-am",
+    "pilar": "ciberseguridad (sitios WordPress desactualizados)",
+    "tema": "El año del pie de página: el viernes cambia el año; si el '© 2021' del final de la página nadie lo cambió, casi seguro nadie actualiza WordPress, tema ni plugins, y por ahí entran (spam, redirecciones, datos del formulario); servicio: actualizar y blindar el sitio, quitar lo que no se usa, respaldos que sí se abren y monitoreo 24/7",
+    "direccion_arte": "pie de página como remate (nueva): fondo papel, contexto Geist tenue arriba ('El viernes cambia el año. Haz la prueba:') y wordmark azul arriba a la derecha, titular Outfit 700 116px tinta en cuatro renglones sin segunda línea en azul, flecha de scroll vertical de 4px tinta con punta abajo junto al cuerpo Geist 36px, y la lámina termina en una franja tinta que imita el pie de una página genérica ('© 2021 Tu Negocio. Todos los derechos reservados. · Aviso de privacidad') con el 2021 encerrado en un círculo rojo #FF4D3D trazado a mano en SVG (único acento rojo); sin serif, sin glow, sin contadores, sin etiquetas mono, sin capturas de clientes (post de seguridad)",
+    "formato": "imagen única",
+    "gancho": "Baja hasta el final de tu página. ¿Qué año dice?",
+    "tecnicas": [
+      "PAS (problema en la imagen, agitación y solución en el caption)",
+      "gancho de pregunta con acción inmediata (bajar al pie de tu página)",
+      "especificidad (© 2021, WordPress, tema, plugins, formulario)",
+      "agitación (spam, desvío a otro sitio, datos del formulario)",
+      "urgencia legítima (cambio de año el viernes 1 de enero; enero para empezar al día)",
+      "reducción de fricción (SITIO por DM)",
+      "pocos clientes a la vez (cierto)"
+    ],
+    "tendencia": "Revisada búsqueda 'tendencia meme Instagram TikTok México fin de año 29 diciembre 2026' (publimetro '10 frases virales de 2026' 17-dic, aztecajalisco 'ya es diciembre', record/elfinanciero memes de fin de año de años anteriores, nmas '2026 is the new 2016') — no usada: solo recapitulaciones y memes de años pasados, nada vivo que encaje sin forzarlo; se aprovechó el cambio de año como gancho propio",
+    "media_id": "18102688475445855",
+    "permalink": "https://www.instagram.com/p/Dhibg41CCtx/"
   }
 ]
