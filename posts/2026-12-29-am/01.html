@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../assets/brand.css">
+<style>
+body { background:var(--paper); color:var(--ink); }
+.pad { position:absolute; left:84px; right:84px; }
+.ctx { top:96px; font:400 32px/1.3 var(--body); color:#5A5A70; }
+.wm { position:absolute; right:84px; top:98px; height:34px; }
+.hl { top:178px; font:700 116px/0.98 var(--display); letter-spacing:-0.045em; }
+.scroll { position:absolute; left:98px; top:720px; width:4px; height:400px; background:var(--ink); }
+.scroll::after { content:""; position:absolute; left:-15px; bottom:-4px; width:26px; height:26px; border-right:4px solid var(--ink); border-bottom:4px solid var(--ink); transform:rotate(45deg); }
+.body { position:absolute; left:176px; right:110px; top:830px; font:400 36px/1.38 var(--body); color:#2A2A3A; }
+.foot { position:absolute; left:0; right:0; bottom:0; height:176px; background:var(--ink); display:flex; align-items:center; justify-content:space-between; padding:0 84px; font:400 25px/1 var(--body); color:rgba(240,238,246,.5); white-space:nowrap; }
+.yr { position:relative; color:var(--paper); margin:0 22px 0 18px; }
+.yr svg { position:absolute; left:-24px; top:-20px; width:108px; height:66px; overflow:visible; }
+.links span + span { margin-left:34px; }
+</style></head><body><div class="canvas">
+<div class="pad ctx">El viernes cambia el año. Haz la prueba:</div>
+<img class="wm" src="../../assets/wordmark-blue.png" alt="Pixelia">
+<div class="pad hl">Baja hasta<br>el final de<br>tu página.<br>¿Qué año dice?</div>
+<div class="scroll"></div>
+<div class="body">Si ahí sigue un año viejo, casi seguro el WordPress y los plugins tampoco se han tocado. Por ahí entran.</div>
+<div class="foot">
+  <div>© <span class="yr">2021<svg viewBox="0 0 108 66"><path d="M18 52 C 2 40, 6 10, 50 5 C 92 1, 108 18, 102 38 C 96 58, 58 64, 34 60 C 14 57, 4 44, 10 28 C 14 18, 26 10, 40 7" fill="none" stroke="#FF4D3D" stroke-width="4" stroke-linecap="round"/></svg></span> Tu Negocio. Todos los derechos reservados.</div>
+  <div class="links"><span>Aviso de privacidad</span></div>
+</div>
+</div></body></html>
