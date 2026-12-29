@@ -1343,5 +1343,33 @@
     "media_id": "18003226632114048",
     "permalink": "https://www.instagram.com/p/Dhf3JKZiD7r/",
     "error": null
+  },
+  {
+    "fecha": "2026-12-28",
+    "franja": "pm",
+    "carpeta": "posts/2026-12-28-pm",
+    "pilar": "apps (seguimiento de pedidos)",
+    "tema": "Día de los Inocentes y el doble sentido de 'palomita': hoy se vale 'inocente palomita', pero tu cliente espera la palomita de 'ya está listo'; cada '¿ya merito?' por teléfono es un cliente sin saber cómo va su pedido y alguien del equipo que deja lo que hacía; app sencilla de seguimiento (recibido / en proceso / listo para recoger) en el celular del cliente; misma idea que las mesas en vivo de Buondì (solo mención en caption); taller, imprenta, pastelería, sastrería; enero para dejar el 'ya merito'",
+    "direccion_arte": "palomita gigante (nueva): L1 azul con una palomita ✓ papel enorme dibujada en SVG (trazo 120, puntas redondas) que sale recortada por el borde derecho como único punto focal, contexto Geist tenue 'Hoy es 28. Se vale.', titular Outfit 700 132px 'Inocente palomita.' y subtítulo Geist; L2 papel con titular Outfit 700 112px y tres renglones con filetes y palomitas pequeñas del mismo trazo (Recibido y En proceso en gris, Listo para recoger en azul), cuerpo Geist corto; L3 tinta con titular Outfit 700 118px, cuerpo Geist tenue y CTA APP subrayado en #7878FF en la línea del wordmark; orden azul → papel → tinta; sin serif, sin glow, sin contadores, sin etiquetas mono, sin UI inventada (lista tipográfica, sin tarjetas ni celular), sin rojo",
+    "formato": "carrusel 3",
+    "gancho": "Inocente palomita. Pero tu cliente está esperando otra.",
+    "estructura": "AIDA (gancho de temporada con doble sentido → deseo: la palomita de 'listo' → acción en enero)",
+    "fondo": "azul → papel → tinta",
+    "tecnicas": [
+      "AIDA",
+      "gancho de temporada local (Día de los Inocentes, doble sentido de palomita)",
+      "especificidad (recibido / en proceso / listo para recoger; '¿ya merito?')",
+      "agitación (llamadas que interrumpen al equipo)",
+      "prueba social real (mesas en vivo de @cafe.buondi, en caption)",
+      "urgencia legítima (enero; pocos proyectos a la vez)",
+      "CTA de un paso con palabra clave APP por DM"
+    ],
+    "palabra_dm": "APP",
+    "tendencia": "Revisadas búsquedas 'tendencia Instagram TikTok meme esta semana 28 diciembre 2026' (socialbee memes de la semana, KEYT/CNN '23 memes de 2026' 19-dic, que.es tendencias navideñas TikTok 25-dic; 'el 2026 es el nuevo 2016' es de enero, vencida) y 'Día de los Santos Inocentes memes México' (record, unotv, eluniversal sobre bromas del 28 de diciembre) — usada: Día de los Inocentes ('inocente palomita'), vigente hoy, con giro de Pixelia (palomita = ✓ de pedido listo); no depende de audio",
+    "hashtags": "#Pixelia #PixeliaMX #Tepatitlán #TepaJalisco #Arandas #LosAltosDeJalisco #AppsMoviles #TransformaciónDigital #DesarrolloWeb #NegociosLocales #PyMEsMexico #Emprendedores #DíaDeLosInocentes #InocentePalomita #28DeDiciembre",
+    "fuentes": [],
+    "media_id": "18203423836391691",
+    "permalink": "https://www.instagram.com/p/Dhg7isviEUy/",
+    "error": null
   }
 ]
