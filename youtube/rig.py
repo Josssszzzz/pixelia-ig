@@ -164,6 +164,19 @@ def objeto(c,k,x,y,t):
         for s_,z_,y_,cc in(("BOLETA",22,-46,"1B1622"),("1 MÁQUINA",15,-20,"5A5468"),("DE COSER",15,-3,"5A5468"),("VENCE HOY",16,26,"C8402F"),("6 PM",24,51,"C8402F")):c.set_font_size(z_);c.new_path();c.move_to(-c.text_extents(s_)[4]/2,y_);c.set_source_rgb(*hx(cc));c.show_text(s_)
     elif k=="tijeras":
         for q in(-1,1):linea(c,[(0,0),(q*20,-66)],17);linea(c,[(0,0),(q*20,-66)],8,hx("DDE6EA"));oval(c,-q*18,30,15,20);c.set_source_rgb(*INK);c.set_line_width(17);c.stroke_preserve();c.set_source_rgb(*hx("E2502C"));c.set_line_width(8);c.stroke()
+    elif k=="mochila":  # mochila escolar
+        c.scale(1.2,1.35)
+        c.new_path();c.arc(0,-34,24,PI,2*PI);c.set_source_rgb(*INK);c.set_line_width(20);c.stroke_preserve();c.set_source_rgb(*hx("2E4A7A"));c.set_line_width(8);c.stroke()
+        path(c,[(-66,84),(-72,-10),(-70,-48,70,-48,72,-10),(66,84)]);fillo(c,hx("3E6FB0"),9,(-14,-8));path(c,[(-46,76),(-46,24),(46,24),(46,76)]);fillo(c,hx("2E4A7A"),7);linea(c,[(-44,-4),(44,-4)],7);oval(c,30,2,8,8);fillo(c,hx("F6BE3B"),4)
+    elif k=="acordeon":  # papel doblado que parece acordeon de examen
+        path(c,[(-44,-26),(-14,-34),(14,-24),(44,-32),(44,26),(14,34),(-14,24),(-44,32)]);fillo(c,hx("FFF6DC"),6);[linea(c,[(q,-30),(q,28)],3,hx("B9A888")) for q in(-14,14)]
+    elif k in("papel_carmen1","papel_carmen"):  # el papel abierto; el texto es parte de la historia de ep08
+        path(c,[(-98,-84),(98,-88),(96,86),(-96,90)]);fillo(c,hx("FFF6DC"),4);[linea(c,[(q,-84),(q,86)],1.5,hx("D9CBA8")) for q in(-32,32)];c.select_font_face("Archivo Black")
+        for i,(s_,cc) in enumerate((("ME LLAMO CARMEN","2B3A67"),("VIVO EN NOGAL 18","2B3A67"),("VOY EN EL SALÓN 4","2B3A67"),("EL MAESTRO ES","C8402F"),("MI HIJO TOÑO","C8402F"))[:5 if k=="papel_carmen" else 3]):c.set_font_size(15.5 if i<3 else 19);c.new_path();c.move_to(-86,-54+i*30+(4 if i>2 else 0));c.set_source_rgb(*hx(cc));c.show_text(s_)
+    elif k in("examen","examen9"):
+        path(c,[(-58,-76),(58,-76),(58,76),(-58,76)]);fillo(c,hx("FFFDF7"),6);c.select_font_face("Archivo Black");c.set_font_size(19);c.new_path();c.move_to(-c.text_extents("EXAMEN")[4]/2,-50);c.set_source_rgb(*INK);c.show_text("EXAMEN")
+        for i in range(5):linea(c,[(-32,-30+i*21),(40-(i%3)*14,-30+i*21)],4,hx("8A8397"));oval(c,-44,-30+i*21,4,4);c.set_source_rgb(*hx("2E8C86"));c.fill()
+        if k=="examen9":oval(c,22,34,30,30);c.set_source_rgb(*hx("FFFDF7"));c.fill_preserve();c.set_source_rgb(*hx("C8402F"));c.set_line_width(5);c.stroke();c.set_font_size(46);c.new_path();c.move_to(22-c.text_extents("9")[4]/2,51);c.show_text("9")
     elif k=="bolsa":c.new_path();c.arc(0,-6,34,PI,2*PI);c.set_source_rgb(*INK);c.set_line_width(12);c.stroke();path(c,[(-52,-6),(52,-6),(66,82),(-66,82)]);fillo(c,hx("F6BE3B"),8,(-12,-6));oval(c,0,22,11,11);fillo(c,(1,1,1),5)
     elif k=="dinero":
         for i in range(3):path(c,[(-60+i*8,-28-i*9),(60+i*8,-28-i*9),(60+i*8,28-i*9),(-60+i*8,28-i*9)]);fillo(c,hx("7DBE7A"),6)

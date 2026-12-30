@@ -400,8 +400,48 @@ def m_catre(c):  # cama de enfermo, de lado
     R(c,-330,-470,40,470,"7A4B2E",9,10);R(c,290,-330,40,330,"7A4B2E",9,10);R(c,-300,-190,600,90,"8A5232",9);R(c,-296,-270,590,90,"FFFDF7",9,26);R(c,-290,-350,170,90,"F4EBDD",8,34)
 def cobija(c):  # va al frente: tapa las piernas del enfermo
     path(c,[(300,1050),(420,1010,640,1040,760,1050),(790,1100,790,1180,770,1250),(290,1250)]);fillo(c,hx("3E7F86"),9,(-14,-10));[linea(c,[(330+i*110,1046),(320+i*116,1240)],9,hx("F6BE3B")) for i in range(5)]
-MUEBLES=dict(maquina=m_maquina,mesa_costura=m_mesa_costura,maq_vitrina=m_maq_vitrina,maq_regalo=m_maq_regalo,catre=m_catre,moto=m_moto,coche=m_coche,interior=m_interior,urna=m_urna,lapida=m_lapida,pastel=m_pastel,mesa_boda=m_mesa_boda,sillon=m_sillon,banca=m_banca,mesa_vet=m_mesa_vet,cartel=m_cartel)
-SETS=dict(abarrotes=abarrotes,empeno=empeno,empeno_calle=empeno_calle,costura=costura,bodega=bodega,bodega_posada=bodega_posada,estacionamiento=estacionamiento,pasteleria=pasteleria,jardin_boda=jardin_boda,panteon=panteon,parque=parque,calle=calle,veterinaria=veterinaria,notaria=notaria,consultorio=consultorio,cuarto_abuelo=cuarto_abuelo,casa=casa,velorio=velorio,rayos=rayos,sala=sala,sala_tele=sala_tele,comedor=comedor,recamara=recamara,pasillo=pasillo,edificio=edificio,salon=salon,oficina=oficina,playa=playa,cafe=cafe,foco=foco)
-FRENTE=dict(barra=barra,ventanilla=ventanilla,cobija=cobija,coche=coche,mostrador=mostrador,mesa_notario=mesa_notario,mesa=mesa,escritorio=escritorio)
+def _alumno(c,x,y,i):  # companero sentado al fondo
+    k=("C98A63","E3B08C","8A5A3E","B97A52","D79C70")[i%5];R(c,x-56,y+46,112,150,("3E7F86","E8A33A","7F3B2E","6A4BA0","5F9A62")[i%5],8,36);oval(c,x,y,46,50);fillo(c,hx(k),8,(-10,-4))
+    path(c,[(x-47,y-2),(x-52,y-66,x+52,y-66,x+47,y-2),(x+22,y-30,x-22,y-30,x-47,y-2)]);fillo(c,hx(("1F1A22","8A8397","3A2230","5A3A28","D8D4DA")[i%5]),7)
+    for q in(-16,16):oval(c,x+q,y+4,5,7);c.set_source_rgb(*INK);c.fill()
+    linea(c,[(x-9,y+27),(x+9,y+27)],5);R(c,x-92,y+136,184,24,"C98F4E",7,6);path(c,[(x-34,y+136),(x-22,y+122),(x+34,y+122),(x+26,y+136)]);fillo(c,hx("FFFDF7"),4);linea(c,[(x-76,y+160),(x-76,y+290)],9);linea(c,[(x+76,y+160),(x+76,y+290)],9)
+def aula(c,f,examen=False):
+    if not f:return
+    cuarto(c,"5E8F86","A9C9B4","7A5A48",zoc="2F5A55");R(c,90,280,900,430,"8A5232",10,10);R(c,116,306,848,378,"234A3E",7)
+    if examen:T(c,540,420,"EXAMEN FINAL",92,"F4EBDD");T(c,540,520,"7:00 A 9:00 PM",62,"F6BE3B")
+    else:T(c,540,410,"PREPA NOCTURNA",74,"F4EBDD");T(c,540,500,"SALÓN 4",70,"F6BE3B");linea(c,[(300,560),(780,560)],5,hx("F4EBDD"));T(c,540,625,"a² + b² = c²",46,"F4EBDD")
+    R(c,300,706,480,20,"8A5232",6);[R(c,350+i*70,694,44,13,k,4,4) for i,k in enumerate(("FFFDF7","F6BE3B","E8697A"))]
+    ventana(c,-250,300,260,400);R(c,1070,320,250,190,"F2C46D",9);[R(c,1090+i*74,345,60,64,k,4) for i,k in enumerate(("FFFDF7","8FC1B5","E8697A"))];R(c,1090,425,206,64,"FFFDF7",4)
+    for x in(200,880):linea(c,[(x-60,-190),(x-60,70)],6);linea(c,[(x+60,-190),(x+60,70)],6);R(c,x-150,70,300,34,"FFFBE6",8,10)
+    if examen:[_alumno(c,-200+i*185,940+(i%2)*26,i) for i in range(8)]
+def aula_examen(c,f):aula(c,f,True)
+def pasillo_escuela(c,f):
+    if not f:return
+    cuarto(c,"D9C9A0","EFE3C2","8A7F8C",zoc="3E6FB0",tablas=False);grad(c,-310,820,1700,346,"4F83B8","3E6FB0");linea(c,[(-310,820),(1390,820)],9)
+    for i in range(-3,12):
+        for j in range(6):
+            if (i+j)%2:R(c,i*150-10,1212+j*150,150,150,"776C7C",0)
+    for x,n in((-230,"3"),(620,"4")):
+        R(c,x-22,500,374,696,"F1E6D2",8);R(c,x,522,330,674,"A8502F",9);grad(c,x+70,580,190,230,"FFE9A8","F6C46B");c.rectangle(x+70,580,190,230);c.set_source_rgb(*INK);c.set_line_width(7);c.stroke();oval(c,x+290,890,15,15);fillo(c,hx("F6BE3B"),5);R(c,x-10,370,350,96,"2F5A45",8,12);T(c,x+165,440,"SALÓN "+n,64,"FFFDF7")
+    for i in range(3):R(c,185+i*128,600,120,590,("E2A33A","D9622B","E2A33A")[i],8);[linea(c,[(215+i*128,650+q*18),(275+i*128,650+q*18)],5) for q in range(4)];oval(c,285+i*128,900,9,9);fillo(c,hx("3A2C3E"),3)
+    R(c,1030,560,300,230,"B98350",9);[R(c,1050+(i%3)*90,580+(i//3)*100,72,82,("FFFDF7","F6BE3B","8FC1B5","E8697A")[i%4],4) for i in range(6)]
+    for x in(180,900):linea(c,[(x,-190),(x,70)],8);R(c,x-130,70,260,34,"FFFBE6",8,10)
+def m_silla(c):  # silla escolar
+    R(c,-92,-520,184,150,"E2A33A",9,24)
+    for q in(-1,1):linea(c,[(q*80,-400),(q*88,-6)],24);linea(c,[(q*80,-400),(q*88,-6)],11,hx("8A8F9C"))
+    R(c,-104,-226,208,36,"E2A33A",8,12)
+def _pupitre(c,x):
+    for q in(-1,1):linea(c,[(x+q*150,1070),(x+q*160,1345)],26);linea(c,[(x+q*150,1070),(x+q*160,1345)],12,hx("8A8F9C"))
+    R(c,x-150,1072,300,56,"A8743E",8);R(c,x-185,1040,370,36,"D9A05C",9,10);path(c,[(x-62,1042),(x-40,1018),(x+66,1018),(x+54,1042)]);fillo(c,hx("FFFDF7"),6);linea(c,[(x+92,1032),(x+138,1024)],13);linea(c,[(x+92,1032),(x+134,1025)],6,hx("F6BE3B"))
+def pupitre(c):_pupitre(c,300)
+def pupitres(c):_pupitre(c,290);_pupitre(c,790)
+def mesa_libros(c):  # mesa de la casa con libros y lampara, para estudiar
+    path(c,[(40,1080),(1040,1080),(1100,1170),(-20,1170)]);fillo(c,hx("B9783F"),9);R(c,-20,1166,1120,56,"8A5232",9);[R(c,x,1220,46,190,"6B3E26",8) for x in(20,1014)]
+    for i,(w,k) in enumerate(((210,"C8402F"),(180,"2E8C86"),(196,"F6BE3B"))):R(c,850-w/2+(i%2)*12,1086-i*36,w,36,k,7,5);R(c,850-w/2+18+(i%2)*12,1094-i*36,12,20,"FFFDF7",0)
+    path(c,[(330,1126),(370,1096),(480,1104),(590,1096),(630,1126),(480,1136)]);fillo(c,hx("FFFDF7"),7);linea(c,[(480,1104),(480,1136)],5)
+    R(c,690,1050,54,62,"E8697A",7,8)
+MUEBLES=dict(silla=m_silla,maquina=m_maquina,mesa_costura=m_mesa_costura,maq_vitrina=m_maq_vitrina,maq_regalo=m_maq_regalo,catre=m_catre,moto=m_moto,coche=m_coche,interior=m_interior,urna=m_urna,lapida=m_lapida,pastel=m_pastel,mesa_boda=m_mesa_boda,sillon=m_sillon,banca=m_banca,mesa_vet=m_mesa_vet,cartel=m_cartel)
+SETS=dict(aula=aula,aula_examen=aula_examen,pasillo_escuela=pasillo_escuela,abarrotes=abarrotes,empeno=empeno,empeno_calle=empeno_calle,costura=costura,bodega=bodega,bodega_posada=bodega_posada,estacionamiento=estacionamiento,pasteleria=pasteleria,jardin_boda=jardin_boda,panteon=panteon,parque=parque,calle=calle,veterinaria=veterinaria,notaria=notaria,consultorio=consultorio,cuarto_abuelo=cuarto_abuelo,casa=casa,velorio=velorio,rayos=rayos,sala=sala,sala_tele=sala_tele,comedor=comedor,recamara=recamara,pasillo=pasillo,edificio=edificio,salon=salon,oficina=oficina,playa=playa,cafe=cafe,foco=foco)
+FRENTE=dict(pupitre=pupitre,pupitres=pupitres,mesa_libros=mesa_libros,barra=barra,ventanilla=ventanilla,cobija=cobija,coche=coche,mostrador=mostrador,mesa_notario=mesa_notario,mesa=mesa,escritorio=escritorio)
 # luz: color que multiplica, focos de luz (x,y,radio,color,fuerza)
 LUZ=dict(dia=("FFF6E4",[]),tarde=("FFD2A6",[(1000,200,900,"FFB05A",.2)]),noche=("CDC9EA",[(1010,640,560,"FFC36B",.26)]),frio=("AFC0E2",[]),drama=("DFB4BC",[(540,700,620,"FFD9A0",.14)]),pantalla=("98A2DC",[(790,890,460,"8FE3F2",.34)]),neutra=("FFFFFF",[]))
