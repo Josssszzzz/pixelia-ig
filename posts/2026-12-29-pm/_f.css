@@ -1,0 +1,14 @@
+.pad { position:absolute; left:84px; right:84px; }
+.ctx { font-family:var(--body); font-size:30px; line-height:1.35; }
+.h { font-family:var(--display); font-weight:700; letter-spacing:-0.035em; line-height:0.96; }
+.wm { position:absolute; top:96px; right:84px; height:34px; }
+.paper { background:var(--paper); color:var(--ink); }
+.paper .ctx { color:rgba(6,6,15,.58); }
+.win { background:#fff; border:1px solid rgba(6,6,15,.16); border-radius:12px; overflow:hidden; box-shadow:0 1px 0 rgba(6,6,15,.05); }
+.bar { height:34px; background:#E3E1EB; display:flex; align-items:center; padding:0 14px; gap:7px; border-bottom:1px solid rgba(6,6,15,.10); position:relative; }
+.bar i { width:10px; height:10px; border-radius:50%; background:#C6C3D3; display:block; }
+.bar span { position:absolute; left:0; right:0; text-align:center; font-family:var(--body); font-size:15px; color:rgba(6,6,15,.5); }
+.shot { overflow:hidden; position:relative; }
+.shot img { width:100%; display:block; }
+.cap { font-family:var(--body); font-size:27px; line-height:1.35; color:rgba(6,6,15,.72); }
+.cap b { color:var(--ink); font-weight:600; }
