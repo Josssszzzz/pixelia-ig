@@ -1,0 +1,21 @@
+No le compraste nada y te mandó factura.
+
+En estos días llegan facturas por todos lados: cierre de año, el contador pidiendo todo, proveedores mandando lo de diciembre. Entre ellas se cuela un correo que dice "Recibió una factura", con folio y un enlace para descargarla.
+
+Lo que baja es un .zip con nombre de factura. Adentro no viene ninguna factura: viene un programa que roba información de la compu donde lo abren. Casi siempre, la de la caja o la de facturación.
+
+Cómo distinguirla:
+La factura de tu proveedor trae PDF y XML.
+Si no le compraste nada a quien la manda, no la abras.
+Si dudas, márcale al proveedor. No contestes ese correo.
+Si alguien ya la abrió, desconecta esa compu del internet y cambia las claves desde otro equipo, empezando por el correo.
+
+En Pixelia damos monitoreo 24/7 que avisa cuando algo raro corre en las compus del negocio, y respuesta a incidentes 24/7 si alguien ya le dio clic.
+
+Mándale este post a quien abre el correo de facturas. Y si quieres revisar las compus del negocio antes de enero, escríbenos ZIP por DM. Trabajamos con pocos clientes a la vez.
+
+Fuente: Cisco Talos documentó la campaña TimbreStealer, dirigida a usuarios en México con correos de "Recibió un Comprobante Fiscal Digital (CFDI)" que descargan archivos como CFDI_930209.zip (ITSitio, marzo 2024).
+
+Pixelia · Tepatitlán, Jalisco
+
+#Pixelia #PixeliaMX #Tepatitlán #TepaJalisco #LosAltosDeJalisco #Zapotlanejo #Ciberseguridad #CiberseguridadPyME #SeguridadInformática #Phishing #Facturación #PyMEsMexico #Empresarios #NegociosLocales
