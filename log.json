@@ -1417,5 +1417,34 @@
     "material_real": "assets/work/render-buondi.jpg, render-crialtos.jpg, render-mapelo.jpg, render-angus.jpg (portadas); pueblos tomados de los propios sitios",
     "media_id": "17927015838469689",
     "permalink": "https://www.instagram.com/p/DhjgaIniL0P/"
+  },
+  {
+    "fecha": "2026-12-30",
+    "franja": "am",
+    "carpeta": "posts/2026-12-30-am",
+    "pilar": "ciberseguridad (phishing con facturas falsas)",
+    "tema": "Facturas falsas de fin de año: entre tanta factura de cierre llega un correo 'Recibió una factura' con folio y enlace; lo que baja es un .zip con nombre de factura y adentro hay un programa que roba información de la compu (caja o facturación); la factura de verdad de tu proveedor trae PDF y XML; si no le compraste, no la abras, márcale al proveedor sin contestar el correo, y si alguien ya la abrió desconecta la compu y cambia claves desde otro equipo empezando por el correo; servicio: monitoreo 24/7 y respuesta a incidentes 24/7; fuente Cisco Talos / TimbreStealer vía ITSitio (mar 2024), sin cifras",
+    "direccion_arte": "extensión gigante (nueva): L1 azul con contexto Geist tenue, el nombre de archivo 'FACTURA_418207' en Outfit 500 104px papel al 42% y debajo '.zip' en Outfit 700 430px papel como único punto focal, titular Outfit 700 88px abajo y wordmark blanco; L2 tinta con titular Outfit 700 104px 'La de tu proveedor trae PDF y XML.' y comparación tipográfica con filetes finos (etiquetas Geist en oración, nombres de archivo en Geist Mono 50px, '.zip' en #7878FF), cuerpo Geist corto; L3 papel con titular Outfit 700 120px 'Si no la esperabas, no la abras.', cuerpo Geist y CTA ZIP subrayado en azul junto al wordmark azul; orden azul → tinta → papel; sin serif, sin glow, sin contadores, sin etiquetas mono en mayúsculas, sin UI de correo inventada ni marcas imitadas (SAT/bancos), sin rojo",
+    "formato": "carrusel 3",
+    "gancho": "No le compraste nada y te mandó factura.",
+    "estructura": "PAS (L1 problema, L2 agitación/cómo distinguirla, L3 solución + CTA)",
+    "tecnicas": [
+      "PAS (una lámina por paso)",
+      "gancho de contraste/tensión (factura sin compra)",
+      "especificidad (FACTURA_ + folio .zip vs PDF y XML)",
+      "agitación (programa que roba información de la compu de la caja o facturación)",
+      "urgencia legítima (cierre de año, temporada de facturas; pocos clientes a la vez)",
+      "guardable/compartible (mándaselo a quien abre el correo de facturas)",
+      "CTA de un paso con palabra clave ZIP por DM"
+    ],
+    "palabra_dm": "ZIP",
+    "hashtags": "#Pixelia #PixeliaMX #Tepatitlán #TepaJalisco #LosAltosDeJalisco #Zapotlanejo #Ciberseguridad #CiberseguridadPyME #SeguridadInformática #Phishing #Facturación #PyMEsMexico #Empresarios #NegociosLocales",
+    "tendencia": "Revisada búsqueda 'tendencia meme Instagram TikTok México 30 diciembre 2026' (publimetro '10 frases virales de 2026' 17-dic, KEYT/CNN '23 memes de 2026' 19-dic, record/elfinanciero memes de fin de año de años anteriores, '2016 es el nuevo 2026' de enero) — no usada: solo recapitulaciones y memes de años pasados, nada vivo que encaje sin audio",
+    "material_real": "no (pieza de ciberseguridad: no se asocia a clientes; assets/fotos sigue vacío)",
+    "fuentes": [
+      "https://www.itsitio.com/mx/seguridad/timbrestealer-el-malware-que-roba-informacion-de-usuarios-mexicanos-mediante-correos-falsos-de-cfdi/"
+    ],
+    "media_id": "17996127077867213",
+    "permalink": "https://www.instagram.com/p/DhlAZNdCCvB/"
   }
 ]
