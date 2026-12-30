@@ -1393,5 +1393,29 @@
     "tendencia": "Revisada búsqueda 'tendencia meme Instagram TikTok México fin de año 29 diciembre 2026' (publimetro '10 frases virales de 2026' 17-dic, aztecajalisco 'ya es diciembre', record/elfinanciero memes de fin de año de años anteriores, nmas '2026 is the new 2016') — no usada: solo recapitulaciones y memes de años pasados, nada vivo que encaje sin forzarlo; se aprovechó el cambio de año como gancho propio",
     "media_id": "18102688475445855",
     "permalink": "https://www.instagram.com/p/Dhibg41CCtx/"
+  },
+  {
+    "fecha": "2026-12-29",
+    "franja": "pm",
+    "carpeta": "posts/2026-12-29-pm",
+    "pilar": "marca/proceso (con casos reales)",
+    "tema": "No hace falta ir a Guadalajara por tu página: las cuatro páginas reales se hicieron en Los Altos, presentadas por pueblo (Buondì y Crialtos en Tepatitlán, Tequila Mapelo en Arandas, Asociación Angus Mexicana en Lagos de Moreno) con lo que hace cada una; cierre: somos de Tepa, pocos proyectos a la vez, arrancar en enero",
+    "direccion_arte": "pueblo por lámina (nueva): L1 tinta con titular Outfit 700 124px arriba ('Guadalajara' en #7878FF) y abajo un índice editorial en Geist con filetes finos (cliente a la izquierda, pueblo a la derecha en gris); L2–L4 papel con nombre del cliente en Geist tenue y el pueblo como titular Outfit 700 gigante ('Tepatitlán.', 'Arandas.', 'Lagos de Moreno.'), capturas reales de portada en marco de navegador sencillo (dos lado a lado en Tepatitlán, una grande en las otras) y una línea de pie en Geist; L5 azul con '¿Arrancamos la tuya en enero?', ENERO subrayado y huella pequeña; sin serif, sin glow, sin contadores, sin etiquetas mono, sin UI inventada",
+    "formato": "carrusel 5",
+    "gancho": "No hace falta ir a Guadalajara por tu página.",
+    "estructura": "AIDA (atención: objeción local → interés/deseo: un pueblo por lámina con trabajo real → acción: DM ENERO)",
+    "tecnicas": [
+      "gancho de objeción local",
+      "prueba social real con etiqueta",
+      "especificidad (pueblo + qué hace cada página)",
+      "urgencia legítima (arrancar en enero, pocos proyectos a la vez)",
+      "reducción de fricción (DM ENERO)"
+    ],
+    "palabra_dm": "ENERO",
+    "hashtags": "#Pixelia #PixeliaMX #Tepatitlán #LosAltosDeJalisco #Arandas #LagosDeMoreno #DesarrolloWeb #PaginasWeb #DiseñoWeb #MarketingDigital #NegociosLocales #EmpresasMexicanas #Emprendedores",
+    "tendencia": "Revisada búsqueda 'tendencia Instagram TikTok meme esta semana fin de año diciembre 2026' (que.es tendencias navideñas TikTok 25-dic: Whimsy/Pinksmas/Cozy Christmas, Jingle Bell Brazil Dance AI; aztecajalisco 'ya es diciembre'; '2026 es el nuevo 2016') — no usada: las navideñas ya pasaron, el baile depende de audio y la de 2016 es de enero",
+    "material_real": "assets/work/render-buondi.jpg, render-crialtos.jpg, render-mapelo.jpg, render-angus.jpg (portadas); pueblos tomados de los propios sitios",
+    "media_id": "17927015838469689",
+    "permalink": "https://www.instagram.com/p/DhjgaIniL0P/"
   }
 ]
