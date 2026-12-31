@@ -1478,5 +1478,35 @@
   "media_id": "17919440967483192",
   "permalink": "https://www.instagram.com/p/DhmFJVUCF7c/",
   "error": null
+ },
+ {
+  "fecha": "2026-12-31",
+  "franja": "am",
+  "carpeta": "posts/2026-12-31-am",
+  "pilar": "ciberseguridad (equipos sin actualizar)",
+  "tema": "La compu de la caja (o la de facturar, la del correo) sigue en Windows 10: desde el 14 oct 2025 no recibe actualizaciones de seguridad salvo que esté inscrita al ESU; prende, cobra y factura igual y por eso nadie se da cuenta; revisarlo con Windows + R → winver; tres caminos (Windows 11 si el equipo aguanta, ESU mientras se cambia, cambiar equipo); servicio: revisión de equipos y monitoreo 24/7; fuente Soporte de Microsoft",
+  "direccion_arte": "línea de cota entre dos fechas (nueva, variante de Blueprint sin retícula): fondo azul, titular Outfit 700 118px papel en cuatro renglones arriba, en medio una línea de medida a todo el ancho con topes y flechas en papel, 'Más de un año sin parches' Outfit 600 encima, fechas en Geist Mono (14 oct 2025 / 31 dic 2026) con nota Geist tenue debajo; cuerpo Geist corto, instrucción winver en Geist Mono subrayada, CTA WINDOWS subrayado y wordmark blanco al pie; sin serif, sin glow, sin contadores, sin etiquetas mono, sin UI ni ventanas imitadas de Microsoft, sin rojo, sin glifo gigante (se evitó la fórmula de los últimos posts)",
+  "formato": "imagen única",
+  "gancho": "La compu de la caja sigue en Windows 10.",
+  "estructura": "PAS (problema: sigue en Windows 10; agitación: prende y cobra igual pero nadie tapa los huecos; solución: revísalo con winver + CTA)",
+  "tecnicas": [
+   "gancho de 'si tienes X, esto es para ti' (la compu de la caja)",
+   "agitación (más de un año sin parches, nadie se da cuenta)",
+   "especificidad (14 oct 2025, Windows + R → winver, ESU)",
+   "reducción de fricción (prueba de diez segundos y CTA de un paso)",
+   "urgencia legítima (último día del año, arrancar enero; pocos clientes a la vez)",
+   "compartible (mándaselo a quien cobra en tu caja)"
+  ],
+  "palabra_dm": "WINDOWS",
+  "hashtags": "#Pixelia #PixeliaMX #Tepatitlán #TepaJalisco #LosAltosDeJalisco #SanJuanDeLosLagos #Ciberseguridad #CiberseguridadPyME #SeguridadInformática #Windows10 #TransformaciónDigital #PyMEsMexico #NegociosLocales #Emprendedores",
+  "tendencia": "Revisada búsqueda 'tendencia Instagram TikTok México meme año nuevo 2027' (abcnoticias 'Fashion Show AI Trend' 28-dic, aztecajalisco frases con humor para recibir 2027, publimetro frases virales de 2026, recapitulaciones de memes de años anteriores) — no usada: la única viva es generada con IA (contraria a lo que pidió José) y lo demás son recopilaciones sin formato reconocible",
+  "material_real": "no: post de ciberseguridad (no se asocia a clientes) y assets/fotos/ sigue vacía",
+  "fuentes": [
+   "https://support.microsoft.com/es-ES/Windows/Deployment/updates-lifecycle/windows-10-support-has-ended-on-october-14-2025",
+   "https://www.notebookcheck.org/Windows-10-el-13-de-octubre-no-es-lo-que-detiene-sus-actualizaciones-de-seguridad.1409239.0.html"
+  ],
+  "media_id": "18123658484321393",
+  "permalink": "https://www.instagram.com/p/DhnlGkmjmh6/",
+  "error": null
  }
 ]
