@@ -178,6 +178,24 @@ def objeto(c,k,x,y,t):
         for i in range(5):linea(c,[(-32,-30+i*21),(40-(i%3)*14,-30+i*21)],4,hx("8A8397"));oval(c,-44,-30+i*21,4,4);c.set_source_rgb(*hx("2E8C86"));c.fill()
         if k=="examen9":oval(c,22,34,30,30);c.set_source_rgb(*hx("FFFDF7"));c.fill_preserve();c.set_source_rgb(*hx("C8402F"));c.set_line_width(5);c.stroke();c.set_font_size(46);c.new_path();c.move_to(22-c.text_extents("9")[4]/2,51);c.show_text("9")
     elif k=="bolsa":c.new_path();c.arc(0,-6,34,PI,2*PI);c.set_source_rgb(*INK);c.set_line_width(12);c.stroke();path(c,[(-52,-6),(52,-6),(66,82),(-66,82)]);fillo(c,hx("F6BE3B"),8,(-12,-6));oval(c,0,22,11,11);fillo(c,(1,1,1),5)
+    elif k=="maleta":  # cuelga de la mano (origen un poco arriba del asa)
+        path(c,[(-34,62),(-34,24),(34,24),(34,62)]);c.set_source_rgb(*INK);c.set_line_width(24);c.stroke_preserve();c.set_source_rgb(*hx("7A4B2E"));c.set_line_width(9);c.stroke()
+        path(c,[(-108,82),(-108,58,-88,58,-80,58),(80,58),(108,58,108,72,108,82),(108,262),(108,284,92,284,84,284),(-84,284),(-108,284,-108,270,-108,262)]);fillo(c,hx("2E8C86"),9,(-16,-10))
+        for q in(-62,62):c.rectangle(q-11,63,22,216);c.set_source_rgb(*hx("7A4B2E"));c.fill();oval(c,q,120,9,9);fillo(c,hx("F6BE3B"),4)
+        oval(c,4,190,30,30);fillo(c,hx("F6BE3B"),6);path(c,[(-12,194),(20,176),(10,206)]);fillo(c,hx("E2502C"),3)
+        for q in(-78,78):oval(c,q,292,13,13);fillo(c,hx("3A2C3E"),5)
+    elif k=="boleto":  # boleto de camion de ep09
+        path(c,[(-96,-52),(96,-52),(96,-14),(84,0),(96,14),(96,52),(-96,52),(-96,14),(-84,0),(-96,-14)]);fillo(c,hx("FFF6DC"),6);c.rectangle(-92,-48,184,25);c.set_source_rgb(*hx("E2502C"));c.fill();c.select_font_face("Archivo Black")
+        for s_,z_,y_,cc in(("BOLETO SENCILLO",15,-30,"FFFFFF"),("VERACRUZ",26,5,"1B1622"),("1 ENE  1:30 AM",17,26,"2E4A7A"),("1 PASAJERO",15,43,"C8402F")):c.set_font_size(z_);c.new_path();c.move_to(-c.text_extents(s_)[4]/2,y_);c.set_source_rgb(*hx(cc));c.show_text(s_)
+    elif k=="ultrasonido":
+        path(c,[(-82,-74),(82,-74),(82,78),(-82,78)]);fillo(c,hx("FFFDF7"),6);c.rectangle(-72,-64,144,108);c.set_source_rgb(*hx("17141C"));c.fill()
+        path(c,[(-18,-60),(18,-60),(66,22),(40,46,-40,46,-66,22)]);c.set_source_rgb(*hx("5C5966"));c.fill();oval(c,2,-2,40,27);c.set_source_rgb(*hx("1F1B26"));c.fill()
+        for a,b,w_,h_ in((-17,-8,13,12),(7,4,20,11)):oval(c,a,b,w_,h_);c.set_source_rgb(*hx("E9E6EE"));c.fill()
+        linea(c,[(20,8),(30,2),(32,-6)],6,hx("E9E6EE"));linea(c,[(0,-2),(-4,-12)],5,hx("E9E6EE"));c.select_font_face("Archivo Black");c.set_font_size(20);c.new_path();c.move_to(-c.text_extents("12 SEMANAS")[4]/2,68);c.set_source_rgb(*hx("2B3A67"));c.show_text("12 SEMANAS")
+    elif k=="uvas":  # copa con las doce uvas
+        linea(c,[(0,20),(0,62)],14);linea(c,[(0,20),(0,60)],6,hx("DDF0F5"));oval(c,0,66,28,8);fillo(c,hx("DDF0F5"),6)
+        for i in range(8):oval(c,(-26,0,26,-15,14,-28,2,28)[i],(0,2,0,-16,-17,-24,-32,-25)[i],14,14);fillo(c,hx("8CBF4A"),4)
+        path(c,[(-46,-34),(-44,20,-20,28,0,28),(20,28,44,20,46,-34)]);c.set_source_rgba(.85,.95,1,.35);c.fill_preserve();c.set_source_rgb(*INK);c.set_line_width(6);c.stroke()
     elif k=="dinero":
         for i in range(3):path(c,[(-60+i*8,-28-i*9),(60+i*8,-28-i*9),(60+i*8,28-i*9),(-60+i*8,28-i*9)]);fillo(c,hx("7DBE7A"),6)
         oval(c,16,-18,16,16);c.set_source_rgb(*hx("3F8450"));c.fill()
@@ -228,7 +246,7 @@ def perro(c,p,e,t,f=1,camina=0,mira=(.4,0),sent=False,lagr=False):
     o=res*2+(math.sin(t*g*1.5)*14 if camina else 0)
     path(c,[(-34,-62),(-84,-78,-112,-20-o,-98,40-o),(-88,66-o,-58,50-o,-52,20),(-46,-10,-30,-30,-34,-62)]);fillo(c,b,9,(-10,-6));c.restore()
 
-def dibuja(c,p,e,t,boca=0,f=1,camina=0,mira=(.4,0),obj=None,sentado=False,lagr=False):
+def dibuja(c,p,e,t,boca=0,f=1,camina=0,mira=(.4,0),obj=None,sentado=False,lagr=False,obj2=None):
     """p: ficha del personaje; e: valores ya interpolados; f: 1 mira a la derecha, -1 izquierda. Origen en los pies."""
     if p.get("perro"):
         k=p.get("alto",1);c.save();c.scale(k,k);perro(c,p,e,t,f,camina,mira,sentado,lagr);c.restore();return
@@ -289,6 +307,8 @@ def dibuja(c,p,e,t,boca=0,f=1,camina=0,mira=(.4,0),obj=None,sentado=False,lagr=F
         cara(c,p,e,t,boca,(mira[0]*f,mira[1]),f,lagr);pelo_frente(c,p,f);cejas(c,p,e,f)
         if p.get("velo"):
             for i in range(7):a=PI*(1.14+.72*i/6);oval(c,math.cos(a)*92,-762+math.sin(a)*92,19,19);fillo(c,hx(("FFFDF7","E8697A","F6BE3B")[i%3]),5)
+        if p.get("gorrito"):  # gorro de fiesta
+            path(c,[(-52,-838),(8,-985),(58,-842),(30,-822,-24,-822,-52,-838)]);fillo(c,p["gorrito"],8,(-10,0));linea(c,[(-30,-884),(46,-872)],9,hx("FFFDF7"));linea(c,[(-12,-928),(28,-922)],9,hx("FFFDF7"));oval(c,8,-990,20,20);fillo(c,hx("F6BE3B"),6)
         if p.get("aretes"):
             for q in(-1,1):oval(c,q*102-6*f,-680,8,8);fillo(c,hx("F6BE3B"),4)
     c.save();path(c,[(-30,-640),(30,-640),(34,-590),(-34,-590)]);fillo(c,osc(piel,.12),8);c.restore();pelo(cab)
@@ -302,6 +322,7 @@ def dibuja(c,p,e,t,boca=0,f=1,camina=0,mira=(.4,0),obj=None,sentado=False,lagr=F
         s=(q*92*w,-560+res);ee,h=codo(s,(hx_,hy+j*(1 if abs(hy)<600 else .4)),q)
         curvo(c,s,ee,h,rop,46)
         if p.get("manga")=="corta":curvo(c,s,ee,h,piel,36);m=(s[0]+(ee[0]-s[0])*.6,s[1]+(ee[1]-s[1])*.6);tubo(c,[s,m],rop,50,8)
-        if obj and q==f:objeto(c,obj,h[0]+(0 if obj in("celular","taza","llaves") else 14*f if obj=="telefono" else -40*f),h[1]-(38 if obj=="celular" else 58 if obj in("pastel","caja") else 30),t)
+        if obj and q==f:objeto(c,obj,h[0]+(0 if obj in("celular","taza","llaves","maleta","uvas") else 14*f if obj=="telefono" else -40*f),h[1]-(38 if obj=="celular" else 58 if obj in("pastel","caja") else 30),t)
+        if obj2 and q==-f:objeto(c,obj2,h[0],h[1]-30,t)  # segunda mano
         oval(c,h[0],h[1],28,27);fillo(c,piel,8);linea(c,[(h[0]-q*8,h[1]-14),(h[0]+q*2,h[1]-4)],5,osc(piel,.5))
     c.restore()

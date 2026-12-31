@@ -65,9 +65,10 @@ def mesa(c):
     path(c,[(20,1090),(1060,1090),(1130,1210),(-50,1210)]);fillo(c,hx("F4EBDD"),9);R(c,-50,1206,1180,190,"D9C7A8",9)
     for i in range(12):path(c,[(-50+i*98.3,1396),(-50+(i+1)*98.3,1396),(-50+(i+.5)*98.3,1430)]);fillo(c,hx("D9C7A8"),7)
     for x in(200,540,880):oval(c,x,1150,88,24);fillo(c,(1,1,1),7);oval(c,x,1143,54,16);fillo(c,hx("D9853B"),6)
-def recamara(c,f):
+def recamara_dia(c,f):recamara(c,f,False)
+def recamara(c,f,noche=True):
     if not f:return
-    cuarto(c,"34406E","56689C","5A4058");ventana(c,90,250,340,420);cuadro(c,560,300,170,230,"E86F5A");cuadro(c,770,360,220,160,"8FC1B5");R(c,560,620,420,26,"7A4B2E")
+    cuarto(c,*(("34406E","56689C","5A4058") if noche else ("7F93C4","B4C2DE","7A5A58")));ventana(c,90,250,340,420,noche);cuadro(c,560,300,170,230,"E86F5A");cuadro(c,770,360,220,160,"8FC1B5");R(c,560,620,420,26,"7A4B2E")
     for i,(w,h,k) in enumerate(((34,110,"C8402F"),(26,90,"F6BE3B"),(40,120,"3E8E5A"),(30,100,"F4EBDD"),(36,84,"8FC1B5"))):R(c,590+i*46,620-h,w,h,k,6)
     planta(c,910,620,.55);lampara(c,-60,1300)
 def escritorio(c):
@@ -440,8 +441,104 @@ def mesa_libros(c):  # mesa de la casa con libros y lampara, para estudiar
     for i,(w,k) in enumerate(((210,"C8402F"),(180,"2E8C86"),(196,"F6BE3B"))):R(c,850-w/2+(i%2)*12,1086-i*36,w,36,k,7,5);R(c,850-w/2+18+(i%2)*12,1094-i*36,12,20,"FFFDF7",0)
     path(c,[(330,1126),(370,1096),(480,1104),(590,1096),(630,1126),(480,1136)]);fillo(c,hx("FFFDF7"),7);linea(c,[(480,1104),(480,1136)],5)
     R(c,690,1050,54,62,"E8697A",7,8)
-MUEBLES=dict(silla=m_silla,maquina=m_maquina,mesa_costura=m_mesa_costura,maq_vitrina=m_maq_vitrina,maq_regalo=m_maq_regalo,catre=m_catre,moto=m_moto,coche=m_coche,interior=m_interior,urna=m_urna,lapida=m_lapida,pastel=m_pastel,mesa_boda=m_mesa_boda,sillon=m_sillon,banca=m_banca,mesa_vet=m_mesa_vet,cartel=m_cartel)
-SETS=dict(aula=aula,aula_examen=aula_examen,pasillo_escuela=pasillo_escuela,abarrotes=abarrotes,empeno=empeno,empeno_calle=empeno_calle,costura=costura,bodega=bodega,bodega_posada=bodega_posada,estacionamiento=estacionamiento,pasteleria=pasteleria,jardin_boda=jardin_boda,panteon=panteon,parque=parque,calle=calle,veterinaria=veterinaria,notaria=notaria,consultorio=consultorio,cuarto_abuelo=cuarto_abuelo,casa=casa,velorio=velorio,rayos=rayos,sala=sala,sala_tele=sala_tele,comedor=comedor,recamara=recamara,pasillo=pasillo,edificio=edificio,salon=salon,oficina=oficina,playa=playa,cafe=cafe,foco=foco)
-FRENTE=dict(pupitre=pupitre,pupitres=pupitres,mesa_libros=mesa_libros,barra=barra,ventanilla=ventanilla,cobija=cobija,coche=coche,mostrador=mostrador,mesa_notario=mesa_notario,mesa=mesa,escritorio=escritorio)
+def _luces(c,x0,x1,y,d,n):  # serie de foquitos
+    linea(c,[(x0,y),(x0+(x1-x0)*.3,y+d,x0+(x1-x0)*.7,y+d,x1,y)],6)
+    for i in range(1,n):u=i/n;x=(1-u)**3*x0+3*(1-u)**2*u*(x0+(x1-x0)*.3)+3*(1-u)*u*u*(x0+(x1-x0)*.7)+u**3*x1;yy=y+3*u*(1-u)*d;k=("E2502C","F6BE3B","3E8E5A","6FC8F0")[i%4];oval(c,x,yy+16,24,24);c.set_source_rgba(*hx(k),.3);c.fill();oval(c,x,yy+16,10,14);fillo(c,hx(k),4)
+def _cielo_noche(c,x,w):
+    grad(c,x,-190,w,1500,"0F1538","5A3F7E");rr=random.Random(12)
+    for i in range(40):oval(c,x+rr.random()*w,-190+rr.random()*900,3,3);c.set_source_rgba(1,1,1,.75);c.fill()
+def puerta_corte(c,f):  # la casa partida: ella adentro (x<515), el afuera (x>585)
+    if not f:return
+    c.save();c.rectangle(-310,-190,850,2300);c.clip();cuarto(c,"C9705A","E9A27E","8A5A3E");ventana(c,-250,330,240,340);cuadro(c,60,400,190,230,"F2C46D");_luces(c,-310,520,190,90,11);R(c,320,520,140,18,"7A4B2E",6);[(linea(c,[(345+i*44,538),(345+i*44,566)],7),) for i in range(3)];path(c,[(320,566),(372,566),(392,800),(300,800)]);fillo(c,hx("3E6FB0"),8,(-10,0));c.restore()
+    c.save();c.rectangle(560,-190,830,2300);c.clip();_cielo_noche(c,560,830);rr=random.Random(4)
+    for i in range(6):
+        h=330+rr.random()*230;x=600+i*140;c.rectangle(x,1200-h,132,h);c.set_source_rgb(*hx("2A2B5C"));c.fill()
+        for k in range(8):c.rectangle(x+18+(k%2)*56,1225-h+(k//2)*70,34,38);c.set_source_rgba(*hx("FFD36B"),rr.choice([.15,.85]));c.fill()
+    linea(c,[(1150,1220),(1150,560)],28);linea(c,[(1150,1220),(1150,560)],14,hx("8A8F9C"));oval(c,1150,530,46,46);fillo(c,hx("FFE9A8"),8)
+    R(c,540,1200,900,172,"9C97A8",7);[linea(c,[(690+i*230,1204),(660+i*240,1366)],4,hx("77718A")) for i in range(4)];R(c,540,1370,900,40,"F6BE3B",7);grad(c,540,1408,900,720,"4A4560","2A2740");c.restore()
+    R(c,506,-200,88,560,"A8553F",9);[linea(c,[(512,-160+i*62),(588,-160+i*62)],5,hx("7F3B2E")) for i in range(8)]  # muro cortado
+    R(c,496,352,108,34,"F1E6D2",8);R(c,524,388,52,900,"2F6E63",9);[linea(c,[(524,600+i*250),(576,600+i*250)],5,hx("1F4C45")) for i in range(3)]
+    R(c,498,868,30,64,"F6BE3B",6,6);R(c,572,868,30,64,"F6BE3B",6,6);oval(c,494,956,15,15);fillo(c,hx("F6BE3B"),6);oval(c,606,956,15,15);fillo(c,hx("F6BE3B"),6)
+    path(c,[(500,1322),(600,1322),(640,2110),(460,2110)]);fillo(c,hx("6E4A3A"),7);R(c,486,1316,128,26,"F1E6D2",7)
+def _corona(c,x,y):
+    for i in range(12):a=i*PI/6;oval(c,x+math.cos(a)*62,y+math.sin(a)*62,26,26);fillo(c,hx("3E8E5A" if i%2 else "2F7349"),6)
+    for a in(.4,1.9,3.3,4.6):oval(c,x+math.cos(a)*62,y+math.sin(a)*62,10,10);fillo(c,hx("E2502C"),4)
+    for q in(-1,1):path(c,[(x,y+66),(x+q*22,y+34,x+q*60,y+44,x,y+66)]);fillo(c,hx("E2502C"),6)
+def recibidor(c,f):  # la puerta de la calle vista desde adentro
+    if not f:return
+    cuarto(c,"4F7F8C","8FB9BC","8A5A3E");R(c,350,330,420,880,"F1E6D2",9);R(c,382,362,356,846,"2F6E63",9);[R(c,420,400+j*420,280,340,"285D54",7) for j in range(2)];_corona(c,560,560)
+    R(c,660,850,70,110,"F6BE3B",7,10);R(c,640,884,110,24,"DDE6EA",6,8);oval(c,695,1000,20,20);fillo(c,hx("F6BE3B"),6)
+    R(c,-120,520,360,24,"7A4B2E",7)
+    for x,k in((-60,"C8402F"),(60,"F6BE3B"),(180,"3E6FB0")):linea(c,[(x,544),(x,580)],7);path(c,[(x-34,580),(x+34,580),(x+56,840),(x-56,840)]);fillo(c,hx(k),8,(-12,0))
+    cuadro(c,870,420,190,240,"F2C46D");planta(c,1010,1300,1);_luces(c,-310,1390,150,110,20);R(c,330,1230,460,60,"B8507E",8,14)
+def fachada(c,f,abierta=False):  # la misma puerta desde la banqueta, de noche
+    if f:_cielo_noche(c,-310,1700);return
+    R(c,-330,330,1740,900,"C9705A",9);R(c,-350,290,1780,60,"F1E6D2",9);R(c,-330,1060,1740,160,"8E4A3A",7);_luces(c,-310,560,370,80,12);_luces(c,560,1390,370,80,12)
+    for i in range(9):x,y=-280+(i*317)%1640,520+(i*151)%480;R(c,x,y,84,30,"B8614C",0,5)
+    R(c,40,600,340,300,"F1E6D2",9);grad(c,62,622,296,256,"FFE9A8","F6A94B");path(c,[(62,622),(150,622),(130,740,90,800,62,840)]);fillo(c,hx("E8697A"),6);path(c,[(358,622),(270,622),(290,740,330,800,358,840)]);fillo(c,hx("E8697A"),6);linea(c,[(210,622),(210,878)],8);c.rectangle(62,622,296,256);c.set_source_rgb(*INK);c.set_line_width(8);c.stroke()
+    R(c,618,420,424,800,"F1E6D2",9)
+    if abierta:
+        grad(c,650,452,360,770,"FFE9A8","F0B070");c.rectangle(650,452,360,770);c.set_source_rgb(*INK);c.set_line_width(9);c.stroke();cuadro(c,690,560,110,140,"8FC1B5");path(c,[(1010,452),(1120,490),(1120,1262),(1010,1222)]);fillo(c,hx("2F6E63"),9);oval(c,1096,880,12,14);fillo(c,hx("F6BE3B"),5)
+    else:
+        R(c,650,452,360,770,"2F6E63",9);[R(c,688,490+j*380,284,310,"285D54",7) for j in range(2)];_corona(c,830,620);oval(c,972,880,16,16);fillo(c,hx("F6BE3B"),6)
+    R(c,560,570,46,60,"FFFDF7",6,6);T(c,583,614,"9",36,"1B1622")
+    R(c,-330,1218,1740,170,"9C97A8",7);[linea(c,[(-250+i*260,1222),(-290+i*280,1384)],4,hx("77718A")) for i in range(7)];R(c,-330,1384,1740,40,"F6BE3B",7);grad(c,-330,1422,1740,720,"4A4560","2A2740")
+    if abierta:path(c,[(650,1222),(1010,1222),(1090,1384),(520,1384)]);c.set_source_rgba(*hx("FFE09A"),.5);c.fill()
+def fachada_abierta(c,f):fachada(c,f,True)
+def fonda(c,f):  # cocina de fonda
+    if not f:return
+    cuarto(c,"F0A24A","F8CE86","9A6A5A",zoc="2E8C86",tablas=False)
+    for i in range(24):
+        for j in range(5):R(c,-310+i*72,810+j*72,72,72,"FFFDF7" if (i+j)%2 else "5FA8B8",3)
+    R(c,90,250,560,230,"234A3E",10,10);T(c,370,325,"COMIDA CORRIDA",54,"F6BE3B")
+    for i,s_ in enumerate(("SOPA DE FIDEO","MOLE CON ARROZ","AGUA DE JAMAICA")):T(c,370,372+i*42,s_,32,"F4EBDD")
+    linea(c,[(-310,560),(1390,560)],16);linea(c,[(-310,560),(1390,560)],7,hx("8A8F9C"))
+    for i,x in enumerate((-230,-90,50,190,760,900,1040,1180)):
+        linea(c,[(x,560),(x,600)],7)
+        if i%2:oval(c,x,664,54,54);fillo(c,hx("3A3448"),8,(-10,-8));linea(c,[(x,606),(x,560)],12)
+        else:R(c,x-46,606,92,96,"C8743C",8,18);R(c,x-54,598,108,18,"A8572C",6,6)
+    R(c,740,180,480,34,"7A4B2E",7)
+    for i in range(6):R(c,765+i*76,110,56,70,("C8402F","F6BE3B","3E8E5A")[i%3],6,10);R(c,770+i*76,96,46,18,"FFFDF7",5)
+    linea(c,[(-310,40),(300,80,800,80,1390,40)],6)
+    for i in range(12):x=-250+i*142;path(c,[(x-54,58),(x+54,58),(x+54,130)]+[(x+54-18*k,130+(16 if k%2 else 0)) for k in range(1,6)]+[(x-54,130)]);fillo(c,hx(("E8509A","F6BE3B","2E8C86","E2502C")[i%4]),5);oval(c,x,96,14,14);c.set_source_rgba(1,1,1,.8);c.fill()
+def estufa(c):  # va al frente: la estufa con ollas
+    R(c,-80,1080,1240,44,"C9CDD3",9,8);R(c,-60,1122,1200,300,"8A95A4",9);[(R(c,-20+i*300,1180,240,170,"5A6474",7,10),oval(c,100+i*300,1150,13,13),fillo(c,hx("E2502C"),4)) for i in range(4)]
+    for x,w,h,k in((170,250,130,"C8402F"),(860,220,170,"3E6FB0")):
+        for a,b,r in((-50,-40,30),(10,-80,38),(50,-30,26),(-20,-130,24)):oval(c,x+a,1070-h+b,r*1.3,r);c.set_source_rgba(1,1,1,.4);c.fill()
+        R(c,x-w/2,1078-h,w,h,k,9,22);R(c,x-w/2-12,1066-h,w+24,26,"F4EBDD",7,10)
+        for q in(-1,1):oval(c,x+q*(w/2+14),1078-h*.6,20,14);c.set_source_rgb(*INK);c.set_line_width(12);c.stroke()
+def muelle(c,f):  # el puerto con el crucero
+    if f:
+        grad(c,-310,-190,1700,1400,"F08A6A","FCE0B0");oval(c,230,420,95,95);c.set_source_rgb(*hx("FFF1C4"));c.fill()
+        for x,y in((-120,180),(520,60)):
+            for q,r in((-70,40),(0,58),(74,44)):oval(c,x+q,y,r*1.4,r*.6);c.set_source_rgba(1,1,1,.7);c.fill()
+        return
+    grad(c,-310,960,1700,300,"2A7FA6","5CB6CB")
+    path(c,[(250,760),(1420,760),(1420,1100),(420,1100),(330,1040,280,900,250,760)]);fillo(c,hx("FFFDF7"),11,(-14,-26));path(c,[(352,1010),(1420,1010),(1420,1104),(420,1104),(390,1080,366,1044,352,1010)]);fillo(c,hx("2E4A7A"),8)
+    for j,(x,w) in enumerate(((430,1000),(500,930),(590,840))):
+        R(c,x,650-j*110,w,112,"F4F1EA",9,14)
+        for i in range(8):R(c,x+34+i*110,682-j*110,70,50,"FFE09A" if (i+j)%3 else "7FB8CE",6,8)
+    for x in(780,1010):path(c,[(x,428),(x+20,250),(x+130,250),(x+130,428)]);fillo(c,hx("E2502C"),9,(-12,0));R(c,x+12,290,118,30,"FFFDF7",6)
+    for i in range(9):oval(c,420+i*110,860,30,30);fillo(c,hx("7FB8CE"),8)
+    for j in range(3):linea(c,[(-310,1020+j*60)]+[(-310+i*140+45,1000+j*60,-310+i*140+95,1040+j*60,-310+(i+1)*140,1020+j*60) for i in range(5)],6,(1,1,1))
+    R(c,-330,1200,1740,36,"B98350",8);grad(c,-330,1236,1740,900,"A8743E","5E3A28");[linea(c,[(-330,1330+i*110),(1410,1330+i*110)],6,hx("5E3622")) for i in range(8)]
+    for x in(-120,1180):R(c,x-40,1120,80,130,"3A2C3E",8,14);R(c,x-56,1106,112,34,"5A5468",8,14)
+def mesa_uvas(c):  # cena de Ano Nuevo
+    path(c,[(20,1090),(1060,1090),(1130,1210),(-50,1210)]);fillo(c,hx("FFFDF7"),9);R(c,-50,1206,1180,190,"C8402F",9)
+    for i in range(12):path(c,[(-50+i*98.3,1396),(-50+(i+1)*98.3,1396),(-50+(i+.5)*98.3,1430)]);fillo(c,hx("F6BE3B"),7)
+    oval(c,540,1158,130,34);fillo(c,hx("3E6FB0"),8)
+    for i in range(16):oval(c,440+(i%6)*40+(i//6)*20,1140-(i//6)*30,24,24);fillo(c,hx("8CBF4A" if i%3 else "6FA53A"),6,(-6,-5))
+    for x in(170,910):oval(c,x,1160,88,24);fillo(c,(1,1,1),7);oval(c,x,1148,56,22);fillo(c,hx("A8572C"),6)
+    for x in(330,750):R(c,x-14,1050,28,100,"F6BE3B",7);oval(c,x,1024,10,20);c.set_source_rgb(*hx("FFB02E"));c.fill()
+def m_maleta(c):c.translate(0,-300);objeto(c,"maleta",0,0,0)
+def m_cama_maleta(c):  # cama de lado con la maleta abierta encima
+    R(c,300,-520,46,520,"7A4B2E",9,10);R(c,-350,-300,40,300,"7A4B2E",9,10);R(c,-320,-170,630,90,"8A5232",9);R(c,-316,-260,620,100,"F6BE3B",9,24)
+    path(c,[(-190,-330),(-210,-560),(150,-560),(170,-330)]);fillo(c,hx("2E8C86"),10,(-14,-10));path(c,[(-160,-350),(-176,-530),(120,-530),(138,-350)]);fillo(c,hx("F1D9B0"),6)
+    for x,y,w,k in((-170,-384,150,"3E6FB0"),(-20,-378,160,"FFFDF7"),(-150,-420,130,"E2502C"),(0,-412,130,"8468B4")):R(c,x,y,w,50,k,7,16)
+    R(c,-200,-345,380,95,"2E8C86",10,12)
+    for q in(-120,100):R(c,q-13,-345,26,95,"7A4B2E",6)
+MUEBLES=dict(maleta=m_maleta,cama_maleta=m_cama_maleta,silla=m_silla,maquina=m_maquina,mesa_costura=m_mesa_costura,maq_vitrina=m_maq_vitrina,maq_regalo=m_maq_regalo,catre=m_catre,moto=m_moto,coche=m_coche,interior=m_interior,urna=m_urna,lapida=m_lapida,pastel=m_pastel,mesa_boda=m_mesa_boda,sillon=m_sillon,banca=m_banca,mesa_vet=m_mesa_vet,cartel=m_cartel)
+SETS=dict(recamara_dia=recamara_dia,puerta_corte=puerta_corte,recibidor=recibidor,fachada=fachada,fachada_abierta=fachada_abierta,fonda=fonda,muelle=muelle,aula=aula,aula_examen=aula_examen,pasillo_escuela=pasillo_escuela,abarrotes=abarrotes,empeno=empeno,empeno_calle=empeno_calle,costura=costura,bodega=bodega,bodega_posada=bodega_posada,estacionamiento=estacionamiento,pasteleria=pasteleria,jardin_boda=jardin_boda,panteon=panteon,parque=parque,calle=calle,veterinaria=veterinaria,notaria=notaria,consultorio=consultorio,cuarto_abuelo=cuarto_abuelo,casa=casa,velorio=velorio,rayos=rayos,sala=sala,sala_tele=sala_tele,comedor=comedor,recamara=recamara,pasillo=pasillo,edificio=edificio,salon=salon,oficina=oficina,playa=playa,cafe=cafe,foco=foco)
+FRENTE=dict(estufa=estufa,mesa_uvas=mesa_uvas,pupitre=pupitre,pupitres=pupitres,mesa_libros=mesa_libros,barra=barra,ventanilla=ventanilla,cobija=cobija,coche=coche,mostrador=mostrador,mesa_notario=mesa_notario,mesa=mesa,escritorio=escritorio)
 # luz: color que multiplica, focos de luz (x,y,radio,color,fuerza)
 LUZ=dict(dia=("FFF6E4",[]),tarde=("FFD2A6",[(1000,200,900,"FFB05A",.2)]),noche=("CDC9EA",[(1010,640,560,"FFC36B",.26)]),frio=("AFC0E2",[]),drama=("DFB4BC",[(540,700,620,"FFD9A0",.14)]),pantalla=("98A2DC",[(790,890,460,"8FE3F2",.34)]),neutra=("FFFFFF",[]))

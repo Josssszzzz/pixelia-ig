@@ -277,6 +277,10 @@ def cuadro_(EP,ES,i,fr):
         zz=max(1+(z-1)*pa,W/1690);c.save();c.translate(X0,Y0);c.scale(zz,zz);c.translate(-(540+(cx-540)*(pa if not HZ else 1)),-(960+(cy-960)*pa));c.translate(-310,-190);c.scale(1/1.3,1/1.3);c.set_source_surface(s,0,0);c.paint();c.restore()
     mundo=lambda:(c.save(),c.translate(X0,Y0),c.scale(z,z),c.translate(-cx,-cy))
     mundo();ac=E.get("actores",[]);F=E.get("frente")
+    for x,y,k_,fa in E.get("cohetes",[]):  # fuegos artificiales: (x,y,tamano,fase)
+        v_=t/1.5+fa;u=v_%1;r=random.Random(int(v_)*13+int(x));x+=r.uniform(-50,50);y+=r.uniform(-30,30);cc=hx(r.choice(["FFD23F","FF7A5C","7FE0D0","F7A0D0","9FC8FF"]));ra=170*k_*sal(u*1.15)
+        for j in range(16):
+            a=j*PI/8+.1;q=(ra if j%2 else ra*.66);c.new_path();c.move_to(x+math.cos(a)*q*(.35+.55*u),y+math.sin(a)*q*(.35+.55*u)+40*u*u);c.line_to(x+math.cos(a)*q,y+math.sin(a)*q+50*u*u);c.set_line_cap(1);c.set_line_width(9*k_);c.set_source_rgba(*cc,(1-u)**.8);c.stroke()
     for n_,x,y,*q in E.get("muebles",[]):  # 4o valor opcional: marca en que desaparece
         if q and t>=TT(q[0]):continue
         c.save();c.translate(x,y);MUEBLES[n_](c);c.restore()
@@ -286,7 +290,7 @@ def cuadro_(EP,ES,i,fr):
         for l in ls:
             if l["quien"]==A["id"] and l["a"]<=t<l["b"]:boca=l["env"][min(len(l["env"])-1,int((t-l["a"])*FPS))]
         k_=p.get("alto",1)*st["z"];pos[A["id"]]=(e["x"]+st["f"]*k_*(((42 if st["sentado"] else 94)) if p.get("perro") else e["rx"]),e["y"]+k_*(-236 if p.get("perro") else e["ry"]))
-        c.save();c.translate(e["x"],e["y"]);c.scale(st["z"],st["z"]);dibuja(c,p,e,t,boca,st["f"],cam,st["mira"],st["obj"],st["sentado"],st["lagrimas"]);c.restore()
+        c.save();c.translate(e["x"],e["y"]);c.scale(st["z"],st["z"]);dibuja(c,p,e,t,boca,st["f"],cam,st["mira"],st["obj"],st["sentado"],st["lagrimas"],st.get("obj2"));c.restore()
     for a_,b_ in E.get("correa",[]):  # (persona, perro)
         (xa,ya),(xb,yb)=pos[a_],pos[b_];h_=max(20,190-abs(xa-xb)*.45);pt=[(xa,ya),(xa+(xb-xa)*.3,ya+(yb-ya)*.4+h_,xa+(xb-xa)*.7,ya+(yb-ya)*.8+h_,xb,yb)];linea(c,pt,20);linea(c,pt,9,hx("E2502C"))
     if E.get("agua"):  # (marca,x,y) salpicadura
@@ -294,6 +298,8 @@ def cuadro_(EP,ES,i,fr):
         if 0<=u<.9:
             for k in range(46):
                 q=random.Random(k);a=q.uniform(-2.7,-.2);v=q.uniform(150,620);oval(c,E["agua"][1]+math.cos(a)*v*u,E["agua"][2]+math.sin(a)*v*u+900*u*u,q.uniform(6,17),q.uniform(8,22));c.set_source_rgb(*hx("8FD8F5"));c.fill_preserve();c.set_source_rgb(*INK);c.set_line_width(4);c.stroke()
+    for ob,m0,m1,xa,xb,y,k_,*q in E.get("desliza",[]):  # objeto acostado que resbala por el piso de xa a xb
+        if TT(m0)<=t<(TT(q[0]) if q else 1e9):u=sal((t-TT(m0))/max(.01,TT(m1)-TT(m0)));c.save();c.translate(xa+(xb-xa)*u,y);c.scale(k_,k_*.5);objeto(c,ob,0,0,t);c.restore()
     if F:FRENTE[F](c)
     c.restore()
     col,fs=LUZ[E.get("luz","neutra")];c.set_operator(C.OPERATOR_MULTIPLY);c.set_source_rgb(*hx(col));c.paint();c.set_operator(C.OPERATOR_SCREEN)
