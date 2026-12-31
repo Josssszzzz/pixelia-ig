@@ -1,0 +1,19 @@
+La compu de la caja sigue en Windows 10. Hoy cumple más de un año sin parches.
+
+El 14 de octubre de 2025 Windows 10 dejó de recibir actualizaciones de seguridad. La compu prende, cobra y factura igual, por eso nadie se da cuenta. Pero cada hueco que se descubre desde entonces ya no se tapa en ese equipo, a menos que la hayas inscrito al programa de actualizaciones extendidas (ESU).
+
+Y casi siempre es la compu que más importa: la de la caja, la de facturar, la del correo del negocio.
+
+Revísalo hoy, tarda diez segundos:
+Tecla Windows + R, escribe winver y dale Enter.
+Si dice Windows 10, hay tres caminos: pasarla a Windows 11 si el equipo lo aguanta, inscribirla al ESU mientras se cambia, o cambiar el equipo.
+
+En Pixelia revisamos las compus del negocio, te decimos cuál se actualiza y cuál ya no da, y las dejamos con monitoreo 24/7.
+
+Mándale este post a quien cobra en tu caja. Y si quieres arrancar enero sin equipos pendientes, escríbenos WINDOWS por DM. Trabajamos con pocos clientes a la vez.
+
+Fuente: Soporte de Microsoft, "El soporte técnico de Windows 10 finalizó el 14 de octubre de 2025".
+
+Pixelia · Tepatitlán, Jalisco
+
+#Pixelia #PixeliaMX #Tepatitlán #TepaJalisco #LosAltosDeJalisco #SanJuanDeLosLagos #Ciberseguridad #CiberseguridadPyME #SeguridadInformática #Windows10 #TransformaciónDigital #PyMEsMexico #NegociosLocales #Emprendedores
