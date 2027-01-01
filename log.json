@@ -1544,5 +1544,32 @@
     "media_id": "18184332298449728",
     "permalink": "https://www.instagram.com/p/Dhop6xwDWn4/",
     "error": null
+  },
+  {
+    "fecha": "2027-01-01",
+    "franja": "am",
+    "carpeta": "posts/2027-01-01-am",
+    "pilar": "branding/marketing (perfil de Google)",
+    "tema": "Horario especial en el Perfil de Empresa de Google: el 1 de enero la gente busca en el celular quién abre (menudo, farmacia, ferretería); si Google dice abierto y llegan a la cortina abajo, no vuelven a confiar; si abres y Google dice cerrado, ni llegan; pasos Editar perfil → Información de la empresa → Horario → Horario especial; hacerlo de una vez para el 6 de enero y vacaciones; servicio: revisión del perfil de Google (horario, fotos, teléfono, ubicación); fuente Ayuda de Perfil de Empresa de Google (sin cifras)",
+    "direccion_arte": "cortina metálica (nueva): fondo papel, contexto Geist tenue '1 de enero. Alguien ya manejó hasta tu local.', titular Outfit 700 122px tinta en dos renglones 'Google dice que hoy abres.'; en medio una cortina metálica cerrada a sangre dibujada con CSS en azules de la marca (caja superior #1818AA, lamas con gradiente repetido, guías laterales, riel inferior con dos jaladeras tinta) como único punto focal que contesta el titular; abajo cuerpo Geist de dos renglones y CTA Outfit 600 con HORARIO subrayado en azul + wordmark azul; sin serif, sin glow, sin contadores, sin etiquetas mono, sin UI de Google imitada, sin rojo",
+    "formato": "imagen única",
+    "fondo": "papel + azul",
+    "gancho": "Google dice que hoy abres. Tu cortina dice otra cosa.",
+    "estructura": "PAS en una sola imagen: la promesa de Google (problema) → la cortina abajo (agitación visual) → horario especial (solución) + CTA",
+    "tecnicas": [
+      "gancho de contraste (lo que dice Google vs. la cortina)",
+      "urgencia legítima (hoy 1 de enero, 6 de enero, vacaciones)",
+      "especificidad (ruta exacta en el Perfil de Empresa, menudo/farmacia/ferretería)",
+      "agitación (el cliente que maneja y no vuelve a confiar)",
+      "guardable/compartible ('mándale este post a quien abre tu negocio')",
+      "reducción de fricción (HORARIO por DM)"
+    ],
+    "palabra_dm": "HORARIO",
+    "hashtags": "#Pixelia #PixeliaMX #Tepatitlán #TepaJalisco #Arandas #Yahualica #Jalisco #MarketingDigital #GoogleMaps #NegocioLocal #TransformaciónDigital #AñoNuevo #PyMEsMexico #NegociosLocales #EmpresasMexicanas",
+    "tendencia": "Revisada búsqueda 'tendencia Instagram TikTok meme año nuevo 2027 México' (publimetro 'six seven' de Año Nuevo con Sheinbaum 30-dic, infobae 'mini yo' con IA 30-dic, que.es 'retos de nuevo comienzo' 2027, recaps de 2026) — no usada: la primera es política, 'mini yo' es de imágenes con IA (contrario a lo que pidió José) y las demás son recaps o de otros años",
+    "material_real": "ninguno (los renders de clientes no muestran perfiles de Google; 3 de los 6 anteriores sí usaron material real)",
+    "media_id": "18138111754693843",
+    "permalink": "https://www.instagram.com/p/DhqKcPfCLwm/",
+    "error": null
   }
 ]
