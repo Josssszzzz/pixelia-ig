@@ -537,8 +537,68 @@ def m_cama_maleta(c):  # cama de lado con la maleta abierta encima
     for x,y,w,k in((-170,-384,150,"3E6FB0"),(-20,-378,160,"FFFDF7"),(-150,-420,130,"E2502C"),(0,-412,130,"8468B4")):R(c,x,y,w,50,k,7,16)
     R(c,-200,-345,380,95,"2E8C86",10,12)
     for q in(-120,100):R(c,q-13,-345,26,95,"7A4B2E",6)
-MUEBLES=dict(maleta=m_maleta,cama_maleta=m_cama_maleta,silla=m_silla,maquina=m_maquina,mesa_costura=m_mesa_costura,maq_vitrina=m_maq_vitrina,maq_regalo=m_maq_regalo,catre=m_catre,moto=m_moto,coche=m_coche,interior=m_interior,urna=m_urna,lapida=m_lapida,pastel=m_pastel,mesa_boda=m_mesa_boda,sillon=m_sillon,banca=m_banca,mesa_vet=m_mesa_vet,cartel=m_cartel)
-SETS=dict(recamara_dia=recamara_dia,puerta_corte=puerta_corte,recibidor=recibidor,fachada=fachada,fachada_abierta=fachada_abierta,fonda=fonda,muelle=muelle,aula=aula,aula_examen=aula_examen,pasillo_escuela=pasillo_escuela,abarrotes=abarrotes,empeno=empeno,empeno_calle=empeno_calle,costura=costura,bodega=bodega,bodega_posada=bodega_posada,estacionamiento=estacionamiento,pasteleria=pasteleria,jardin_boda=jardin_boda,panteon=panteon,parque=parque,calle=calle,veterinaria=veterinaria,notaria=notaria,consultorio=consultorio,cuarto_abuelo=cuarto_abuelo,casa=casa,velorio=velorio,rayos=rayos,sala=sala,sala_tele=sala_tele,comedor=comedor,recamara=recamara,pasillo=pasillo,edificio=edificio,salon=salon,oficina=oficina,playa=playa,cafe=cafe,foco=foco)
-FRENTE=dict(estufa=estufa,mesa_uvas=mesa_uvas,pupitre=pupitre,pupitres=pupitres,mesa_libros=mesa_libros,barra=barra,ventanilla=ventanilla,cobija=cobija,coche=coche,mostrador=mostrador,mesa_notario=mesa_notario,mesa=mesa,escritorio=escritorio)
+def m_silla_sol(c,k="C98238"):  # silla de madera con un sol calado: la marca del carpintero de ep10
+    for q in(-1,1):linea(c,[(q*84,-540),(q*92,-6)],32);linea(c,[(q*84,-540),(q*92,-8)],17,osc(hx(k),.12))
+    R(c,-100,-566,200,186,k,8,26);oval(c,0,-474,40,40);fillo(c,hx("5E3622"),6)
+    for i in range(8):a=i*PI/4;linea(c,[(math.cos(a)*52,-474+math.sin(a)*52),(math.cos(a)*70,-474+math.sin(a)*70)],9,hx("5E3622"))
+    linea(c,[(-88,-110),(88,-110)],24);linea(c,[(-88,-110),(88,-110)],11,osc(hx(k),.2));R(c,-116,-234,232,40,k,8,12)
+def _foquitos(c):_luces(c,-310,540,120,90,11);_luces(c,540,1390,120,90,11)
+def taqueria(c,f,fiesta=False):  # puesto de tacos en la banqueta
+    if f:
+        grad(c,-310,-190,1700,1500,"1E2A5A","B8507E");rr=random.Random(9)
+        for i in range(34):oval(c,-310+rr.random()*1700,-190+rr.random()*480,3,3);c.set_source_rgba(1,1,1,.8);c.fill()
+        for i in range(9):
+            h=420+rr.random()*420;x=-310+i*195;c.rectangle(x,1230-h,182,h);c.set_source_rgb(*hx("2C2452" if i%2 else "3A2B62"));c.fill()
+            for k in range(12):c.rectangle(x+24+(k%3)*50,1262-h+(k//3)*84,30,42);c.set_source_rgba(*hx("FFD36B"),rr.choice([.1,.1,.8]));c.fill()
+        return
+    for x in(70,1010):linea(c,[(x,1200),(x,330)],30);linea(c,[(x,1200),(x,330)],15,hx("DDE6EA"))
+    R(c,84,560,912,450,"2E8C86",9);R(c,300,600,470,250,"1B3E3B",9,10);T(c,535,664,"TACOS LETY",62,"F6BE3B")
+    for i,s_ in enumerate(("PASTOR  $14","SUADERO  $14","AGUA  $20")):T(c,535,716+i*46,s_,36,"F4EBDD")
+    linea(c,[(185,560),(185,970)],20);linea(c,[(185,560),(185,970)],9,hx("DDE6EA"));path(c,[(118,640),(252,640),(238,760,214,860,206,930),(164,930),(156,860,132,760,118,640)]);fillo(c,hx("C8502F"),9,(-20,0));[linea(c,[(126+i*5,676+i*46),(160,690+i*46,210,690+i*46,244-i*5,672+i*46)],6,hx("8E2F1B")) for i in range(5)];oval(c,185,618,42,28);fillo(c,hx("F6BE3B"),8);[linea(c,[(185,596),(185+q*18,562)],9,hx("3E8E5A")) for q in(-1,0,1)]
+    for i in range(3):R(c,820,640+i*104,140,18,"7A4B2E",5);[R(c,830+j*44,592+i*104,34,48,("E2502C","F6BE3B","3E8E5A")[(i+j)%3],5,7) for j in range(3)]
+    R(c,50,980,980,50,"DDE6EA",9,8);R(c,70,1030,940,210,"E2502C",9)
+    for i in range(7):R(c,92+i*130,1050,66,170,"C8402F",0,8)
+    for i in range(10):path(c,[(20+i*104,330),(124+i*104,330),(124+i*104,440),(108+i*104,490,36+i*104,490,20+i*104,440)]);fillo(c,hx("E2502C" if i%2 else "FFFDF7"),8)
+    path(c,[(70,240),(1010,240),(1062,336),(18,336)]);fillo(c,hx("F6BE3B"),9)
+    _foquitos(c)
+    R(c,-330,1214,1740,170,"8F7F9E",7);[linea(c,[(-250+i*260,1218),(-290+i*280,1380)],4,hx("6B5A7E")) for i in range(7)];R(c,-330,1380,1740,40,"F6BE3B",7);grad(c,-330,1418,1740,720,"3D3560","211C38")
+    if fiesta:
+        for i,l in enumerate("FELIZ CUMPLE"):
+            if l!=" ":x=150+i*71;y=505+(1-((i-5.5)/5.5)**2)*36;path(c,[(x-33,y-42),(x+33,y-42),(x+33,y+36),(x,y+58),(x-33,y+36)]);fillo(c,hx(("E8509A","3E6FB0","3E8E5A","8468B4")[i%4]),6);T(c,x,y+20,l,52,"FFFDF7")
+        for x,y,k in((-30,560,"E8509A"),(-120,690,"F6BE3B"),(30,720,"6FC8F0"),(1100,560,"3E8E5A"),(1190,700,"E2502C"),(1060,730,"F6BE3B")):linea(c,[(x,y+70),(x+10,y+200,x-14,y+300,(20 if x<300 else 1060),1180)],4);oval(c,x,y,58,70);fillo(c,hx(k),8,(-12,-10));oval(c,x-20,y-28,10,15);c.set_source_rgba(1,1,1,.7);c.fill()
+def taqueria_fiesta(c,f):taqueria(c,f,True)
+def barra_tacos(c):  # va al frente: barra con platos y salsas
+    R(c,-90,1096,1260,54,"DDE6EA",9,8);R(c,-70,1150,1220,300,"E2502C",9);[R(c,-40+i*150,1176,76,250,"C8402F",0,8) for i in range(8)]
+    for x in(290,790):
+        oval(c,x,1094,112,26);fillo(c,hx("F6BE3B"),7)
+        for q in(-50,0,50):path(c,[(x+q-44,1088),(x+q-40,1040,x+q+40,1040,x+q+44,1088)]);fillo(c,hx("F2D9A0"),6);[(oval(c,x+q-20+j*20,1054-(j%2)*6,11,9),fillo(c,hx(("C8502F","3E8E5A","FFFDF7")[j]),3)) for j in range(3)]
+    for x,k in((500,"E2502C"),(580,"3E8E5A")):path(c,[(x-34,1052),(x+34,1052),(x+24,1100),(x-24,1100)]);fillo(c,hx("3A3448"),7);oval(c,x,1052,34,11);fillo(c,hx(k),6)
+def taller(c,f):  # taller de carpinteria
+    if not f:return
+    cuarto(c,"5F8A6B","A9C49A","B98A58");R(c,-270,300,470,420,"D9B47A",9,8);[(oval(c,-240+i*46,330+j*52,4,4),c.set_source_rgb(*hx("A8743E")),c.fill()) for i in range(10) for j in range(8)]
+    path(c,[(-230,400),(20,372),(24,420),(-230,470)]);fillo(c,hx("DDE6EA"),7);path(c,[(12,350),(100,356),(96,440),(16,434)]);fillo(c,hx("E2502C"),7)
+    linea(c,[(-170,690),(-170,540)],24);linea(c,[(-170,690),(-170,540)],11,hx("C98238"));R(c,-216,510,92,42,"8A8F9C",7,6)
+    linea(c,[(-40,540),(-40,690)],26);linea(c,[(-40,540),(-40,610)],13,hx("F6BE3B"));linea(c,[(-40,610),(-40,690)],11,hx("DDE6EA"))
+    path(c,[(50,520),(150,520),(150,560),(90,560),(90,690),(50,690)]);fillo(c,hx("3E6FB0"),7)
+    ventana(c,280,300,320,360,False);R(c,690,290,400,150,"7A4B2E",9,12);T(c,890,352,"SILLAS",54,"F6BE3B");T(c,890,412,"BETO",54,"FFFDF7")
+    for i,(x,h,k) in enumerate(((1130,760,"C98238"),(1180,840,"A8743E"),(1236,700,"E0A860"),(1290,800,"B98350"))):path(c,[(x,1200-h),(x+44,1200-h),(x+74,1250),(x+26,1250)]);fillo(c,hx(k),8,(-8,0))
+    R(c,-290,900,520,44,"C98238",9,6);R(c,-262,944,40,300,"A8743E",8);R(c,160,944,40,300,"A8743E",8);R(c,-222,1090,382,30,"A8743E",7);R(c,-130,848,110,52,"E2A33A",8,8);R(c,20,870,170,30,"E0A860",7)
+    for i in range(26):x,y=-280+(i*233)%1640,1400+(i*71)%300;c.new_path();c.arc(x,y,13,i,i+4.4);c.set_source_rgb(*hx("F2D9A0"));c.set_line_width(7);c.stroke()
+def depto(c,f):  # departamento casi vacio con la puerta del cuarto cerrada
+    if not f:return
+    cuarto(c,"8C96B8","C6CBDD","7A6A78");linea(c,[(330,-190),(330,150)],7);R(c,312,140,36,40,"3A2C3E",5);oval(c,330,204,32,36);fillo(c,hx("FFE9A8"),7)
+    ventana(c,-190,330,290,380,False);path(c,[(200,420),(218,470),(196,520),(222,590)]);c.set_source_rgba(.1,.1,.2,.35);c.set_line_width(6);c.stroke()
+    R(c,700,410,420,790,"F1E6D2",9);R(c,732,442,356,758,"A8502F",9);[R(c,770,486+j*370,280,310,"8E4026",7) for j in range(2)];oval(c,766,850,17,17);fillo(c,hx("F6BE3B"),6)
+    R(c,-230,1080,190,150,"C98238",8);[linea(c,[(-226,1118+i*38),(-44,1118+i*38)],5) for i in range(3)];R(c,-190,1020,70,60,"F4EBDD",7,8);R(c,-110,1050,46,30,"E2502C",6,6)
+def cuarto_sillas(c,f):  # el cuarto lleno de sillas hasta el techo
+    if not f:return
+    cuarto(c,"4A3F78","8A6FA0","6A4A5A");rr=random.Random(6)
+    for j,(y,k,n) in enumerate(((300,.62,10),(590,.66,9),(890,.72,9),(1215,.8,8))):
+        for i in range(n):
+            x=-270+i*(1620/(n-1))+(j%2)*40;c.save();c.translate(x,y+60);c.rotate(rr.uniform(-.09,.09));c.scale(k*(-1 if i%2 else 1),k);m_silla_sol(c,("A8682C","B97636","98602C")[(i+j)%3]);c.restore()
+    g=C.LinearGradient(0,-190,0,1250);g.add_color_stop_rgba(0,.12,.06,.28,.72);g.add_color_stop_rgba(1,.12,.06,.28,.3);c.rectangle(-310,-190,1700,1480);c.set_source(g);c.fill()
+MUEBLES=dict(silla_sol=m_silla_sol,maleta=m_maleta,cama_maleta=m_cama_maleta,silla=m_silla,maquina=m_maquina,mesa_costura=m_mesa_costura,maq_vitrina=m_maq_vitrina,maq_regalo=m_maq_regalo,catre=m_catre,moto=m_moto,coche=m_coche,interior=m_interior,urna=m_urna,lapida=m_lapida,pastel=m_pastel,mesa_boda=m_mesa_boda,sillon=m_sillon,banca=m_banca,mesa_vet=m_mesa_vet,cartel=m_cartel)
+SETS=dict(taqueria=taqueria,taqueria_fiesta=taqueria_fiesta,taller=taller,depto=depto,cuarto_sillas=cuarto_sillas,recamara_dia=recamara_dia,puerta_corte=puerta_corte,recibidor=recibidor,fachada=fachada,fachada_abierta=fachada_abierta,fonda=fonda,muelle=muelle,aula=aula,aula_examen=aula_examen,pasillo_escuela=pasillo_escuela,abarrotes=abarrotes,empeno=empeno,empeno_calle=empeno_calle,costura=costura,bodega=bodega,bodega_posada=bodega_posada,estacionamiento=estacionamiento,pasteleria=pasteleria,jardin_boda=jardin_boda,panteon=panteon,parque=parque,calle=calle,veterinaria=veterinaria,notaria=notaria,consultorio=consultorio,cuarto_abuelo=cuarto_abuelo,casa=casa,velorio=velorio,rayos=rayos,sala=sala,sala_tele=sala_tele,comedor=comedor,recamara=recamara,pasillo=pasillo,edificio=edificio,salon=salon,oficina=oficina,playa=playa,cafe=cafe,foco=foco)
+FRENTE=dict(barra_tacos=barra_tacos,estufa=estufa,mesa_uvas=mesa_uvas,pupitre=pupitre,pupitres=pupitres,mesa_libros=mesa_libros,barra=barra,ventanilla=ventanilla,cobija=cobija,coche=coche,mostrador=mostrador,mesa_notario=mesa_notario,mesa=mesa,escritorio=escritorio)
 # luz: color que multiplica, focos de luz (x,y,radio,color,fuerza)
 LUZ=dict(dia=("FFF6E4",[]),tarde=("FFD2A6",[(1000,200,900,"FFB05A",.2)]),noche=("CDC9EA",[(1010,640,560,"FFC36B",.26)]),frio=("AFC0E2",[]),drama=("DFB4BC",[(540,700,620,"FFD9A0",.14)]),pantalla=("98A2DC",[(790,890,460,"8FE3F2",.34)]),neutra=("FFFFFF",[]))

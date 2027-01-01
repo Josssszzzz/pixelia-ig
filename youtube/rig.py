@@ -196,6 +196,12 @@ def objeto(c,k,x,y,t):
         linea(c,[(0,20),(0,62)],14);linea(c,[(0,20),(0,60)],6,hx("DDF0F5"));oval(c,0,66,28,8);fillo(c,hx("DDF0F5"),6)
         for i in range(8):oval(c,(-26,0,26,-15,14,-28,2,28)[i],(0,2,0,-16,-17,-24,-32,-25)[i],14,14);fillo(c,hx("8CBF4A"),4)
         path(c,[(-46,-34),(-44,20,-20,28,0,28),(20,28,44,20,46,-34)]);c.set_source_rgba(.85,.95,1,.35);c.fill_preserve();c.set_source_rgb(*INK);c.set_line_width(6);c.stroke()
+    elif k=="cuentota":  # cuenta larguisima de ep10; se desenrolla entre los segundos 1.2 y 2.6 de la escena
+        u=max(0,min(1,(t-1.2)/1.4));u=1-(1-u)**3;L=90+430*u;q=math.sin(t*2.2)*10;path(c,[(-72,-46),(72,-46),(72,L*.35,72+q,L*.7,72+q*1.5,L),(-72+q*1.5,L),(-72+q,L*.7,-72,L*.35,-72,-46)]);fillo(c,hx("FFFDF7"),7)
+        c.select_font_face("Archivo Black");c.set_font_size(20);c.new_path();c.move_to(-c.text_extents("LA CUENTA")[4]/2,-14);c.set_source_rgb(*hx("C8402F"));c.show_text("LA CUENTA");c.set_font_size(17)
+        for i in range(int((L-30)/29)):
+            y=18+i*29;c.new_path();c.move_to(-60+q*y/L,y);c.set_source_rgb(*INK);c.show_text("TACOS");c.new_path();c.move_to(22+q*y/L,y);c.set_source_rgb(*hx("C8402F"));c.show_text("$70")
+        oval(c,q*1.5,L+4,76,17);fillo(c,hx("E9E2D2"),7);oval(c,q*1.5+6,L+4,40,7);c.set_source_rgb(*hx("B9B0A0"));c.fill()
     elif k=="dinero":
         for i in range(3):path(c,[(-60+i*8,-28-i*9),(60+i*8,-28-i*9),(60+i*8,28-i*9),(-60+i*8,28-i*9)]);fillo(c,hx("7DBE7A"),6)
         oval(c,16,-18,16,16);c.set_source_rgb(*hx("3F8450"));c.fill()
@@ -288,6 +294,11 @@ def dibuja(c,p,e,t,boca=0,f=1,camina=0,mira=(.4,0),obj=None,sentado=False,lagr=F
     elif d=="botones":
         linea(c,[(0,-600),(0,-318)],5,osc(rop,.4))
         for y in(-560,-500,-440,-380):oval(c,10,y,6,6);c.set_source_rgb(1,1,1);c.fill()
+    elif d=="overol":  # peto del color del pantalon
+        for q in(-1,1):linea(c,[(q*50*w,-608),(q*46*w,-500)],32);linea(c,[(q*50*w,-606),(q*46*w,-500)],19,p["pant"])
+        path(c,[(-60*w,-510),(60*w,-510),(68*w,-420),(90*w,-400),(87*w,-320),(-87*w,-320),(-90*w,-400),(-68*w,-420)]);fillo(c,p["pant"],7,(-14,0));path(c,[(-30,-470),(30,-470),(30,-412),(-30,-412)]);fillo(c,osc(p["pant"],.15),5)
+        linea(c,[(14,-468),(24,-500)],9,hx("F6BE3B"))
+        for q in(-1,1):oval(c,q*46*w,-494,8,8);fillo(c,hx("F6BE3B"),4)
     elif d=="navidad":  # sueter de posada
         c.save();path(c,[(-104*w,-580),(104*w,-580),(88*w,-318),(-88*w,-318)]);c.clip()
         for y,cc in((-545,"FFFDF7"),(-365,"FFFDF7"),(-455,"F6BE3B")):linea(c,[(-120,y)]+[(-120+20*i,y+(16 if i%2 else -12)) for i in range(1,13)],9,hx(cc))
