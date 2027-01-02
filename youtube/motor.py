@@ -224,9 +224,9 @@ def inserto(c,q,t,ta,tb):
     elif tp=="objeto":  # objeto gigante
         kk=k*q.get("z",4);c.translate(q.get("x",540),q.get("y",600));c.scale(kk,kk);c.rotate(math.sin(t*3)*.05);objeto(c,q["obj"],0,0,t)
     elif tp=="libreta":  # hoja con renglones que se van escribiendo
-        w,h=1080,760;c.translate(540,720);c.scale(k,k);c.rotate(-.025);R(c,-w/2,-h/2,w,h,"FFF6DC",9,16);[linea(c,[(-w/2+30,-h/2+130+i*82),(w/2-30,-h/2+130+i*82)],4,hx("C9D8E6")) for i in range(8)];linea(c,[(-w/2+100,-h/2+10),(-w/2+100,h/2-10)],5,hx("E8A0A0"))
+        w,h=1080,760;c.translate(540,720);c.scale(k*(1 if HZ else .88),k*(1 if HZ else .88));c.rotate(-.025);R(c,-w/2,-h/2,w,h,"FFF6DC",9,16);[linea(c,[(-w/2+30,-h/2+130+i*82),(w/2-30,-h/2+130+i*82)],4,hx("C9D8E6")) for i in range(8)];linea(c,[(-w/2+100,-h/2+10),(-w/2+100,h/2-10)],5,hx("E8A0A0"))
         n=int(sum(map(len,q["renglones"]))*cl((u-.2)/q.get("leer",3)))
-        for i,s_ in enumerate(q["renglones"]):texto(c,-w/2+125,-h/2+118+i*82,s_[:max(0,n)],50,"2B3A67",0,maxw=920);n-=len(s_)
+        for i,s_ in enumerate(q["renglones"]):texto(c,-w/2+125,-h/2+118+i*82,s_[:max(0,n)],q.get("z",50),"2B3A67",0,maxw=920);n-=len(s_)
     elif tp=="cifra":
         c.translate(540,q.get("y",520));c.scale(k,k);c.rotate(-.04);texto(c,0,60,q["texto"],q.get("z",190),q.get("color","FFD23F"),borde=36,maxw=960)
     elif tp=="cartel":
