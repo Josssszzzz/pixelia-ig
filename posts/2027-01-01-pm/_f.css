@@ -1,0 +1,35 @@
+.canvas { padding: 96px 86px 88px; display: flex; flex-direction: column; }
+.ctx { font-family: var(--body); font-size: 34px; line-height: 1.35; }
+.h { font-family: var(--display); font-weight: 700; letter-spacing: -0.035em; line-height: 0.98; }
+.body { font-family: var(--body); font-size: 36px; line-height: 1.38; }
+.foot { margin-top: auto; display: flex; justify-content: space-between; align-items: flex-end; }
+.wm { height: 38px; }
+.cta { font-family: var(--display); font-weight: 600; font-size: 46px; letter-spacing: -0.01em; }
+.cta u { text-decoration-thickness: 4px; text-underline-offset: 10px; }
+
+/* 01 · azul */
+.azul { background: var(--blue); color: var(--paper); }
+.azul .ctx { color: rgba(240,238,246,.66); }
+.q { font-size: 178px; margin-top: 290px; }
+.azul .body { color: rgba(240,238,246,.78); max-width: 800px; margin-top: 56px; }
+
+/* 02 · papel */
+.papel { background: var(--paper); color: var(--ink); }
+.papel .ctx { color: #6E6C7A; }
+.papel .h { font-size: 96px; margin-top: 26px; }
+.frame { margin-top: 56px; border-radius: 14px; overflow: hidden; background: #fff; box-shadow: 0 0 0 1.5px rgba(6,6,15,.12); }
+.bar { height: 46px; background: #E6E4EE; display: flex; align-items: center; padding: 0 18px; gap: 9px; }
+.bar i { width: 12px; height: 12px; border-radius: 50%; background: #BDBBC8; display: block; }
+.bar span { margin-left: 18px; font-family: var(--body); font-size: 21px; color: #6E6C7A; }
+.shot { position: relative; width: 908px; }
+.shot img { display: block; width: 908px; }
+.ring { position: absolute; left: 730px; top: 2px; width: 170px; height: 195px; border: 5px solid var(--blue); border-radius: 14px; }
+.papel .body { color: #3A3946; margin-top: 44px; max-width: 840px; }
+
+/* 03 · tinta */
+.tinta { background: var(--ink); color: var(--paper); }
+.tinta .h { font-size: 104px; }
+.list { margin-top: 70px; }
+.list div { border-bottom: 2px solid rgba(240,238,246,.22); height: 112px; display: flex; align-items: flex-end; padding-bottom: 16px; font-family: var(--display); font-weight: 500; font-size: 46px; color: rgba(240,238,246,.5); }
+.tinta .body { color: rgba(240,238,246,.7); margin-top: 46px; }
+.tinta .cta u { text-decoration-color: var(--blue-glow); }
