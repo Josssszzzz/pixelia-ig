@@ -1,0 +1,32 @@
+.canvas { padding: 96px 86px 88px; display: flex; flex-direction: column; }
+.ctx { font-family: var(--body); font-size: 34px; line-height: 1.35; }
+.h { font-family: var(--display); font-weight: 700; letter-spacing: -0.035em; line-height: 0.98; }
+.body { font-family: var(--body); font-size: 38px; line-height: 1.36; }
+.foot { margin-top: auto; display: flex; justify-content: space-between; align-items: flex-end; }
+.wm { height: 38px; }
+.cta { font-family: var(--display); font-weight: 600; font-size: 46px; letter-spacing: -0.01em; }
+.cta u { text-decoration-thickness: 4px; text-underline-offset: 10px; }
+
+/* 01 · papel */
+.papel { background: var(--paper); color: var(--ink); padding-top: 96px; }
+.papel .qr { display: block; margin-left: -20px; width: 760px; height: 760px; }
+.papel .wm { position: absolute; top: 118px; right: 86px; }
+.papel .h { font-size: 136px; margin-top: 64px; }
+.papel .body { color: #4A4957; margin-top: 30px; }
+
+/* 02 · tinta */
+.tinta { background: var(--ink); color: var(--paper); }
+.tinta .ctx { color: rgba(240,238,246,.55); }
+.tinta .h { font-size: 132px; margin-top: auto; }
+.tinta .body { color: rgba(240,238,246,.78); margin-top: 52px; max-width: 860px; }
+.src { font-family: var(--body); font-size: 25px; line-height: 1.4; color: rgba(240,238,246,.42); max-width: 640px; }
+.tinta .foot { margin-top: 150px; }
+
+/* 03 · azul */
+.azul { background: var(--blue); color: var(--paper); }
+.azul .h { font-size: 112px; }
+.rows { margin-top: 64px; border-top: 2px solid rgba(240,238,246,.3); }
+.rows div { border-bottom: 2px solid rgba(240,238,246,.3); padding: 46px 0 44px; }
+.rows b { display: block; font-family: var(--display); font-weight: 600; font-size: 54px; letter-spacing: -0.015em; }
+.rows span { display: block; font-family: var(--body); font-size: 32px; color: rgba(240,238,246,.72); margin-top: 8px; }
+.azul .cta u { text-decoration-color: var(--paper); }
